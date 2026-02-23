@@ -14968,7 +14968,7 @@
         <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
         <Param val="risk_choices = [];&amp;#10;risk_certain = [];&amp;#10;risk_gamble = [];&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
         <Param val="risk_choices = []&amp;#10;risk_certain = []&amp;#10;risk_gamble = []" valType="extendedCode" updates="constant" name="Begin Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="var risk_choices = [];&amp;#10;var risk_certain = [];&amp;#10;var risk_gamble = [];" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
         <Param val="Both" valType="str" updates="None" name="Code Type"/>
