@@ -1,4 +1,4 @@
-﻿/************* 
+/************* 
  * Test *
  *************/
 
@@ -21,9 +21,9 @@ let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
 // Run 'Before Experiment' code from code_10
-risk_choices = [];
-risk_certain = [];
-risk_gamble = [];
+var risk_choices = [];
+var risk_certain = [];
+var risk_gamble = [];
 
 // Run 'Before Experiment' code from assignment
 var _pj;
