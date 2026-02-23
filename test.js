@@ -20,6 +20,11 @@ let expInfo = {
 let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
+// Run 'Before Experiment' code from code_10
+risk_choices = [];
+risk_certain = [];
+risk_gamble = [];
+
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -120,6 +125,12 @@ flowScheduler.add(risk_trialsLoopScheduler);
 flowScheduler.add(risk_trialsLoopEnd);
 
 
+flowScheduler.add(screeningRoutineBegin());
+flowScheduler.add(screeningRoutineEachFrame());
+flowScheduler.add(screeningRoutineEnd());
+flowScheduler.add(screen_outRoutineBegin());
+flowScheduler.add(screen_outRoutineEachFrame());
+flowScheduler.add(screen_outRoutineEnd());
 flowScheduler.add(IntroRoutineBegin());
 flowScheduler.add(IntroRoutineEachFrame());
 flowScheduler.add(IntroRoutineEnd());
@@ -522,7 +533,7 @@ async function experimentInit() {
     text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n\n\nIf you choose the green horse, you will receive 5 dollars regardless of whether you are correct or not.\nIf you choose the purple horse, you will receive 10 dollars if correct, but 0 dollars if incorrect.\n\nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -2953,6 +2964,7 @@ function risk_taskRoutineEachFrame() {
 }
 
 
+var chose_certain;
 function risk_taskRoutineEnd(snapshot) {
   return async function () {
     //--- Ending Routine 'risk_task' ---
@@ -2974,6 +2986,12 @@ function risk_taskRoutineEnd(snapshot) {
         }
     
     key_resp_17.stop();
+    // Run 'End Routine' code from code_10
+    chose_certain = ((key_resp_17.keys === "left") ? 1 : 0);
+    risk_choices.push(chose_certain);
+    risk_certain.push(certain_amount);
+    risk_gamble.push(gamble_amount);
+    
     // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
     

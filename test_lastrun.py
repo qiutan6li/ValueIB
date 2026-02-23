@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on February 23, 2026, at 07:21
+    on February 23, 2026, at 08:37
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -33,6 +33,10 @@ import sys  # to get file system encoding
 import psychopy.iohub as io
 from psychopy.hardware import keyboard
 
+# Run 'Before Experiment' code from code_10
+risk_choices = []
+risk_certain = []
+risk_gamble = []
 # Run 'Before Experiment' code from assignment
 shapes = ["triangle", "circle", "pentagon", "square"]
 selected_shapes = []
@@ -456,6 +460,24 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         depth=0.0);
     key_resp_17 = keyboard.Keyboard(deviceName='defaultKeyboard')
     
+    # --- Initialize components for Routine "screening" ---
+    text_screening = visual.TextStim(win=win, name='text_screening',
+        text='Calculating your results, please wait...',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-1.0);
+    
+    # --- Initialize components for Routine "screen_out" ---
+    text_12 = visual.TextStim(win=win, name='text_12',
+        text='Thank you for your time. You will now be redirected.',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-1.0);
+    
     # --- Initialize components for Routine "Intro" ---
     # Run 'Begin Experiment' code from shape_assignment_store
     thisExp.addData('shape_1_assignment', shape_dict['shape_1'])
@@ -476,7 +498,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_intro = visual.TextStim(win=win, name='text_intro',
         text='Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n\n\nIf you choose the green horse, you will receive 5 dollars regardless of whether you are correct or not.\nIf you choose the purple horse, you will receive 10 dollars if correct, but 0 dollars if incorrect.\n\nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
         font='Open Sans',
-        pos=(0, 0), draggable=False, height=0.04, wrapWidth=1.2, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-3.0);
@@ -1992,6 +2014,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         if key_resp_17.keys != None:  # we had a response
             risk_trials.addData('key_resp_17.rt', key_resp_17.rt)
             risk_trials.addData('key_resp_17.duration', key_resp_17.duration)
+        # Run 'End Routine' code from code_10
+        chose_certain = 1 if key_resp_17.keys == 'left' else 0
+        risk_choices.append(chose_certain)
+        risk_certain.append(certain_amount)
+        risk_gamble.append(gamble_amount)
         # the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
         routineTimer.reset()
         # mark thisRisk_trial as finished
@@ -2015,6 +2042,295 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     if thisSession is not None:
         # if running in a Session with a Liaison client, send data up to now
         thisSession.sendExperimentData()
+    
+    # --- Prepare to start Routine "screening" ---
+    # create an object to store info about Routine screening
+    screening = data.Routine(
+        name='screening',
+        components=[text_screening],
+    )
+    screening.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # Run 'Begin Routine' code from code_11
+    import math
+    
+    best_alpha = 0
+    best_ll = -999999
+    
+    for a_int in range(1, 301):
+        alpha = a_int / 100.0
+        ll = 0
+        for i in range(len(risk_choices)):
+            v_certain = risk_certain[i] ** alpha
+            v_gamble = 0.5 * (risk_gamble[i] ** alpha)
+            diff = v_certain - v_gamble
+            diff = max(-500, min(500, diff))
+            p_certain = 1.0 / (1.0 + math.exp(-0.05 * diff))
+            p_certain = max(0.001, min(0.999, p_certain))
+            if risk_choices[i] == 1:
+                ll += math.log(p_certain)
+            else:
+                ll += math.log(1.0 - p_certain)
+        if ll > best_ll:
+            best_ll = ll
+            best_alpha = alpha
+    
+    thisExp.addData('crra_alpha', best_alpha)
+    
+    passed_screening = (best_alpha >= 0.3 and best_alpha <= 1.5)
+    thisExp.addData('passed_screening', passed_screening)
+    
+    # store start times for screening
+    screening.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    screening.tStart = globalClock.getTime(format='float')
+    screening.status = STARTED
+    thisExp.addData('screening.started', screening.tStart)
+    screening.maxDuration = 0.5
+    # keep track of which components have finished
+    screeningComponents = screening.components
+    for thisComponent in screening.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "screening" ---
+    thisExp.currentRoutine = screening
+    screening.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine and routineTimer.getTime() < 0.5:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+        # update/draw components on each frame
+        # is it time to end the Routine? (based on local clock)
+        if tThisFlip > screening.maxDuration-frameTolerance:
+            screening.maxDurationReached = True
+            continueRoutine = False
+        
+        # *text_screening* updates
+        
+        # if text_screening is starting this frame...
+        if text_screening.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            text_screening.frameNStart = frameN  # exact frame index
+            text_screening.tStart = t  # local t and not account for scr refresh
+            text_screening.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(text_screening, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'text_screening.started')
+            # update status
+            text_screening.status = STARTED
+            text_screening.setAutoDraw(True)
+        
+        # if text_screening is active this frame...
+        if text_screening.status == STARTED:
+            # update params
+            pass
+        
+        # if text_screening is stopping this frame...
+        if text_screening.status == STARTED:
+            # is it time to stop? (based on global clock, using actual start)
+            if tThisFlipGlobal > text_screening.tStartRefresh + 0.5-frameTolerance:
+                # keep track of stop time/frame for later
+                text_screening.tStop = t  # not accounting for scr refresh
+                text_screening.tStopRefresh = tThisFlipGlobal  # on global time
+                text_screening.frameNStop = frameN  # exact frame index
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_screening.stopped')
+                # update status
+                text_screening.status = FINISHED
+                text_screening.setAutoDraw(False)
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        # pause experiment here if requested
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[routineTimer, globalClock], 
+                currentRoutine=screening,
+            )
+            # skip the frame we paused on
+            continue
+        
+        # has a Component requested the Routine to end?
+        if not continueRoutine:
+            screening.forceEnded = routineForceEnded = True
+        # has the Routine been forcibly ended?
+        if screening.forceEnded or routineForceEnded:
+            break
+        # has every Component finished?
+        continueRoutine = False
+        for thisComponent in screening.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break  # at least one component has not yet finished
+        
+        # refresh the screen
+        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+            win.flip()
+    
+    # --- Ending Routine "screening" ---
+    for thisComponent in screening.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    # store stop times for screening
+    screening.tStop = globalClock.getTime(format='float')
+    screening.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('screening.stopped', screening.tStop)
+    # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
+    if screening.maxDurationReached:
+        routineTimer.addTime(-screening.maxDuration)
+    elif screening.forceEnded:
+        routineTimer.reset()
+    else:
+        routineTimer.addTime(-0.500000)
+    thisExp.nextEntry()
+    
+    # --- Prepare to start Routine "screen_out" ---
+    # create an object to store info about Routine screen_out
+    screen_out = data.Routine(
+        name='screen_out',
+        components=[text_12],
+    )
+    screen_out.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # Run 'Begin Routine' code from code_12
+    if passed_screening:
+        continueRoutine = False
+    # store start times for screen_out
+    screen_out.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    screen_out.tStart = globalClock.getTime(format='float')
+    screen_out.status = STARTED
+    thisExp.addData('screen_out.started', screen_out.tStart)
+    screen_out.maxDuration = None
+    # keep track of which components have finished
+    screen_outComponents = screen_out.components
+    for thisComponent in screen_out.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "screen_out" ---
+    thisExp.currentRoutine = screen_out
+    screen_out.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine and routineTimer.getTime() < 3.0:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+        # update/draw components on each frame
+        
+        # *text_12* updates
+        
+        # if text_12 is starting this frame...
+        if text_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            text_12.frameNStart = frameN  # exact frame index
+            text_12.tStart = t  # local t and not account for scr refresh
+            text_12.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(text_12, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'text_12.started')
+            # update status
+            text_12.status = STARTED
+            text_12.setAutoDraw(True)
+        
+        # if text_12 is active this frame...
+        if text_12.status == STARTED:
+            # update params
+            pass
+        
+        # if text_12 is stopping this frame...
+        if text_12.status == STARTED:
+            # is it time to stop? (based on global clock, using actual start)
+            if tThisFlipGlobal > text_12.tStartRefresh + 3.0-frameTolerance:
+                # keep track of stop time/frame for later
+                text_12.tStop = t  # not accounting for scr refresh
+                text_12.tStopRefresh = tThisFlipGlobal  # on global time
+                text_12.frameNStop = frameN  # exact frame index
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_12.stopped')
+                # update status
+                text_12.status = FINISHED
+                text_12.setAutoDraw(False)
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        # pause experiment here if requested
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[routineTimer, globalClock], 
+                currentRoutine=screen_out,
+            )
+            # skip the frame we paused on
+            continue
+        
+        # has a Component requested the Routine to end?
+        if not continueRoutine:
+            screen_out.forceEnded = routineForceEnded = True
+        # has the Routine been forcibly ended?
+        if screen_out.forceEnded or routineForceEnded:
+            break
+        # has every Component finished?
+        continueRoutine = False
+        for thisComponent in screen_out.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break  # at least one component has not yet finished
+        
+        # refresh the screen
+        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+            win.flip()
+    
+    # --- Ending Routine "screen_out" ---
+    for thisComponent in screen_out.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    # store stop times for screen_out
+    screen_out.tStop = globalClock.getTime(format='float')
+    screen_out.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('screen_out.stopped', screen_out.tStop)
+    # Run 'End Routine' code from code_12
+    if not passed_screening:
+        core.quit()
+    # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
+    if screen_out.maxDurationReached:
+        routineTimer.addTime(-screen_out.maxDuration)
+    elif screen_out.forceEnded:
+        routineTimer.reset()
+    else:
+        routineTimer.addTime(-3.000000)
+    thisExp.nextEntry()
     
     # --- Prepare to start Routine "Intro" ---
     # create an object to store info about Routine Intro
@@ -6801,7 +7117,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                     key_resp_testing.rt = _key_resp_testing_allKeys[-1].rt
                     key_resp_testing.duration = _key_resp_testing_allKeys[-1].duration
                     # was this correct?
-                    if (key_resp_testing.keys == str(location_dict[pred_distr])) or (key_resp_testing.keys == location_dict[pred_distr]):
+                    if (key_resp_testing.keys == str(location_dict[distr])) or (key_resp_testing.keys == location_dict[distr]):
                         key_resp_testing.corr = 1
                     else:
                         key_resp_testing.corr = 0
@@ -6879,7 +7195,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         if key_resp_testing.keys in ['', [], None]:  # No response was made
             key_resp_testing.keys = None
             # was no response the correct answer?!
-            if str(location_dict[pred_distr]).lower() == 'none':
+            if str(location_dict[distr]).lower() == 'none':
                key_resp_testing.corr = 1;  # correct non-response
             else:
                key_resp_testing.corr = 0;  # failed to respond (incorrectly)
