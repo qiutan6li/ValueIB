@@ -14965,9 +14965,9 @@
         <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
       </KeyboardComponent>
       <CodeComponent name="code_10" plugin="None">
-        <Param val="risk_choices = []&amp;#10;risk_certain = []&amp;#10;risk_gamble = []" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
         <Param val="risk_choices = [];&amp;#10;risk_certain = [];&amp;#10;risk_gamble = [];&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="risk_choices = []&amp;#10;risk_certain = []&amp;#10;risk_gamble = []" valType="extendedCode" updates="constant" name="Begin Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
