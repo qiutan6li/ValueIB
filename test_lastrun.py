@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on February 23, 2026, at 09:04
+    on February 23, 2026, at 10:13
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -33,6 +33,10 @@ import sys  # to get file system encoding
 import psychopy.iohub as io
 from psychopy.hardware import keyboard
 
+# Run 'Before Experiment' code from code_10
+risk_choices = []
+risk_certain = []
+risk_gamble = []
 # Run 'Before Experiment' code from assignment
 shapes = ["triangle", "circle", "pentagon", "square"]
 selected_shapes = []
@@ -455,10 +459,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=0.0);
     key_resp_17 = keyboard.Keyboard(deviceName='defaultKeyboard')
-    # Run 'Begin Experiment' code from code_10
-    risk_choices = []
-    risk_certain = []
-    risk_gamble = []
     
     # --- Initialize components for Routine "screening" ---
     text_screening = visual.TextStim(win=win, name='text_screening',
