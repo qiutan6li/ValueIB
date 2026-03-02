@@ -940,7 +940,7 @@
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
         <Param val="" valType="code" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="$'You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials'&amp;#10;" valType="str" updates="set every repeat" name="text"/>
+        <Param val="$'You are on ' + str(1) + ' of ' + str(num_total-100) + ' testing trials'&amp;#10;" valType="str" updates="set every repeat" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
         <Param val="" valType="num" updates="constant" name="wrapWidth"/>
