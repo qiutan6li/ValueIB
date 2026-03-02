@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on March 01, 2026, at 14:59
+    on March 02, 2026, at 03:49
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -521,7 +521,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         pre_test_path = "actual/ew_train.xlsx"
         pre_test_num = 100
         test_num = 600
-        num_total = 600
+        num_total = 700
     # Run 'Begin Experiment' code from shape_placement
     place1 = [0, 0.2]
     place2 = [0.19, 0.06]
@@ -1485,6 +1485,9 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-5.0);
+    # Run 'Begin Experiment' code from code_4
+    testing_keys = []
+    testing_corr = []
     horse_left_7 = visual.ImageStim(
         win=win,
         name='horse_left_7', 
@@ -6384,13 +6387,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 num_accurate = num_accurate + 1
                 counter = counter + 1
                 yes_money_opac = 1
-                reward = (counter/num_total)*8.4
             else:
                 msg = "Incorrect"
                 opac=1
                 counter = max(counter - 1, 0)
                 no_money_opac = 1
-                reward = (counter/num_total)*8.4
         else:
             msg = "Elapsed"  
             opac=0
@@ -6696,6 +6697,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     key_resp_18.keys = []
     key_resp_18.rt = []
     _key_resp_18_allKeys = []
+    # Run 'Begin Routine' code from code_13
+    num_completed = 0
+    counter = 0
+    num_accurate = 0
+    
     # store start times for transition_msg
     transition_msg.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     transition_msg.tStart = globalClock.getTime(format='float')
@@ -6881,7 +6887,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         shape3_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
         shape4_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
         shape5_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
-        NumTrialRemaining_test.setText('You are on ' + str(num_completed) + ' of ' + str(num_total) + ' testing trials'
+        NumTrialRemaining_test.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials'
         )
         # Run 'Begin Routine' code from code_4
         thisExp.addData('trial_index', trial_ind)
@@ -7191,6 +7197,9 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             x_pos_response_test = -0.6
         else:
             x_pos_response_test = 0.6
+            
+        testing_keys.append(key_resp_testing.keys)
+        testing_corr.append(key_resp_testing.corr)
         # check responses
         if key_resp_testing.keys in ['', [], None]:  # No response was made
             key_resp_testing.keys = None
@@ -7680,13 +7689,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 num_accurate = num_accurate + 1
                 counter = counter + 1
                 yes_money_opac = 1
-                reward = (counter/num_total)*8.4
             else:
                 msg = "Incorrect"
                 opac=1
                 counter = max(counter - 1, 0)
                 no_money_opac = 1
-                reward = (counter/num_total)*8.4
         else:
             msg = "Elapsed"  
             opac=0
@@ -8001,6 +8008,36 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     thisExp.addData('total_earned', total_earned)
     thisExp.addData('num_accurate', num_accurate)
     thisExp.addData('counter', counter)
+    # Run 'Begin Routine' code from code_14
+    import random
+    
+    if len(testing_keys) > 0:
+        selected = random.randint(0, len(testing_keys) - 1)
+        choice = testing_keys[selected]
+        correct = testing_corr[selected]
+        
+        # figure out which color they chose
+        if choice == "left":
+            chose_color = color_dict[reverse_dict["left"]]
+        elif choice == "right":
+            chose_color = color_dict[reverse_dict["right"]]
+        else:
+            chose_color = "none"
+        
+        if chose_color == "green":
+            bonus = 5
+        elif chose_color == "purple" and correct == 1:
+            bonus = 10
+        else:
+            bonus = 0
+        
+        thisExp.addData('selected_trial_index', selected)
+        thisExp.addData('selected_choice', choice)
+        thisExp.addData('selected_color', chose_color)
+        thisExp.addData('selected_correct', correct)
+        thisExp.addData('bonus', bonus)
+    else:
+        bonus = 0
     # store start times for End
     End.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     End.tStart = globalClock.getTime(format='float')
