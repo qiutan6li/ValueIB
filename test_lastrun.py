@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on March 02, 2026, at 05:16
+    on March 02, 2026, at 05:31
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -6885,7 +6885,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         shape3_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
         shape4_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
         shape5_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
-        NumTrialRemaining_test.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials'
+        NumTrialRemaining_test.setText('You are on ' + str(1) + ' of ' + str(num_total-80) + ' testing trials'
         )
         # Run 'Begin Routine' code from code_4
         thisExp.addData('trial_index', trial_ind)

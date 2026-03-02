@@ -442,6 +442,8 @@ var shape3_img_test;
 var shape4_img_test;
 var shape5_img_test;
 var NumTrialRemaining_test;
+var testing_keys;
+var testing_corr;
 var horse_left_7;
 var horse_right_7;
 var key_resp_testing;
@@ -583,12 +585,10 @@ async function experimentInit() {
       test_num = 10;
       num_total = 20;
   } else {
-      train_path = "actual/ew_train.xlsx";
-      test_path = "actual/ew_600_test.xlsx";
-      pre_test_path = "actual/ew_train.xlsx";
-      pre_test_num = 100;
+      train_path = "actual/train_original.xlsx";
+      test_path = "actual/600_test_original.xlsx";
       test_num = 600;
-      num_total = 600;
+      num_total = 700;
   }
   
   // Run 'Begin Experiment' code from shape_placement
@@ -2151,6 +2151,10 @@ async function experimentInit() {
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -5.0 
   });
+  
+  // Run 'Begin Experiment' code from code_4
+  testing_keys = [];
+  testing_corr = [];
   
   horse_left_7 = new visual.ImageStim({
     win : psychoJS.window,
@@ -7003,13 +7007,11 @@ function training_feedback_2RoutineBegin(snapshot) {
             num_accurate = (num_accurate + 1);
             counter = (counter + 1);
             yes_money_opac = 1;
-            reward = ((counter / num_total) * 8.4);
         } else {
             msg = "Incorrect";
             opac = 1;
             counter = Math.max((counter - 1), 0);
             no_money_opac = 1;
-            reward = ((counter / num_total) * 8.4);
         }
     } else {
         msg = "Elapsed";
@@ -7274,6 +7276,11 @@ function transition_msgRoutineBegin(snapshot) {
     key_resp_18.keys = undefined;
     key_resp_18.rt = undefined;
     _key_resp_18_allKeys = [];
+    // Run 'Begin Routine' code from code_13
+    num_completed = 0;
+    counter = 0;
+    num_accurate = 0;
+    
     psychoJS.experiment.addData('transition_msg.started', globalClock.getTime());
     transition_msgMaxDuration = null
     // keep track of which components have finished
@@ -7424,7 +7431,7 @@ function testing_trialRoutineBegin(snapshot) {
     shape3_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape3]) + ".png"));
     shape4_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape4]) + ".png"));
     shape5_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
-    NumTrialRemaining_test.setText((((("You are on " + num_completed.toString()) + " of ") + num_total.toString()) + " testing trials"));
+    NumTrialRemaining_test.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     // Run 'Begin Routine' code from code_4
     psychoJS.experiment.addData("trial_index", trial_ind);
     psychoJS.experiment.addData("type", "600_trials");
@@ -7682,6 +7689,8 @@ function testing_trialRoutineEnd(snapshot) {
     } else {
         x_pos_response_test = 0.6;
     }
+    testing_keys.push(key_resp_testing.keys);
+    testing_corr.push(key_resp_testing.corr);
     
     // was no response the correct answer?!
     if (key_resp_testing.keys === undefined) {
@@ -7741,7 +7750,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
     shape5_img_test_2.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
     response_indicator_3.setOpacity(opac);
     response_indicator_3.setPos([x_pos_response_test, (- 0.2)]);
-    NumTrialRemaining_test_2.setText((((("You are on " + num_completed.toString()) + " of ") + num_total.toString()) + " testing trials"));
+    NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     // Run 'Begin Routine' code from codetrainfeedback
     if (key_resp_testing.keys) {
         if (key_resp_testing.corr) {
@@ -8115,13 +8124,11 @@ function testing_feedbackRoutineBegin(snapshot) {
             num_accurate = (num_accurate + 1);
             counter = (counter + 1);
             yes_money_opac = 1;
-            reward = ((counter / num_total) * 8.4);
         } else {
             msg = "Incorrect";
             opac = 1;
             counter = Math.max((counter - 1), 0);
             no_money_opac = 1;
-            reward = ((counter / num_total) * 8.4);
         }
     } else {
         msg = "Elapsed";
@@ -8129,7 +8136,7 @@ function testing_feedbackRoutineBegin(snapshot) {
     }
     
     text_feedback_test.setText(msg);
-    NumTrialRemaining_testfeedback.setText((((("You are on " + num_completed.toString()) + " of ") + num_total.toString()) + " testing trials"));
+    NumTrialRemaining_testfeedback.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     medal_2.setOpacity(opac);
     medal_2.setPos([x_pos_medal_test, (- 0.3)]);
     response_indicator_4.setOpacity(opac);
@@ -8368,6 +8375,8 @@ function testing_feedbackRoutineEnd(snapshot) {
 var EndMaxDurationReached;
 var total_earned;
 var _key_resp_intro_10_allKeys;
+var chose_color;
+var bonus;
 var EndMaxDuration;
 var EndComponents;
 function EndRoutineBegin(snapshot) {
@@ -8396,6 +8405,37 @@ function EndRoutineBegin(snapshot) {
     psychoJS.experiment.addData("num_accurate", num_accurate);
     psychoJS.experiment.addData("counter", counter);
     
+    // Run 'Begin Routine' code from code_14
+    if (testing_keys.length > 0) {
+        var selected = Math.floor(Math.random() * testing_keys.length);
+        var choice = testing_keys[selected];
+        var correct = testing_corr[selected];
+        
+        var chose_color;
+        if (choice === "left") {
+            chose_color = color_dict[reverse_dict["left"]];
+        } else if (choice === "right") {
+            chose_color = color_dict[reverse_dict["right"]];
+        } else {
+            chose_color = "none";
+        }
+        
+        if (chose_color === "green") {
+            bonus = 5;
+        } else if (chose_color === "purple" && correct === 1) {
+            bonus = 10;
+        } else {
+            bonus = 0;
+        }
+        
+        psychoJS.experiment.addData('selected_trial_index', selected);
+        psychoJS.experiment.addData('selected_choice', choice);
+        psychoJS.experiment.addData('selected_color', chose_color);
+        psychoJS.experiment.addData('selected_correct', correct);
+        psychoJS.experiment.addData('bonus', bonus);
+    } else {
+        bonus = 0;
+    }
     psychoJS.experiment.addData('End.started', globalClock.getTime());
     EndMaxDuration = null
     // keep track of which components have finished
