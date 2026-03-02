@@ -940,7 +940,7 @@
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
         <Param val="" valType="code" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="$'You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials'" valType="str" updates="set every repeat" name="text"/>
+        <Param val="$'You are on hello' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials'" valType="str" updates="set every repeat" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
         <Param val="" valType="num" updates="constant" name="wrapWidth"/>
@@ -950,8 +950,8 @@
         <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
         <Param val="testing_keys = []&amp;#10;testing_corr = []" valType="extendedCode" updates="constant" name="Begin Experiment"/>
         <Param val="testing_keys = [];&amp;#10;testing_corr = [];&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
-        <Param val="if ((testing_trials.thisN === 0)) {&amp;#10;    num_completed = 0;&amp;#10;}&amp;#10;psychoJS.experiment.addData(&quot;trial_index&quot;, trial_ind);&amp;#10;psychoJS.experiment.addData(&quot;type&quot;, &quot;600_trials&quot;);&amp;#10;psychoJS.experiment.addData(&quot;num_completed&quot;, num_completed);&amp;#10;psychoJS.experiment.addData(&quot;counter&quot;, counter);&amp;#10;if ((location_dict[distr] === &quot;left&quot;)) {&amp;#10;    x_pos_medal_test = (- 0.6);&amp;#10;} else {&amp;#10;    x_pos_medal_test = 0.6;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
-        <Param val="if testing_trials.thisN == 0:&amp;#10;    num_completed = 0&amp;#10;&amp;#10;thisExp.addData('trial_index', trial_ind)&amp;#10;thisExp.addData('type', '600_trials')&amp;#10;thisExp.addData('num_completed', num_completed)&amp;#10;thisExp.addData('counter', counter)&amp;#10;&amp;#10;if location_dict[distr] == &quot;left&quot;:&amp;#10;    x_pos_medal_test = -0.6&amp;#10;else:&amp;#10;    x_pos_medal_test = 0.6" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="psychoJS.experiment.addData(&quot;trial_index&quot;, trial_ind);&amp;#10;psychoJS.experiment.addData(&quot;type&quot;, &quot;600_trials&quot;);&amp;#10;psychoJS.experiment.addData(&quot;num_completed&quot;, num_completed);&amp;#10;psychoJS.experiment.addData(&quot;counter&quot;, counter);&amp;#10;if ((location_dict[distr] === &quot;left&quot;)) {&amp;#10;    x_pos_medal_test = (- 0.6);&amp;#10;} else {&amp;#10;    x_pos_medal_test = 0.6;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="thisExp.addData('trial_index', trial_ind)&amp;#10;thisExp.addData('type', '600_trials')&amp;#10;thisExp.addData('num_completed', num_completed)&amp;#10;thisExp.addData('counter', counter)&amp;#10;&amp;#10;if location_dict[distr] == &quot;left&quot;:&amp;#10;    x_pos_medal_test = -0.6&amp;#10;else:&amp;#10;    x_pos_medal_test = 0.6" valType="extendedCode" updates="constant" name="Begin Routine"/>
         <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
         <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
         <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
