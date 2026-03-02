@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on March 02, 2026, at 03:49
+    on March 02, 2026, at 05:00
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -516,10 +516,8 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         test_num = 10
         num_total = 20
     else:
-        train_path = "actual/ew_train.xlsx"
-        test_path = "actual/ew_600_test.xlsx"
-        pre_test_path = "actual/ew_train.xlsx"
-        pre_test_num = 100
+        train_path = "actual/train_original.xlsx"
+        test_path = "actual/600_test_original.xlsx"
         test_num = 600
         num_total = 700
     # Run 'Begin Experiment' code from shape_placement
@@ -7233,8 +7231,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         shape5_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
         response_indicator_3.setOpacity(opac)
         response_indicator_3.setPos((x_pos_response_test, -0.2))
-        NumTrialRemaining_test_2.setText('You are on ' + str(num_completed) + ' of ' + str(num_total) + ' testing trials'
-        )
+        NumTrialRemaining_test_2.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
         # Run 'Begin Routine' code from codetrainfeedback
         if key_resp_testing.keys: 
             if key_resp_testing.corr: 
@@ -7698,8 +7695,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             msg = "Elapsed"  
             opac=0
         text_feedback_test.setText(msg)
-        NumTrialRemaining_testfeedback.setText('You are on ' + str(num_completed) + ' of ' + str(num_total) + ' testing trials'
-        )
+        NumTrialRemaining_testfeedback.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
         medal_2.setOpacity(opac)
         medal_2.setPos((x_pos_medal_test, -0.3))
         response_indicator_4.setOpacity(opac)
