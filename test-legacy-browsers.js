@@ -13,12 +13,12 @@ let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
 // Run 'Before Experiment' code from code_10
-risk_choices = [];
-risk_certain = [];
-risk_gamble = [];
-risk_certain_left = [];
-risk_opac = 0;
-x_pos_risk_response = 0;
+var risk_choices = [];
+var risk_certain = [];
+var risk_gamble = [];
+var risk_certain_left = [];
+var risk_opac = 0;
+var x_pos_risk_response = 0;
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -77,8 +77,8 @@ const color_dict = {[1]: distr_1_color, [2]: distr_2_color};
 
 
 // Run 'Before Experiment' code from opac_assignment
-opac_left = 0;
-opac_right = 0;
+var opac_left = 0;
+var opac_right = 0;
 
 // init psychoJS:
 const psychoJS = new PsychoJS({
