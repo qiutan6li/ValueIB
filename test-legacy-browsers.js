@@ -21,6 +21,7 @@ var risk_opac = 0;
 var x_pos_risk_response = 0;
 var left_distr;
 var right_distr;
+var reverse_dict;
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -642,7 +643,7 @@ async function experimentInit() {
     .entries(location_dict)
     .map(([key, value]) => [value, key]);
   
-  const reverse_dict = Object
+  reverse_dict = Object
     .fromEntries(reverse_arr);
     
   left_distr = reverse_dict["left"];
