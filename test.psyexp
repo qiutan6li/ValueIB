@@ -14842,7 +14842,7 @@
       </KeyboardComponent>
       <CodeComponent name="code_10" plugin="None">
         <Param val="risk_choices = []&amp;#10;risk_certain = []&amp;#10;risk_gamble = []&amp;#10;risk_certain_left = []&amp;#10;risk_opac = 0&amp;#10;x_pos_risk_response = 0" valType="extendedCode" updates="constant" name="Before Experiment"/>
-        <Param val="var risk_choices = [];&amp;#10;var risk_certain = [];&amp;#10;var risk_gamble = [];&amp;#10;var risk_certain_left = [];&amp;#10;var risk_opac = 0;&amp;#10;var x_pos_risk_response = 0;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="risk_choices = [];&amp;#10;risk_certain = [];&amp;#10;risk_gamble = [];&amp;#10;risk_certain_left = [];&amp;#10;risk_opac = 0;&amp;#10;x_pos_risk_response = 0;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
         <Param val="certain_left = (Math.random() &lt; 0.5);&amp;#10;if (certain_left) {&amp;#10;    left_text = &quot;$&quot; + certain_amount.toString() + &quot; for sure&quot;;&amp;#10;    right_text = &quot;$&quot; + gamble_amount.toString() + &quot; with a 50% chance&quot;;&amp;#10;} else {&amp;#10;    left_text = &quot;$&quot; + gamble_amount.toString() + &quot; with a 50% chance&quot;;&amp;#10;    right_text = &quot;$&quot; + certain_amount.toString() + &quot; for sure&quot;;&amp;#10;}&amp;#10;&amp;#10;response_made = false;&amp;#10;response_time = null;&amp;#10;x_pos_risk_response = 0;&amp;#10;risk_opac = 0;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
