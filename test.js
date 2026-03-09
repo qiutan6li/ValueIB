@@ -3206,17 +3206,20 @@ async function testing_trialsLoopEnd() {
   else
     currentLoop = psychoJS.experiment;  // so we use addData from the experiment
 
-  // --- Repeat missed trials (no response within time limit) ---
+  // --- Repeat missed (timed-out) trials ---
   myCount = myCount + 1;
-  psychoJS.experiment.addData("repeatRows_at_end", repeatRows);
+  psychoJS.experiment.addData('repeatRows_at_end', repeatRows.slice());
   if (repeatRows.length > 0 && myCount <= 3) {
-    repeatIndices = repeatRows;
+    repeatIndices = repeatRows.slice();
     repeatRows = [];
-    // Re-schedule the testing loop for the missed trials
+    // Insert repeat loop BEFORE the End routine by prepending to the scheduler queue
     const repeatLoopScheduler = new Scheduler(psychoJS);
-    flowScheduler.add(testing_trialsLoopBegin(repeatLoopScheduler));
-    flowScheduler.add(repeatLoopScheduler);
-    flowScheduler.add(testing_trialsLoopEnd);
+    // unshift inserts in order: [begin, scheduler, loopEnd] will run as begin→scheduler→loopEnd
+    flowScheduler._taskList.unshift(
+      testing_trialsLoopBegin(repeatLoopScheduler),
+      repeatLoopScheduler,
+      testing_trialsLoopEnd
+    );
   }
 
   return Scheduler.Event.NEXT;
@@ -9147,14 +9150,14 @@ function testing_trialRoutineEnd(snapshot) {
       }
       testing_keys.push(key_resp_testing.keys);
       testing_corr.push(key_resp_testing.corr);
-      // Store what color the person picked on this trial
+      // Store the chosen color at trial-time (dicts are correct here)
       var trial_chose_color;
-      if (key_resp_testing.keys === "left") {
+      if (key_resp_testing.keys === 'left') {
           trial_chose_color = color_dict[left_distr];
-      } else if (key_resp_testing.keys === "right") {
+      } else if (key_resp_testing.keys === 'right') {
           trial_chose_color = color_dict[right_distr];
       } else {
-          trial_chose_color = "none";
+          trial_chose_color = 'none';
       }
       testing_colors.push(trial_chose_color);
       
@@ -9563,6 +9566,10 @@ function testing_trial_responseRoutineEnd(snapshot) {
         }
       }
       psychoJS.experiment.addData('testing_trial_response.stopped', globalClock.getTime());
+      // Track missed trials for repeat pass
+      if (!key_resp_testing.keys) {
+          repeatRows.push(trial_ind - 1);
+      }
       if (routineForceEnded) {
           routineTimer.reset();} else if (testing_trial_responseMaxDurationReached) {
           testing_trial_responseClock.add(testing_trial_responseMaxDuration);
@@ -9844,23 +9851,21 @@ function EndRoutineBegin(snapshot) {
       // Run 'Begin Routine' code from tally_up
       total_earned = util.round(((counter / num_total) * 8.4), 2);
       
-      // Run 'Begin Routine' code from code_14 (compute bonus before setting text)
-      var bonus_color = "none";
+      // Run 'Begin Routine' code from code_14 (compute bonus BEFORE setText)
+      var bonus_color = 'none';
       if (testing_keys.length > 0) {
           var selected = Math.floor(Math.random() * testing_keys.length);
           var choice = testing_keys[selected];
           var correct = testing_corr[selected];
           var chose_color = testing_colors[selected];
-          bonus_color = chose_color || "none";
-          
-          if (chose_color === "green") {
+          bonus_color = chose_color || 'none';
+          if (chose_color === 'green') {
               bonus = 5;
-          } else if (chose_color === "purple" && correct === 1) {
+          } else if (chose_color === 'purple' && correct === 1) {
               bonus = 10;
           } else {
               bonus = 0;
           }
-          
           psychoJS.experiment.addData('selected_trial_index', selected);
           psychoJS.experiment.addData('selected_choice', choice);
           psychoJS.experiment.addData('selected_color', chose_color);
@@ -9870,7 +9875,7 @@ function EndRoutineBegin(snapshot) {
           bonus = 0;
       }
       
-      text_end.setText("Thank you for completing the experiment!\n\nOne of your trials was randomly selected to determine your bonus. You chose the " + bonus_color + " horse on that trial, earning you a bonus of $" + bonus.toString() + ".\n\nWe will be in touch shortly. Please press space to complete the experiment and you will be redirected back to Prolific.");
+      text_end.setText('Thank you for completing the experiment!\n\nOne of your trials was randomly selected for your bonus. You chose the ' + bonus_color + ' horse on that trial, earning you $' + bonus.toString() + '.' + '\n\nWe will be in touch shortly. Press space to complete and return to Prolific.');
       key_resp_intro_10.keys = undefined;
       key_resp_intro_10.rt = undefined;
       _key_resp_intro_10_allKeys = [];
