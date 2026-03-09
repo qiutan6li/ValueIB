@@ -29,7 +29,6 @@ var risk_opac = 0;
 var x_pos_risk_response = 0;
 var left_distr;
 var right_distr;
-var reverse_dict;
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -222,8 +221,6 @@ psychoJS.start({
     {'name': 'task/trial-sequences/mini/ew_mini.xlsx', 'path': 'task/trial-sequences/mini/ew_mini.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_600_test.xlsx', 'path': 'task/trial-sequences/actual/ew_600_test.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_train.xlsx', 'path': 'task/trial-sequences/actual/ew_train.xlsx'},
-    {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
-    {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
     {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
@@ -458,6 +455,7 @@ var shape5_img_test_12;
 var NumTrialRemaining_test_12;
 var testing_keys;
 var testing_corr;
+var testing_colors;
 var pretesting_keys;
 var pretesting_corr;
 var horse_left;
@@ -651,7 +649,7 @@ async function experimentInit() {
     .entries(location_dict)
     .map(([key, value]) => [value, key]);
   
-  reverse_dict = Object
+  const reverse_dict = Object
     .fromEntries(reverse_arr);
     
   left_distr = reverse_dict["left"];
@@ -2081,6 +2079,7 @@ async function experimentInit() {
   // Run 'Begin Experiment' code from code_16
   testing_keys = [];
   testing_corr = [];
+  testing_colors = [];
   pretesting_keys = [];
   pretesting_corr = [];
   
@@ -2364,7 +2363,7 @@ async function experimentInit() {
   text_transition = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_transition',
-    text: 'Training completed! \n\nWe are now moving to the testing phase.\nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\n\nPlease look at each option carefully and choose, as one of your choices will be randomly selected and paid out as a bonus.\n\nPress space to continue.',
+    text: 'Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
@@ -2457,6 +2456,7 @@ async function experimentInit() {
   // Run 'Begin Experiment' code from code_4
   testing_keys = [];
   testing_corr = [];
+  testing_colors = [];
   
   horse_left_7 = new visual.ImageStim({
     win : psychoJS.window,
@@ -3205,6 +3205,20 @@ async function testing_trialsLoopEnd() {
     currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
   else
     currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+
+  // --- Repeat missed trials (no response within time limit) ---
+  myCount = myCount + 1;
+  psychoJS.experiment.addData("repeatRows_at_end", repeatRows);
+  if (repeatRows.length > 0 && myCount <= 3) {
+    repeatIndices = repeatRows;
+    repeatRows = [];
+    // Re-schedule the testing loop for the missed trials
+    const repeatLoopScheduler = new Scheduler(psychoJS);
+    flowScheduler.add(testing_trialsLoopBegin(repeatLoopScheduler));
+    flowScheduler.add(repeatLoopScheduler);
+    flowScheduler.add(testing_trialsLoopEnd);
+  }
+
   return Scheduler.Event.NEXT;
 }
 
@@ -9133,6 +9147,16 @@ function testing_trialRoutineEnd(snapshot) {
       }
       testing_keys.push(key_resp_testing.keys);
       testing_corr.push(key_resp_testing.corr);
+      // Store what color the person picked on this trial
+      var trial_chose_color;
+      if (key_resp_testing.keys === "left") {
+          trial_chose_color = color_dict[left_distr];
+      } else if (key_resp_testing.keys === "right") {
+          trial_chose_color = color_dict[right_distr];
+      } else {
+          trial_chose_color = "none";
+      }
+      testing_colors.push(trial_chose_color);
       
       // was no response the correct answer?!
       if (key_resp_testing.keys === undefined) {
@@ -9820,29 +9844,14 @@ function EndRoutineBegin(snapshot) {
       // Run 'Begin Routine' code from tally_up
       total_earned = util.round(((counter / num_total) * 8.4), 2);
       
-      text_end.setText((("Thank you for completing the experiment! You have earned " + total_earned.toString()) + " dollars in bonus, and we will be in touch shortly. Please press space to complete the experiment and you will be redirected back to Prolific."));
-      key_resp_intro_10.keys = undefined;
-      key_resp_intro_10.rt = undefined;
-      _key_resp_intro_10_allKeys = [];
-      // Run 'Begin Routine' code from store_correct
-      psychoJS.experiment.addData("total_earned", total_earned);
-      psychoJS.experiment.addData("num_accurate", num_accurate);
-      psychoJS.experiment.addData("counter", counter);
-      
-      // Run 'Begin Routine' code from code_14
+      // Run 'Begin Routine' code from code_14 (compute bonus before setting text)
+      var bonus_color = "none";
       if (testing_keys.length > 0) {
           var selected = Math.floor(Math.random() * testing_keys.length);
           var choice = testing_keys[selected];
           var correct = testing_corr[selected];
-          
-          var chose_color;
-          if (choice === "left") {
-              chose_color = color_dict[reverse_dict["left"]];
-          } else if (choice === "right") {
-              chose_color = color_dict[reverse_dict["right"]];
-          } else {
-              chose_color = "none";
-          }
+          var chose_color = testing_colors[selected];
+          bonus_color = chose_color || "none";
           
           if (chose_color === "green") {
               bonus = 5;
@@ -9860,6 +9869,15 @@ function EndRoutineBegin(snapshot) {
       } else {
           bonus = 0;
       }
+      
+      text_end.setText("Thank you for completing the experiment!\n\nOne of your trials was randomly selected to determine your bonus. You chose the " + bonus_color + " horse on that trial, earning you a bonus of $" + bonus.toString() + ".\n\nWe will be in touch shortly. Please press space to complete the experiment and you will be redirected back to Prolific.");
+      key_resp_intro_10.keys = undefined;
+      key_resp_intro_10.rt = undefined;
+      _key_resp_intro_10_allKeys = [];
+      // Run 'Begin Routine' code from store_correct
+      psychoJS.experiment.addData("total_earned", total_earned);
+      psychoJS.experiment.addData("num_accurate", num_accurate);
+      psychoJS.experiment.addData("counter", counter);
       psychoJS.experiment.addData('End.started', globalClock.getTime());
       EndMaxDuration = null
       // keep track of which components have finished
