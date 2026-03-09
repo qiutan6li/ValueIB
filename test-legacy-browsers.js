@@ -217,6 +217,8 @@ psychoJS.start({
     {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
     {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
+    {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
+    {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/stimuli/money/no_money_mid.png', 'path': 'task/stimuli/money/no_money_mid.png'},
     {'name': 'task/stimuli/money/yes_money_mid.png', 'path': 'task/stimuli/money/yes_money_mid.png'},
     {'name': 'task/stimuli/horses/green.png', 'path': 'task/stimuli/horses/green.png'},
@@ -2353,7 +2355,7 @@ async function experimentInit() {
   text_transition = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_transition',
-    text: 'Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
+    text: 'Training completed! \n\nWe are now moving to the testing phase.\nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\n\nPlease look at each option carefully and choose, as one of your choices will be randomly selected and paid out as a bonus.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
