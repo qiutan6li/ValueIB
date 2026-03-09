@@ -3065,15 +3065,7 @@ function risk_taskRoutineEachFrame() {
     if (Header.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
-    if (Header.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      Header.tStop = t;  // not accounting for scr refresh
-      Header.frameNStop = frameN;  // exact frame index
-      // update status
-      Header.status = PsychoJS.Status.FINISHED;
-      Header.setAutoDraw(false);
-    }
+
     
     
     // *Left_Option* updates
@@ -3090,15 +3082,7 @@ function risk_taskRoutineEachFrame() {
     if (Left_Option.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
-    if (Left_Option.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      Left_Option.tStop = t;  // not accounting for scr refresh
-      Left_Option.frameNStop = frameN;  // exact frame index
-      // update status
-      Left_Option.status = PsychoJS.Status.FINISHED;
-      Left_Option.setAutoDraw(false);
-    }
+
     
     
     // *text_4* updates
@@ -3115,15 +3099,7 @@ function risk_taskRoutineEachFrame() {
     if (text_4.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
-    if (text_4.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      text_4.tStop = t;  // not accounting for scr refresh
-      text_4.frameNStop = frameN;  // exact frame index
-      // update status
-      text_4.status = PsychoJS.Status.FINISHED;
-      text_4.setAutoDraw(false);
-    }
+
     
     
     // *Instructions* updates
@@ -3140,15 +3116,7 @@ function risk_taskRoutineEachFrame() {
     if (Instructions.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
-    if (Instructions.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      Instructions.tStop = t;  // not accounting for scr refresh
-      Instructions.frameNStop = frameN;  // exact frame index
-      // update status
-      Instructions.status = PsychoJS.Status.FINISHED;
-      Instructions.setAutoDraw(false);
-    }
+
     
     
     // *Response_Indicator* updates
@@ -3165,15 +3133,7 @@ function risk_taskRoutineEachFrame() {
     if (Response_Indicator.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
-    if (Response_Indicator.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      Response_Indicator.tStop = t;  // not accounting for scr refresh
-      Response_Indicator.frameNStop = frameN;  // exact frame index
-      // update status
-      Response_Indicator.status = PsychoJS.Status.FINISHED;
-      Response_Indicator.setAutoDraw(false);
-    }
+
     
     // check for quit (typically the Esc key)
     if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
