@@ -2984,7 +2984,7 @@ function risk_taskRoutineBegin(snapshot) {
     risk_opac = 0;
     Left_Option.setText(left_text);
     text_4.setText(right_text);
-    Response_Indicator.setOpacity($risk_opac);
+    Response_Indicator.setOpacity(risk_opac);
     Response_Indicator.setPos([x_pos_risk_response, (- 0.15)]);
     psychoJS.experiment.addData('risk_task.started', globalClock.getTime());
     risk_taskMaxDuration = null
