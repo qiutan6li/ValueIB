@@ -221,17 +221,19 @@ psychoJS.start({
     {'name': 'task/trial-sequences/mini/ew_mini.xlsx', 'path': 'task/trial-sequences/mini/ew_mini.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_600_test.xlsx', 'path': 'task/trial-sequences/actual/ew_600_test.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_train.xlsx', 'path': 'task/trial-sequences/actual/ew_train.xlsx'},
-    {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
-    {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/stimuli/money/no_money_mid.png', 'path': 'task/stimuli/money/no_money_mid.png'},
     {'name': 'task/stimuli/money/yes_money_mid.png', 'path': 'task/stimuli/money/yes_money_mid.png'},
     {'name': 'task/stimuli/horses/green.png', 'path': 'task/stimuli/horses/green.png'},
     {'name': 'task/stimuli/horses/purple.png', 'path': 'task/stimuli/horses/purple.png'},
+    {'name': 'task/stimuli/horses/green_payoff.png', 'path': 'task/stimuli/horses/green_payoff.png'},
+    {'name': 'task/stimuli/horses/purple_payoff.png', 'path': 'task/stimuli/horses/purple_payoff.png'},
+    {'name': 'task/stimuli/expert/expert.png', 'path': 'task/stimuli/expert/expert.png'},
     {'name': 'task/stimuli/medal/medal.png', 'path': 'task/stimuli/medal/medal.png'},
     {'name': 'task/stimuli/shapes/circle.png', 'path': 'task/stimuli/shapes/circle.png'},
     {'name': 'task/stimuli/shapes/pentagon.png', 'path': 'task/stimuli/shapes/pentagon.png'},
     {'name': 'task/stimuli/shapes/square.png', 'path': 'task/stimuli/shapes/square.png'},
     {'name': 'task/stimuli/shapes/triangle.png', 'path': 'task/stimuli/shapes/triangle.png'},
+    {'name': 'task/stimuli/shapes/star.png', 'path': 'task/stimuli/shapes/star.png'},
   ]
 });
 
