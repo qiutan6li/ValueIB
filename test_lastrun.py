@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on March 09, 2026, at 02:48
+    on March 09, 2026, at 03:38
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -38,6 +38,8 @@ risk_choices = []
 risk_certain = []
 risk_gamble = []
 risk_certain_left = []
+risk_opac = 0
+x_pos_risk_response = 0
 # Run 'Before Experiment' code from assignment
 shapes = ["triangle", "circle", "pentagon", "square"]
 selected_shapes = []
@@ -1572,7 +1574,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_transition = visual.TextStim(win=win, name='text_transition',
         text='Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
         font='Arial',
-        pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -7172,7 +7174,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         horse_right_46.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         response_indicator_21.setOpacity(opac)
         response_indicator_21.setPos((x_pos_response_test, -0.2))
-        NumTrialRemaining_test_13.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        NumTrialRemaining_test_13.setText('You are on ' + str(num_completed) + ' of 10 training trials')
         # Run 'Begin Routine' code from codetrainfeedback_2
         if key_resp_pretesting.keys: 
             if key_resp_pretesting.corr: 
@@ -7636,7 +7638,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             msg = "Elapsed"  
             opac=0
         text_feedback_test_5.setText(msg)
-        NumTrialRemaining_testfeedback_6.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        NumTrialRemaining_testfeedback_6.setText('You are on ' + str(num_completed) + ' of 10 training trials')
         medal_7.setOpacity(opac)
         medal_7.setPos((x_pos_medal_test, -0.3))
         response_indicator_23.setOpacity(opac)
@@ -8647,7 +8649,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         horse_right_8.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         response_indicator_3.setOpacity(opac)
         response_indicator_3.setPos((x_pos_response_test, -0.2))
-        NumTrialRemaining_test_2.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
+        NumTrialRemaining_test_2.setText('You are on ' + str(num_completed) + ' of ' + str(num_total-100) + ' testing trials')
         # Run 'Begin Routine' code from codetrainfeedback
         if key_resp_testing.keys: 
             if key_resp_testing.corr: 
@@ -9110,7 +9112,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         else:
             msg = "Elapsed"  
             opac=0
-        NumTrialRemaining_testfeedback.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
+        NumTrialRemaining_testfeedback.setText('You are on ' + str(num_completed) + ' of ' + str(num_total-100) + ' testing trials')
         response_indicator_4.setOpacity(opac)
         response_indicator_4.setPos((x_pos_response_test, -0.2))
         horse_left_9.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
