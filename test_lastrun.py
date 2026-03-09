@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
-    on March 02, 2026, at 06:19
+    on March 09, 2026, at 02:48
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -37,6 +37,7 @@ from psychopy.hardware import keyboard
 risk_choices = []
 risk_certain = []
 risk_gamble = []
+risk_certain_left = []
 # Run 'Before Experiment' code from assignment
 shapes = ["triangle", "circle", "pentagon", "square"]
 selected_shapes = []
@@ -451,14 +452,42 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     key_resp_4 = keyboard.Keyboard(deviceName='defaultKeyboard')
     
     # --- Initialize components for Routine "risk_task" ---
+    key_resp_17 = keyboard.Keyboard(deviceName='defaultKeyboard')
+    Header = visual.TextStim(win=win, name='Header',
+        text='I would rather have:',
+        font='Arial',
+        pos=(0, 0.25), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-2.0);
+    Left_Option = visual.TextStim(win=win, name='Left_Option',
+        text='',
+        font='Arial',
+        pos=(-0.35, 0), draggable=False, height=0.06, wrapWidth=0.4, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-3.0);
     text_4 = visual.TextStim(win=win, name='text_4',
         text='',
         font='Arial',
-        pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        pos=(0.35, 0), draggable=False, height=0.06, wrapWidth=0.4, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
-        depth=0.0);
-    key_resp_17 = keyboard.Keyboard(deviceName='defaultKeyboard')
+        depth=-4.0);
+    Instructions = visual.TextStim(win=win, name='Instructions',
+        text='Press the LEFT arrow key to choose the left option, or the RIGHT arrow key to choose the right option.',
+        font='Arial',
+        pos=(0, -0.3), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-5.0);
+    Response_Indicator = visual.ShapeStim(
+        win=win, name='Response_Indicator',
+        size=(0.05, 0.05), vertices='triangle',
+        ori=0.0, pos=[0,0], draggable=False, anchor='center',
+        lineWidth=1.0,
+        colorSpace='rgb', lineColor='white', fillColor='white',
+        opacity=1.0, depth=-6.0, interpolate=True)
     
     # --- Initialize components for Routine "screening" ---
     text_screening = visual.TextStim(win=win, name='text_screening',
@@ -496,7 +525,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     left_distr = reverse_dict['left']
     right_distr = reverse_dict['right']
     text_intro = visual.TextStim(win=win, name='text_intro',
-        text='Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n\n\nIf you choose the green horse, you will receive 5 dollars regardless of whether you are correct or not.\nIf you choose the purple horse, you will receive 10 dollars if correct, but 0 dollars if incorrect.\n\nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
+        text='Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
         font='Open Sans',
         pos=(0, 0), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -539,7 +568,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_2 = visual.ImageStim(
         win=win,
         name='horse_left_2', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -547,7 +576,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_2 = visual.ImageStim(
         win=win,
         name='horse_right_2', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -555,7 +584,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape1_img_intro = visual.ImageStim(
         win=win,
         name='shape1_img_intro', 
-        image='task/stimuli/shapes/' + shape_1 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -563,7 +592,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape2_img_intro = visual.ImageStim(
         win=win,
         name='shape2_img_intro', 
-        image='task/stimuli/shapes/' + shape_2 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -571,7 +600,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape3_img_intro = visual.ImageStim(
         win=win,
         name='shape3_img_intro', 
-        image='task/stimuli/shapes/' + shape_3 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -579,7 +608,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape4_img_intro = visual.ImageStim(
         win=win,
         name='shape4_img_intro', 
-        image='task/stimuli/shapes/' + shape_4 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -602,17 +631,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_15 = visual.ImageStim(
         win=win,
         name='horse_left_15', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
     key_resp_intro_6 = keyboard.Keyboard(deviceName='defaultKeyboard')
     text_intro_14 = visual.TextStim(win=win, name='text_intro_14',
-        text='The ' + shape_4 + ' card is a strong indicator that the ' + color_dict[1] + ' horse is going to win. The ' + shape_3 + ' card is also an indicator that the ' + color_dict[1] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_4 + ' card. Press the space key to continue.' 
-    
-    
-    ,
+        text='',
         font='Open Sans',
         pos=(0, 0.15), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -621,7 +647,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_16 = visual.ImageStim(
         win=win,
         name='horse_right_16', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
@@ -629,7 +655,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape3_img_intro_new = visual.ImageStim(
         win=win,
         name='shape3_img_intro_new', 
-        image='task/stimuli/shapes/' + shape_3 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -637,7 +663,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape4_img_intro_new = visual.ImageStim(
         win=win,
         name='shape4_img_intro_new', 
-        image='task/stimuli/shapes/' + shape_4 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -647,15 +673,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_15 = visual.ImageStim(
         win=win,
         name='horse_right_15', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
     key_resp_intro_7 = keyboard.Keyboard(deviceName='defaultKeyboard')
     text_intro_15 = visual.TextStim(win=win, name='text_intro_15',
-        text='The ' + shape_1 + ' card is a strong indicator that the ' + color_dict[2] + ' horse is going to win. The ' + shape_2 + ' card is also an indicator that the ' + color_dict[2] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_1 + ' card. Press the space key to continue.' 
-    ,
+        text='',
         font='Open Sans',
         pos=(0, 0.15), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -664,7 +689,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_16 = visual.ImageStim(
         win=win,
         name='horse_left_16', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
@@ -672,7 +697,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape1_img_intro_new = visual.ImageStim(
         win=win,
         name='shape1_img_intro_new', 
-        image='task/stimuli/shapes/' + shape_1 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -680,7 +705,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape2_img_intro_new = visual.ImageStim(
         win=win,
         name='shape2_img_intro_new', 
-        image='task/stimuli/shapes/' + shape_2 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -697,7 +722,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_10 = visual.ImageStim(
         win=win,
         name='horse_left_10', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -705,7 +730,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_10 = visual.ImageStim(
         win=win,
         name='horse_right_10', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -715,7 +740,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_demo', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
@@ -723,7 +748,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_demo', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-5.0)
@@ -731,7 +756,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_demo', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-6.0)
@@ -739,7 +764,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_demo', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-7.0)
@@ -747,7 +772,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_demo', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-8.0)
@@ -763,7 +788,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_11 = visual.ImageStim(
         win=win,
         name='horse_left_11', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -771,7 +796,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_11 = visual.ImageStim(
         win=win,
         name='horse_right_11', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -780,7 +805,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_demo_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-2.0)
@@ -788,7 +813,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_demo_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-3.0)
@@ -796,7 +821,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_demo_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
@@ -804,7 +829,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_demo_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-5.0)
@@ -812,7 +837,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_demo_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-6.0)
@@ -839,99 +864,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-10.0);
     
-    # --- Initialize components for Routine "Intro_7" ---
-    horse_left_13 = visual.ImageStim(
-        win=win,
-        name='horse_left_13', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
-        ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=0.0)
-    horse_right_13 = visual.ImageStim(
-        win=win,
-        name='horse_right_13', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
-        ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-1.0)
-    shape1_img_demo_4 = visual.ImageStim(
-        win=win,
-        name='shape1_img_demo_4', 
-        image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-2.0)
-    shape2_img_demo_4 = visual.ImageStim(
-        win=win,
-        name='shape2_img_demo_4', 
-        image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-3.0)
-    shape3_img_demo_4 = visual.ImageStim(
-        win=win,
-        name='shape3_img_demo_4', 
-        image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-4.0)
-    shape4_img_demo_4 = visual.ImageStim(
-        win=win,
-        name='shape4_img_demo_4', 
-        image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-5.0)
-    shape5_img_demo_4 = visual.ImageStim(
-        win=win,
-        name='shape5_img_demo_4', 
-        image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-6.0)
-    text_intro_10 = visual.TextStim(win=win, name='text_intro_10',
-        text='Lastly, you will see the actual outcome of the race for that given trial. ',
-        font='Open Sans',
-        pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
-        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
-        languageStyle='LTR',
-        depth=-7.0);
-    text_intro_11 = visual.TextStim(win=win, name='text_intro_11',
-        text='While the cards that appear will more often than not indicate which horse will win, sometimes the less favored horse will win by chance. Press space to continue.\n',
-        font='Open Sans',
-        pos=(0, -0.4), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
-        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
-        languageStyle='LTR',
-        depth=-8.0);
-    key_resp_3 = keyboard.Keyboard(deviceName='defaultKeyboard')
-    medal_demo = visual.ImageStim(
-        win=win,
-        name='medal_demo', 
-        image='task/stimuli/medal/medal.png', mask=None, anchor='center',
-        ori=0.0, pos=[0,0], draggable=False, size=(0.25, 0.25),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-10.0)
-    response_indicator_7 = visual.ShapeStim(
-        win=win, name='response_indicator_7',
-        size=(0.05, 0.05), vertices='triangle',
-        ori=0.0, pos=[0,0], draggable=False, anchor='center',
-        lineWidth=1.0,
-        colorSpace='rgb', lineColor='white', fillColor='white',
-        opacity=1.0, depth=-11.0, interpolate=True)
-    
     # --- Initialize components for Routine "Intro_8" ---
     horse_left_40 = visual.ImageStim(
         win=win,
         name='horse_left_40', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -939,7 +876,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_40 = visual.ImageStim(
         win=win,
         name='horse_right_40', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -948,7 +885,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_demo_10', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-2.0)
@@ -956,7 +893,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_demo_10', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-3.0)
@@ -964,7 +901,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_demo_10', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
@@ -972,7 +909,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_demo_10', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-5.0)
@@ -980,12 +917,12 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_demo_10', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-6.0)
     text_intro_12 = visual.TextStim(win=win, name='text_intro_12',
-        text='For example, this set of cards provides a lot of evidence that the ' + color_dict[2] + ' horse will win. More often than not, the ' + color_dict[2] + ' horse will win when you see these cards.',
+        text='',
         font='Open Sans',
         pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=1.2, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -999,27 +936,19 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-8.0);
     key_resp_13 = keyboard.Keyboard(deviceName='defaultKeyboard')
-    medal_demo_5 = visual.ImageStim(
-        win=win,
-        name='medal_demo_5', 
-        image='task/stimuli/medal/medal.png', mask=None, anchor='center',
-        ori=0.0, pos=[0,0], draggable=False, size=(0.25, 0.25),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-10.0)
     response_indicator_19 = visual.ShapeStim(
         win=win, name='response_indicator_19',
         size=(0.05, 0.05), vertices='triangle',
         ori=0.0, pos=[0,0], draggable=False, anchor='center',
         lineWidth=1.0,
         colorSpace='rgb', lineColor='white', fillColor='white',
-        opacity=1.0, depth=-11.0, interpolate=True)
+        opacity=1.0, depth=-10.0, interpolate=True)
     
     # --- Initialize components for Routine "Intro_9" ---
     horse_left_42 = visual.ImageStim(
         win=win,
         name='horse_left_42', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1027,7 +956,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_42 = visual.ImageStim(
         win=win,
         name='horse_right_42', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1036,7 +965,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_demo_12', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-2.0)
@@ -1044,7 +973,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_demo_12', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-3.0)
@@ -1052,7 +981,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_demo_12', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
@@ -1060,7 +989,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_demo_12', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-5.0)
@@ -1068,12 +997,12 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_demo_12', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-6.0)
     text_intro_17 = visual.TextStim(win=win, name='text_intro_17',
-        text='However, sometimes the ' + color_dict[1] + ' horse will win by chance when you see these cards.',
+        text='',
         font='Open Sans',
         pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -1087,32 +1016,19 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-8.0);
     key_resp_15 = keyboard.Keyboard(deviceName='defaultKeyboard')
-    medal_demo_7 = visual.ImageStim(
-        win=win,
-        name='medal_demo_7', 
-        image='task/stimuli/medal/medal.png', mask=None, anchor='center',
-        ori=0.0, pos=[0,0], draggable=False, size=(0.25, 0.25),
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-10.0)
     
     # --- Initialize components for Routine "reminder_1" ---
     horse_left_18 = visual.ImageStim(
         win=win,
         name='horse_left_18', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
     key_resp_intro_8 = keyboard.Keyboard(deviceName='defaultKeyboard')
     text_intro_18 = visual.TextStim(win=win, name='text_intro_18',
-        text='As a reminder, the ' + shape_4 + ' card is a strong indicator that the ' + color_dict[1] + ' horse is going to win. The ' + shape_3 + ' card is also an indicator that the ' + color_dict[1] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_4 + ' card. Press the space key to continue.' 
-    
-    
-    
-    
-    ,
+        text='',
         font='Open Sans',
         pos=(0, 0.15), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -1121,7 +1037,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_18 = visual.ImageStim(
         win=win,
         name='horse_right_18', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
@@ -1129,7 +1045,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape_3_img_intro_3_new = visual.ImageStim(
         win=win,
         name='shape_3_img_intro_3_new', 
-        image='task/stimuli/shapes/' + shape_3 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1137,7 +1053,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape4_img_intro_3_new = visual.ImageStim(
         win=win,
         name='shape4_img_intro_3_new', 
-        image='task/stimuli/shapes/' + shape_4 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1147,15 +1063,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_19 = visual.ImageStim(
         win=win,
         name='horse_right_19', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
     key_resp_intro_9 = keyboard.Keyboard(deviceName='defaultKeyboard')
     text_intro_19 = visual.TextStim(win=win, name='text_intro_19',
-        text='As a reminder, the ' + shape_1 + ' card is a strong indicator that the ' + color_dict[2] + ' horse is going to win. The ' + shape_2 + ' card is also an indicator that the ' + color_dict[2] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_1 + ' card. Press the space key to continue.' 
-    ,
+        text='',
         font='Open Sans',
         pos=(0, 0.15), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -1164,7 +1079,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_19 = visual.ImageStim(
         win=win,
         name='horse_left_19', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=1.0,
         flipHoriz=False, flipVert=False,
@@ -1172,7 +1087,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape1_img_intro_3_new = visual.ImageStim(
         win=win,
         name='shape1_img_intro_3_new', 
-        image='task/stimuli/shapes/' + shape_1 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1180,7 +1095,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     shape2_img_intro_3_new = visual.ImageStim(
         win=win,
         name='shape2_img_intro_3_new', 
-        image='task/stimuli/shapes/' + shape_2 + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=[0,0], draggable=False, size=(0.2, 0.25),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1188,7 +1103,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # --- Initialize components for Routine "Intro_10" ---
     text_intro_30 = visual.TextStim(win=win, name='text_intro_30',
-        text='We will now complete 100 training trials. In these trials, you have unlimited time to view the cards. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
+        text='We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
         font='Open Sans',
         pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
@@ -1425,9 +1340,237 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-8.0);
     
+    # --- Initialize components for Routine "transition_msg1" ---
+    text_tra = visual.TextStim(win=win, name='text_tra',
+        text='You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nPress space to continue.',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=0.0);
+    key = keyboard.Keyboard(deviceName='defaultKeyboard')
+    
+    # --- Initialize components for Routine "pretesting_trial" ---
+    shape1_img_test_12 = visual.ImageStim(
+        win=win,
+        name='shape1_img_test_12', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=0.0)
+    shape2_img_test_12 = visual.ImageStim(
+        win=win,
+        name='shape2_img_test_12', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-1.0)
+    shape3_img_test_12 = visual.ImageStim(
+        win=win,
+        name='shape3_img_test_12', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-2.0)
+    shape4_img_test_12 = visual.ImageStim(
+        win=win,
+        name='shape4_img_test_12', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-3.0)
+    shape5_img_test_12 = visual.ImageStim(
+        win=win,
+        name='shape5_img_test_12', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-4.0)
+    NumTrialRemaining_test_12 = visual.TextStim(win=win, name='NumTrialRemaining_test_12',
+        text='',
+        font='Open Sans',
+        pos=(0, -0.4), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-5.0);
+    # Run 'Begin Experiment' code from code_16
+    testing_keys = []
+    testing_corr = []
+    
+    pretesting_keys = []
+    pretesting_corr = []
+    horse_left = visual.ImageStim(
+        win=win,
+        name='horse_left', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-7.0)
+    horse_right = visual.ImageStim(
+        win=win,
+        name='horse_right', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-8.0)
+    key_resp_pretesting = keyboard.Keyboard(deviceName='defaultKeyboard')
+    text_intro1111_2 = visual.TextStim(win=win, name='text_intro1111_2',
+        text='Press left or right to make a prediction. ',
+        font='Open Sans',
+        pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-10.0);
+    
+    # --- Initialize components for Routine "pretesting_trial_response" ---
+    shape1_img_test_13 = visual.ImageStim(
+        win=win,
+        name='shape1_img_test_13', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=0.0)
+    shape2_img_test_13 = visual.ImageStim(
+        win=win,
+        name='shape2_img_test_13', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-1.0)
+    shape3_img_test_13 = visual.ImageStim(
+        win=win,
+        name='shape3_img_test_13', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-2.0)
+    shape4_img_test_13 = visual.ImageStim(
+        win=win,
+        name='shape4_img_test_13', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-3.0)
+    shape5_img_test_13 = visual.ImageStim(
+        win=win,
+        name='shape5_img_test_13', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-4.0)
+    horse_left_46 = visual.ImageStim(
+        win=win,
+        name='horse_left_46', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-5.0)
+    horse_right_46 = visual.ImageStim(
+        win=win,
+        name='horse_right_46', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-6.0)
+    response_indicator_21 = visual.ShapeStim(
+        win=win, name='response_indicator_21',
+        size=(0.05, 0.05), vertices='triangle',
+        ori=0.0, pos=[0,0], draggable=False, anchor='center',
+        lineWidth=1.0,
+        colorSpace='rgb', lineColor='white', fillColor='white',
+        opacity=1.0, depth=-7.0, interpolate=True)
+    NumTrialRemaining_test_13 = visual.TextStim(win=win, name='NumTrialRemaining_test_13',
+        text='',
+        font='Open Sans',
+        pos=(0, -0.4), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-8.0);
+    text_intro111_2 = visual.TextStim(win=win, name='text_intro111_2',
+        text='Press left or right to make a prediction. ',
+        font='Open Sans',
+        pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-9.0);
+    # Run 'Begin Experiment' code from codetrainfeedback_2
+    msg=' '
+    opac= 0
+    
+    # --- Initialize components for Routine "pretesting_feedback" ---
+    # Run 'Begin Experiment' code from code_test_feedback_5
+    msg=''
+    text_feedback_test_5 = visual.TextStim(win=win, name='text_feedback_test_5',
+        text='',
+        font='Open Sans',
+        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-1.0);
+    NumTrialRemaining_testfeedback_6 = visual.TextStim(win=win, name='NumTrialRemaining_testfeedback_6',
+        text='',
+        font='Open Sans',
+        pos=(0, -0.4), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-2.0);
+    medal_7 = visual.ImageStim(
+        win=win,
+        name='medal_7', 
+        image='task/stimuli/medal/medal.png', mask=None, anchor='center',
+        ori=0.0, pos=[0,0], draggable=False, size=(0.25, 0.25),
+        color=[1,1,1], colorSpace='rgb', opacity=1.0,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-3.0)
+    response_indicator_23 = visual.ShapeStim(
+        win=win, name='response_indicator_23',
+        size=(0.05, 0.05), vertices='triangle',
+        ori=0.0, pos=[0,0], draggable=False, anchor='center',
+        lineWidth=1.0,
+        colorSpace='rgb', lineColor='white', fillColor='white',
+        opacity=1.0, depth=-4.0, interpolate=True)
+    horse_left_47 = visual.ImageStim(
+        win=win,
+        name='horse_left_47', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-5.0)
+    horse_right_47 = visual.ImageStim(
+        win=win,
+        name='horse_right_47', 
+        image='default.png', mask=None, anchor='center',
+        ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=-6.0)
+    key_resp_19 = keyboard.Keyboard(deviceName='defaultKeyboard')
+    textintro1_2 = visual.TextStim(win=win, name='textintro1_2',
+        text='Press space to proceed to the next trial. ',
+        font='Open Sans',
+        pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-8.0);
+    
     # --- Initialize components for Routine "transition_msg" ---
     text_transition = visual.TextStim(win=win, name='text_transition',
-        text='Training completed! \nWe are now moving to the testing phase.\nPress space to continue.',
+        text='Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
         font='Arial',
         pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
@@ -1440,7 +1583,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_test', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=0.0)
@@ -1448,7 +1591,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_test', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
@@ -1456,7 +1599,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_test', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-2.0)
@@ -1464,7 +1607,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_test', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-3.0)
@@ -1472,7 +1615,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_test', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
@@ -1489,7 +1632,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_left_7 = visual.ImageStim(
         win=win,
         name='horse_left_7', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1497,7 +1640,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_7 = visual.ImageStim(
         win=win,
         name='horse_right_7', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1516,7 +1659,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape1_img_test_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place1[0], place1[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=0.0)
@@ -1524,7 +1667,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape2_img_test_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place2[0], place2[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-1.0)
@@ -1532,7 +1675,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape3_img_test_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place3[0], place3[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-2.0)
@@ -1540,7 +1683,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape4_img_test_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place4[0], place4[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-3.0)
@@ -1548,14 +1691,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         win=win,
         name='shape5_img_test_2', 
         image='default.png', mask=None, anchor='center',
-        ori=0.0, pos=(place5[0], place5[1]), draggable=False, size=(size[0], size[1]),
+        ori=0.0, pos=[0,0], draggable=False, size=1.0,
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-4.0)
     horse_left_8 = visual.ImageStim(
         win=win,
         name='horse_left_8', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1563,7 +1706,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     horse_right_8 = visual.ImageStim(
         win=win,
         name='horse_right_8', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
@@ -1596,51 +1739,36 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # --- Initialize components for Routine "testing_feedback" ---
     # Run 'Begin Experiment' code from code_test_feedback
     msg=''
-    text_feedback_test = visual.TextStim(win=win, name='text_feedback_test',
-        text='',
-        font='Open Sans',
-        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
-        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
-        languageStyle='LTR',
-        depth=-1.0);
     NumTrialRemaining_testfeedback = visual.TextStim(win=win, name='NumTrialRemaining_testfeedback',
         text='',
         font='Open Sans',
         pos=(0, -0.4), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
-        depth=-2.0);
-    medal_2 = visual.ImageStim(
-        win=win,
-        name='medal_2', 
-        image='task/stimuli/medal/medal.png', mask=None, anchor='center',
-        ori=0.0, pos=[0,0], draggable=False, size=(0.25, 0.25),
-        color=[1,1,1], colorSpace='rgb', opacity=1.0,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-3.0)
+        depth=-1.0);
     response_indicator_4 = visual.ShapeStim(
         win=win, name='response_indicator_4',
         size=(0.05, 0.05), vertices='triangle',
         ori=0.0, pos=[0,0], draggable=False, anchor='center',
         lineWidth=1.0,
         colorSpace='rgb', lineColor='white', fillColor='white',
-        opacity=1.0, depth=-4.0, interpolate=True)
+        opacity=1.0, depth=-2.0, interpolate=True)
     horse_left_9 = visual.ImageStim(
         win=win,
         name='horse_left_9', 
-        image='task/stimuli/horses/' + color_dict[left_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(-0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-5.0)
+        texRes=128.0, interpolate=True, depth=-3.0)
     horse_right_9 = visual.ImageStim(
         win=win,
         name='horse_right_9', 
-        image='task/stimuli/horses/' + color_dict[right_distr] + '.png', mask=None, anchor='center',
+        image='default.png', mask=None, anchor='center',
         ori=0.0, pos=(0.6, 0), draggable=False, size=(0.3, 0.3),
         color=[1,1,1], colorSpace='rgb', opacity=None,
         flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=-6.0)
+        texRes=128.0, interpolate=True, depth=-4.0)
     key_resp_6 = keyboard.Keyboard(deviceName='defaultKeyboard')
     textintro1 = visual.TextStim(win=win, name='textintro1',
         text='Press space to proceed to the next trial. ',
@@ -1648,7 +1776,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         pos=(0, 0.4), draggable=False, height=0.04, wrapWidth=0.9, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
-        depth=-8.0);
+        depth=-6.0);
     
     # --- Initialize components for Routine "End" ---
     text_end = visual.TextStim(win=win, name='text_end',
@@ -1874,16 +2002,31 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # create an object to store info about Routine risk_task
         risk_task = data.Routine(
             name='risk_task',
-            components=[text_4, key_resp_17],
+            components=[key_resp_17, Header, Left_Option, text_4, Instructions, Response_Indicator],
         )
         risk_task.status = NOT_STARTED
         continueRoutine = True
         # update component parameters for each repeat
-        text_4.setText("I would rather have:\n\n (1)  $" + str(certain_amount) + " for sure                                                                                               (2) $" + str(gamble_amount) + " with a 50% chance\n\n\n\n       Press the LEFT arrow key to select Option 1, or the RIGHT arrow key to select Option 2.")
         # create starting attributes for key_resp_17
         key_resp_17.keys = []
         key_resp_17.rt = []
         _key_resp_17_allKeys = []
+        # Run 'Begin Routine' code from code_10
+        import random
+        certain_left = random.choice([True, False])
+        if certain_left:
+            left_text = "$" + str(certain_amount) + " for sure"
+            right_text = "$" + str(gamble_amount) + " with a 50% chance"
+        else:
+            left_text = "$" + str(gamble_amount) + " with a 50% chance"
+            right_text = "$" + str(certain_amount) + " for sure"
+            
+        response_made = False
+        response_time = None
+        x_pos_risk_response = 0
+        risk_opac = 0
+        Left_Option.setText(left_text)
+        text_4.setText(right_text)
         # store start times for risk_task
         risk_task.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
         risk_task.tStart = globalClock.getTime(format='float')
@@ -1918,26 +2061,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
             # update/draw components on each frame
             
-            # *text_4* updates
-            
-            # if text_4 is starting this frame...
-            if text_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-                # keep track of start time/frame for later
-                text_4.frameNStart = frameN  # exact frame index
-                text_4.tStart = t  # local t and not account for scr refresh
-                text_4.tStartRefresh = tThisFlipGlobal  # on global time
-                win.timeOnFlip(text_4, 'tStartRefresh')  # time at next scr refresh
-                # add timestamp to datafile
-                thisExp.timestampOnFlip(win, 'text_4.started')
-                # update status
-                text_4.status = STARTED
-                text_4.setAutoDraw(True)
-            
-            # if text_4 is active this frame...
-            if text_4.status == STARTED:
-                # update params
-                pass
-            
             # *key_resp_17* updates
             waitOnFlip = False
             
@@ -1963,8 +2086,116 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                     key_resp_17.keys = _key_resp_17_allKeys[-1].name  # just the last key pressed
                     key_resp_17.rt = _key_resp_17_allKeys[-1].rt
                     key_resp_17.duration = _key_resp_17_allKeys[-1].duration
-                    # a response ends the routine
-                    continueRoutine = False
+            # Run 'Each Frame' code from code_10
+            if key_resp_17.keys and not response_made:
+                response_made = True
+                response_time = t
+                x_pos_risk_response = -0.35 if key_resp_17.keys == 'left' else 0.35
+                risk_opac = 1
+            
+            if response_made and t >= response_time + 1.0:
+                continueRoutine = False
+            
+            # *Header* updates
+            
+            # if Header is starting this frame...
+            if Header.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                Header.frameNStart = frameN  # exact frame index
+                Header.tStart = t  # local t and not account for scr refresh
+                Header.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(Header, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'Header.started')
+                # update status
+                Header.status = STARTED
+                Header.setAutoDraw(True)
+            
+            # if Header is active this frame...
+            if Header.status == STARTED:
+                # update params
+                pass
+            
+            # *Left_Option* updates
+            
+            # if Left_Option is starting this frame...
+            if Left_Option.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                Left_Option.frameNStart = frameN  # exact frame index
+                Left_Option.tStart = t  # local t and not account for scr refresh
+                Left_Option.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(Left_Option, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'Left_Option.started')
+                # update status
+                Left_Option.status = STARTED
+                Left_Option.setAutoDraw(True)
+            
+            # if Left_Option is active this frame...
+            if Left_Option.status == STARTED:
+                # update params
+                pass
+            
+            # *text_4* updates
+            
+            # if text_4 is starting this frame...
+            if text_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                text_4.frameNStart = frameN  # exact frame index
+                text_4.tStart = t  # local t and not account for scr refresh
+                text_4.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(text_4, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_4.started')
+                # update status
+                text_4.status = STARTED
+                text_4.setAutoDraw(True)
+            
+            # if text_4 is active this frame...
+            if text_4.status == STARTED:
+                # update params
+                pass
+            
+            # *Instructions* updates
+            
+            # if Instructions is starting this frame...
+            if Instructions.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                Instructions.frameNStart = frameN  # exact frame index
+                Instructions.tStart = t  # local t and not account for scr refresh
+                Instructions.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(Instructions, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'Instructions.started')
+                # update status
+                Instructions.status = STARTED
+                Instructions.setAutoDraw(True)
+            
+            # if Instructions is active this frame...
+            if Instructions.status == STARTED:
+                # update params
+                pass
+            
+            # *Response_Indicator* updates
+            
+            # if Response_Indicator is starting this frame...
+            if Response_Indicator.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                Response_Indicator.frameNStart = frameN  # exact frame index
+                Response_Indicator.tStart = t  # local t and not account for scr refresh
+                Response_Indicator.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(Response_Indicator, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'Response_Indicator.started')
+                # update status
+                Response_Indicator.status = STARTED
+                Response_Indicator.setAutoDraw(True)
+            
+            # if Response_Indicator is active this frame...
+            if Response_Indicator.status == STARTED:
+                # update params
+                Response_Indicator.setOpacity(risk_opac, log=False)
+                Response_Indicator.setPos((x_pos_risk_response, -0.15), log=False)
             
             # check for quit (typically the Esc key)
             if defaultKeyboard.getKeys(keyList=["escape"]):
@@ -2016,10 +2247,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             risk_trials.addData('key_resp_17.rt', key_resp_17.rt)
             risk_trials.addData('key_resp_17.duration', key_resp_17.duration)
         # Run 'End Routine' code from code_10
-        chose_certain = 1 if key_resp_17.keys == 'left' else 0
+        chose_certain = 1 if (key_resp_17.keys == 'left') == certain_left else 0
         risk_choices.append(chose_certain)
         risk_certain.append(certain_amount)
         risk_gamble.append(gamble_amount)
+        risk_certain_left.append(1 if certain_left else 0)
         # the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
         routineTimer.reset()
         # mark thisRisk_trial as finished
@@ -2487,10 +2719,16 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Intro_2.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
+    horse_left_2.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
+    horse_right_2.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     shape1_img_intro.setPos((x_loc_shape_1, -0.3))
+    shape1_img_intro.setImage('task/stimuli/shapes/' + shape_1 + '.png')
     shape2_img_intro.setPos((x_loc_shape_2, -0.3))
+    shape2_img_intro.setImage('task/stimuli/shapes/' + shape_2 + '.png')
     shape3_img_intro.setPos((x_loc_shape_3, -0.3))
+    shape3_img_intro.setImage('task/stimuli/shapes/' + shape_3 + '.png')
     shape4_img_intro.setPos((x_loc_shape_4, -0.3))
+    shape4_img_intro.setImage('task/stimuli/shapes/' + shape_4 + '.png')
     # create starting attributes for key_resp_intro_2
     key_resp_intro_2.keys = []
     key_resp_intro_2.rt = []
@@ -2764,13 +3002,21 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         opac_left = 0;
         opac_right = 1;
     horse_left_15.setOpacity(opac_left)
+    horse_left_15.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
     # create starting attributes for key_resp_intro_6
     key_resp_intro_6.keys = []
     key_resp_intro_6.rt = []
     _key_resp_intro_6_allKeys = []
+    text_intro_14.setText('The ' + shape_4 + ' card is a strong indicator that the ' + color_dict[1] + ' horse is going to win. The ' + shape_3 + ' card is also an indicator that the ' + color_dict[1] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_4 + ' card. Press the space key to continue.' 
+    
+    
+    )
     horse_right_16.setOpacity(opac_right)
+    horse_right_16.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     shape3_img_intro_new.setPos((x_loc_shape_3, -0.3))
+    shape3_img_intro_new.setImage('task/stimuli/shapes/' + shape_3 + '.png')
     shape4_img_intro_new.setPos((x_loc_shape_4, -0.3))
+    shape4_img_intro_new.setImage('task/stimuli/shapes/' + shape_4 + '.png')
     # store start times for Intro_dist1
     Intro_dist1.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     Intro_dist1.tStart = globalClock.getTime(format='float')
@@ -3000,13 +3246,19 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         opac_left = 0;
         opac_right = 1;
     horse_right_15.setOpacity(opac_right)
+    horse_right_15.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     # create starting attributes for key_resp_intro_7
     key_resp_intro_7.keys = []
     key_resp_intro_7.rt = []
     _key_resp_intro_7_allKeys = []
+    text_intro_15.setText('The ' + shape_1 + ' card is a strong indicator that the ' + color_dict[2] + ' horse is going to win. The ' + shape_2 + ' card is also an indicator that the ' + color_dict[2] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_1 + ' card. Press the space key to continue.' 
+    )
     horse_left_16.setOpacity(opac_left)
+    horse_left_16.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
     shape1_img_intro_new.setPos((x_loc_shape_1, -0.3))
+    shape1_img_intro_new.setImage('task/stimuli/shapes/' + shape_1 + '.png')
     shape2_img_intro_new.setPos((x_loc_shape_2, -0.3))
+    shape2_img_intro_new.setImage('task/stimuli/shapes/' + shape_2 + '.png')
     # store start times for Intro_dist2
     Intro_dist2.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     Intro_dist2.tStart = globalClock.getTime(format='float')
@@ -3228,14 +3480,26 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Intro_4.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
+    horse_left_10.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
+    horse_right_10.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     # create starting attributes for key_resp_demo
     key_resp_demo.keys = []
     key_resp_demo.rt = []
     _key_resp_demo_allKeys = []
+    shape1_img_demo.setPos((place1[0], place1[1]))
+    shape1_img_demo.setSize((size[0], size[1]))
     shape1_img_demo.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    shape2_img_demo.setPos((place2[0], place2[1]))
+    shape2_img_demo.setSize((size[0], size[1]))
     shape2_img_demo.setImage('task/stimuli/shapes/' + shape_3 + '.png')
+    shape3_img_demo.setPos((place3[0], place3[1]))
+    shape3_img_demo.setSize((size[0], size[1]))
     shape3_img_demo.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape4_img_demo.setPos((place4[0], place4[1]))
+    shape4_img_demo.setSize((size[0], size[1]))
     shape4_img_demo.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape5_img_demo.setPos((place5[0], place5[1]))
+    shape5_img_demo.setSize((size[0], size[1]))
     shape5_img_demo.setImage('task/stimuli/shapes/' + shape_2 + '.png')
     # Run 'Begin Routine' code from demo_response
     x_pos_demo_response = 0
@@ -3556,10 +3820,21 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Intro_5.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
+    horse_left_11.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
+    shape1_img_demo_2.setPos((place1[0], place1[1]))
+    shape1_img_demo_2.setSize((size[0], size[1]))
     shape1_img_demo_2.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    shape2_img_demo_2.setPos((place2[0], place2[1]))
+    shape2_img_demo_2.setSize((size[0], size[1]))
     shape2_img_demo_2.setImage('task/stimuli/shapes/' + shape_3 + '.png')
+    shape3_img_demo_2.setPos((place3[0], place3[1]))
+    shape3_img_demo_2.setSize((size[0], size[1]))
     shape3_img_demo_2.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape4_img_demo_2.setPos((place4[0], place4[1]))
+    shape4_img_demo_2.setSize((size[0], size[1]))
     shape4_img_demo_2.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape5_img_demo_2.setPos((place5[0], place5[1]))
+    shape5_img_demo_2.setSize((size[0], size[1]))
     shape5_img_demo_2.setImage('task/stimuli/shapes/' + shape_2 + '.png')
     response_indicator_5.setOpacity(1.0)
     response_indicator_5.setPos((x_pos_demo_response, -0.2))
@@ -3636,7 +3911,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # if horse_right_11 is active this frame...
         if horse_right_11.status == STARTED:
             # update params
-            pass
+            horse_right_11.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png', log=False)
         
         # *shape1_img_demo_2* updates
         
@@ -3879,378 +4154,37 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # the Routine "Intro_5" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset()
     
-    # --- Prepare to start Routine "Intro_7" ---
-    # create an object to store info about Routine Intro_7
-    Intro_7 = data.Routine(
-        name='Intro_7',
-        components=[horse_left_13, horse_right_13, shape1_img_demo_4, shape2_img_demo_4, shape3_img_demo_4, shape4_img_demo_4, shape5_img_demo_4, text_intro_10, text_intro_11, key_resp_3, medal_demo, response_indicator_7],
-    )
-    Intro_7.status = NOT_STARTED
-    continueRoutine = True
-    # update component parameters for each repeat
-    shape1_img_demo_4.setImage('task/stimuli/shapes/' + shape_2 + '.png')
-    shape2_img_demo_4.setImage('task/stimuli/shapes/' + shape_3 + '.png')
-    shape3_img_demo_4.setImage('task/stimuli/shapes/' + shape_1 + '.png')
-    shape4_img_demo_4.setImage('task/stimuli/shapes/' + shape_1 + '.png')
-    shape5_img_demo_4.setImage('task/stimuli/shapes/' + shape_2 + '.png')
-    # create starting attributes for key_resp_3
-    key_resp_3.keys = []
-    key_resp_3.rt = []
-    _key_resp_3_allKeys = []
-    medal_demo.setPos((x_pos_demo_medal, -0.3))
-    response_indicator_7.setOpacity(1.0)
-    response_indicator_7.setPos((x_pos_demo_response, -0.2))
-    # store start times for Intro_7
-    Intro_7.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
-    Intro_7.tStart = globalClock.getTime(format='float')
-    Intro_7.status = STARTED
-    thisExp.addData('Intro_7.started', Intro_7.tStart)
-    Intro_7.maxDuration = None
-    # keep track of which components have finished
-    Intro_7Components = Intro_7.components
-    for thisComponent in Intro_7.components:
-        thisComponent.tStart = None
-        thisComponent.tStop = None
-        thisComponent.tStartRefresh = None
-        thisComponent.tStopRefresh = None
-        if hasattr(thisComponent, 'status'):
-            thisComponent.status = NOT_STARTED
-    # reset timers
-    t = 0
-    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
-    frameN = -1
-    
-    # --- Run Routine "Intro_7" ---
-    thisExp.currentRoutine = Intro_7
-    Intro_7.forceEnded = routineForceEnded = not continueRoutine
-    while continueRoutine:
-        # get current time
-        t = routineTimer.getTime()
-        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
-        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
-        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
-        # update/draw components on each frame
-        
-        # *horse_left_13* updates
-        
-        # if horse_left_13 is starting this frame...
-        if horse_left_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            horse_left_13.frameNStart = frameN  # exact frame index
-            horse_left_13.tStart = t  # local t and not account for scr refresh
-            horse_left_13.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(horse_left_13, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'horse_left_13.started')
-            # update status
-            horse_left_13.status = STARTED
-            horse_left_13.setAutoDraw(True)
-        
-        # if horse_left_13 is active this frame...
-        if horse_left_13.status == STARTED:
-            # update params
-            pass
-        
-        # *horse_right_13* updates
-        
-        # if horse_right_13 is starting this frame...
-        if horse_right_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            horse_right_13.frameNStart = frameN  # exact frame index
-            horse_right_13.tStart = t  # local t and not account for scr refresh
-            horse_right_13.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(horse_right_13, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'horse_right_13.started')
-            # update status
-            horse_right_13.status = STARTED
-            horse_right_13.setAutoDraw(True)
-        
-        # if horse_right_13 is active this frame...
-        if horse_right_13.status == STARTED:
-            # update params
-            pass
-        
-        # *shape1_img_demo_4* updates
-        
-        # if shape1_img_demo_4 is starting this frame...
-        if shape1_img_demo_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            shape1_img_demo_4.frameNStart = frameN  # exact frame index
-            shape1_img_demo_4.tStart = t  # local t and not account for scr refresh
-            shape1_img_demo_4.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(shape1_img_demo_4, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'shape1_img_demo_4.started')
-            # update status
-            shape1_img_demo_4.status = STARTED
-            shape1_img_demo_4.setAutoDraw(True)
-        
-        # if shape1_img_demo_4 is active this frame...
-        if shape1_img_demo_4.status == STARTED:
-            # update params
-            pass
-        
-        # *shape2_img_demo_4* updates
-        
-        # if shape2_img_demo_4 is starting this frame...
-        if shape2_img_demo_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            shape2_img_demo_4.frameNStart = frameN  # exact frame index
-            shape2_img_demo_4.tStart = t  # local t and not account for scr refresh
-            shape2_img_demo_4.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(shape2_img_demo_4, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'shape2_img_demo_4.started')
-            # update status
-            shape2_img_demo_4.status = STARTED
-            shape2_img_demo_4.setAutoDraw(True)
-        
-        # if shape2_img_demo_4 is active this frame...
-        if shape2_img_demo_4.status == STARTED:
-            # update params
-            pass
-        
-        # *shape3_img_demo_4* updates
-        
-        # if shape3_img_demo_4 is starting this frame...
-        if shape3_img_demo_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            shape3_img_demo_4.frameNStart = frameN  # exact frame index
-            shape3_img_demo_4.tStart = t  # local t and not account for scr refresh
-            shape3_img_demo_4.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(shape3_img_demo_4, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'shape3_img_demo_4.started')
-            # update status
-            shape3_img_demo_4.status = STARTED
-            shape3_img_demo_4.setAutoDraw(True)
-        
-        # if shape3_img_demo_4 is active this frame...
-        if shape3_img_demo_4.status == STARTED:
-            # update params
-            pass
-        
-        # *shape4_img_demo_4* updates
-        
-        # if shape4_img_demo_4 is starting this frame...
-        if shape4_img_demo_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            shape4_img_demo_4.frameNStart = frameN  # exact frame index
-            shape4_img_demo_4.tStart = t  # local t and not account for scr refresh
-            shape4_img_demo_4.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(shape4_img_demo_4, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'shape4_img_demo_4.started')
-            # update status
-            shape4_img_demo_4.status = STARTED
-            shape4_img_demo_4.setAutoDraw(True)
-        
-        # if shape4_img_demo_4 is active this frame...
-        if shape4_img_demo_4.status == STARTED:
-            # update params
-            pass
-        
-        # *shape5_img_demo_4* updates
-        
-        # if shape5_img_demo_4 is starting this frame...
-        if shape5_img_demo_4.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            shape5_img_demo_4.frameNStart = frameN  # exact frame index
-            shape5_img_demo_4.tStart = t  # local t and not account for scr refresh
-            shape5_img_demo_4.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(shape5_img_demo_4, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'shape5_img_demo_4.started')
-            # update status
-            shape5_img_demo_4.status = STARTED
-            shape5_img_demo_4.setAutoDraw(True)
-        
-        # if shape5_img_demo_4 is active this frame...
-        if shape5_img_demo_4.status == STARTED:
-            # update params
-            pass
-        
-        # *text_intro_10* updates
-        
-        # if text_intro_10 is starting this frame...
-        if text_intro_10.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            text_intro_10.frameNStart = frameN  # exact frame index
-            text_intro_10.tStart = t  # local t and not account for scr refresh
-            text_intro_10.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(text_intro_10, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'text_intro_10.started')
-            # update status
-            text_intro_10.status = STARTED
-            text_intro_10.setAutoDraw(True)
-        
-        # if text_intro_10 is active this frame...
-        if text_intro_10.status == STARTED:
-            # update params
-            pass
-        
-        # *text_intro_11* updates
-        
-        # if text_intro_11 is starting this frame...
-        if text_intro_11.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            text_intro_11.frameNStart = frameN  # exact frame index
-            text_intro_11.tStart = t  # local t and not account for scr refresh
-            text_intro_11.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(text_intro_11, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'text_intro_11.started')
-            # update status
-            text_intro_11.status = STARTED
-            text_intro_11.setAutoDraw(True)
-        
-        # if text_intro_11 is active this frame...
-        if text_intro_11.status == STARTED:
-            # update params
-            pass
-        
-        # *key_resp_3* updates
-        waitOnFlip = False
-        
-        # if key_resp_3 is starting this frame...
-        if key_resp_3.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            key_resp_3.frameNStart = frameN  # exact frame index
-            key_resp_3.tStart = t  # local t and not account for scr refresh
-            key_resp_3.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(key_resp_3, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'key_resp_3.started')
-            # update status
-            key_resp_3.status = STARTED
-            # keyboard checking is just starting
-            waitOnFlip = True
-            win.callOnFlip(key_resp_3.clock.reset)  # t=0 on next screen flip
-            win.callOnFlip(key_resp_3.clearEvents, eventType='keyboard')  # clear events on next screen flip
-        if key_resp_3.status == STARTED and not waitOnFlip:
-            theseKeys = key_resp_3.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
-            _key_resp_3_allKeys.extend(theseKeys)
-            if len(_key_resp_3_allKeys):
-                key_resp_3.keys = _key_resp_3_allKeys[-1].name  # just the last key pressed
-                key_resp_3.rt = _key_resp_3_allKeys[-1].rt
-                key_resp_3.duration = _key_resp_3_allKeys[-1].duration
-                # a response ends the routine
-                continueRoutine = False
-        
-        # *medal_demo* updates
-        
-        # if medal_demo is starting this frame...
-        if medal_demo.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            medal_demo.frameNStart = frameN  # exact frame index
-            medal_demo.tStart = t  # local t and not account for scr refresh
-            medal_demo.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(medal_demo, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'medal_demo.started')
-            # update status
-            medal_demo.status = STARTED
-            medal_demo.setAutoDraw(True)
-        
-        # if medal_demo is active this frame...
-        if medal_demo.status == STARTED:
-            # update params
-            pass
-        
-        # *response_indicator_7* updates
-        
-        # if response_indicator_7 is starting this frame...
-        if response_indicator_7.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            response_indicator_7.frameNStart = frameN  # exact frame index
-            response_indicator_7.tStart = t  # local t and not account for scr refresh
-            response_indicator_7.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(response_indicator_7, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'response_indicator_7.started')
-            # update status
-            response_indicator_7.status = STARTED
-            response_indicator_7.setAutoDraw(True)
-        
-        # if response_indicator_7 is active this frame...
-        if response_indicator_7.status == STARTED:
-            # update params
-            pass
-        
-        # check for quit (typically the Esc key)
-        if defaultKeyboard.getKeys(keyList=["escape"]):
-            thisExp.status = FINISHED
-        if thisExp.status == FINISHED or endExpNow:
-            endExperiment(thisExp, win=win)
-            return
-        # pause experiment here if requested
-        if thisExp.status == PAUSED:
-            pauseExperiment(
-                thisExp=thisExp, 
-                win=win, 
-                timers=[routineTimer, globalClock], 
-                currentRoutine=Intro_7,
-            )
-            # skip the frame we paused on
-            continue
-        
-        # has a Component requested the Routine to end?
-        if not continueRoutine:
-            Intro_7.forceEnded = routineForceEnded = True
-        # has the Routine been forcibly ended?
-        if Intro_7.forceEnded or routineForceEnded:
-            break
-        # has every Component finished?
-        continueRoutine = False
-        for thisComponent in Intro_7.components:
-            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
-                continueRoutine = True
-                break  # at least one component has not yet finished
-        
-        # refresh the screen
-        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
-            win.flip()
-    
-    # --- Ending Routine "Intro_7" ---
-    for thisComponent in Intro_7.components:
-        if hasattr(thisComponent, "setAutoDraw"):
-            thisComponent.setAutoDraw(False)
-    # store stop times for Intro_7
-    Intro_7.tStop = globalClock.getTime(format='float')
-    Intro_7.tStopRefresh = tThisFlipGlobal
-    thisExp.addData('Intro_7.stopped', Intro_7.tStop)
-    # check responses
-    if key_resp_3.keys in ['', [], None]:  # No response was made
-        key_resp_3.keys = None
-    thisExp.addData('key_resp_3.keys',key_resp_3.keys)
-    if key_resp_3.keys != None:  # we had a response
-        thisExp.addData('key_resp_3.rt', key_resp_3.rt)
-        thisExp.addData('key_resp_3.duration', key_resp_3.duration)
-    thisExp.nextEntry()
-    # the Routine "Intro_7" was not non-slip safe, so reset the non-slip timer
-    routineTimer.reset()
-    
     # --- Prepare to start Routine "Intro_8" ---
     # create an object to store info about Routine Intro_8
     Intro_8 = data.Routine(
         name='Intro_8',
-        components=[horse_left_40, horse_right_40, shape1_img_demo_10, shape2_img_demo_10, shape3_img_demo_10, shape4_img_demo_10, shape5_img_demo_10, text_intro_12, text_intro_24, key_resp_13, medal_demo_5, response_indicator_19],
+        components=[horse_left_40, horse_right_40, shape1_img_demo_10, shape2_img_demo_10, shape3_img_demo_10, shape4_img_demo_10, shape5_img_demo_10, text_intro_12, text_intro_24, key_resp_13, response_indicator_19],
     )
     Intro_8.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
+    horse_left_40.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
+    horse_right_40.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
+    shape1_img_demo_10.setPos((place1[0], place1[1]))
+    shape1_img_demo_10.setSize((size[0], size[1]))
     shape1_img_demo_10.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    shape2_img_demo_10.setPos((place2[0], place2[1]))
+    shape2_img_demo_10.setSize((size[0], size[1]))
     shape2_img_demo_10.setImage('task/stimuli/shapes/' + shape_3 + '.png')
+    shape3_img_demo_10.setPos((place3[0], place3[1]))
+    shape3_img_demo_10.setSize((size[0], size[1]))
     shape3_img_demo_10.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape4_img_demo_10.setPos((place4[0], place4[1]))
+    shape4_img_demo_10.setSize((size[0], size[1]))
     shape4_img_demo_10.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape5_img_demo_10.setPos((place5[0], place5[1]))
+    shape5_img_demo_10.setSize((size[0], size[1]))
     shape5_img_demo_10.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    text_intro_12.setText('For example, this set of cards provides a lot of evidence that the ' + color_dict[2] + ' horse will win. More often than not, the ' + color_dict[2] + ' horse will win when you see these cards.')
     # create starting attributes for key_resp_13
     key_resp_13.keys = []
     key_resp_13.rt = []
     _key_resp_13_allKeys = []
-    medal_demo_5.setPos((x_pos_demo_medal, -0.3))
     response_indicator_19.setOpacity(1.0)
     response_indicator_19.setPos((x_pos_demo_response, -0.2))
     # store start times for Intro_8
@@ -4492,26 +4426,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # a response ends the routine
                 continueRoutine = False
         
-        # *medal_demo_5* updates
-        
-        # if medal_demo_5 is starting this frame...
-        if medal_demo_5.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            medal_demo_5.frameNStart = frameN  # exact frame index
-            medal_demo_5.tStart = t  # local t and not account for scr refresh
-            medal_demo_5.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(medal_demo_5, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'medal_demo_5.started')
-            # update status
-            medal_demo_5.status = STARTED
-            medal_demo_5.setAutoDraw(True)
-        
-        # if medal_demo_5 is active this frame...
-        if medal_demo_5.status == STARTED:
-            # update params
-            pass
-        
         # *response_indicator_19* updates
         
         # if response_indicator_19 is starting this frame...
@@ -4589,21 +4503,33 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # create an object to store info about Routine Intro_9
     Intro_9 = data.Routine(
         name='Intro_9',
-        components=[horse_left_42, horse_right_42, shape1_img_demo_12, shape2_img_demo_12, shape3_img_demo_12, shape4_img_demo_12, shape5_img_demo_12, text_intro_17, text_intro_41, key_resp_15, medal_demo_7],
+        components=[horse_left_42, horse_right_42, shape1_img_demo_12, shape2_img_demo_12, shape3_img_demo_12, shape4_img_demo_12, shape5_img_demo_12, text_intro_17, text_intro_41, key_resp_15],
     )
     Intro_9.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
+    horse_left_42.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
+    horse_right_42.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
+    shape1_img_demo_12.setPos((place1[0], place1[1]))
+    shape1_img_demo_12.setSize((size[0], size[1]))
     shape1_img_demo_12.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    shape2_img_demo_12.setPos((place2[0], place2[1]))
+    shape2_img_demo_12.setSize((size[0], size[1]))
     shape2_img_demo_12.setImage('task/stimuli/shapes/' + shape_3 + '.png')
+    shape3_img_demo_12.setPos((place3[0], place3[1]))
+    shape3_img_demo_12.setSize((size[0], size[1]))
     shape3_img_demo_12.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape4_img_demo_12.setPos((place4[0], place4[1]))
+    shape4_img_demo_12.setSize((size[0], size[1]))
     shape4_img_demo_12.setImage('task/stimuli/shapes/' + shape_1 + '.png')
+    shape5_img_demo_12.setPos((place5[0], place5[1]))
+    shape5_img_demo_12.setSize((size[0], size[1]))
     shape5_img_demo_12.setImage('task/stimuli/shapes/' + shape_2 + '.png')
+    text_intro_17.setText('However, sometimes the ' + color_dict[1] + ' horse will win by chance when you see these cards.')
     # create starting attributes for key_resp_15
     key_resp_15.keys = []
     key_resp_15.rt = []
     _key_resp_15_allKeys = []
-    medal_demo_7.setPos((x_pos_demo_flipped, -0.3))
     # store start times for Intro_9
     Intro_9.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     Intro_9.tStart = globalClock.getTime(format='float')
@@ -4843,26 +4769,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # a response ends the routine
                 continueRoutine = False
         
-        # *medal_demo_7* updates
-        
-        # if medal_demo_7 is starting this frame...
-        if medal_demo_7.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            medal_demo_7.frameNStart = frameN  # exact frame index
-            medal_demo_7.tStart = t  # local t and not account for scr refresh
-            medal_demo_7.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(medal_demo_7, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'medal_demo_7.started')
-            # update status
-            medal_demo_7.status = STARTED
-            medal_demo_7.setAutoDraw(True)
-        
-        # if medal_demo_7 is active this frame...
-        if medal_demo_7.status == STARTED:
-            # update params
-            pass
-        
         # check for quit (typically the Esc key)
         if defaultKeyboard.getKeys(keyList=["escape"]):
             thisExp.status = FINISHED
@@ -4933,13 +4839,23 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         opac_left = 0;
         opac_right = 1;
     horse_left_18.setOpacity(opac_left)
+    horse_left_18.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
     # create starting attributes for key_resp_intro_8
     key_resp_intro_8.keys = []
     key_resp_intro_8.rt = []
     _key_resp_intro_8_allKeys = []
+    text_intro_18.setText('As a reminder, the ' + shape_4 + ' card is a strong indicator that the ' + color_dict[1] + ' horse is going to win. The ' + shape_3 + ' card is also an indicator that the ' + color_dict[1] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_4 + ' card. Press the space key to continue.' 
+    
+    
+    
+    
+    )
     horse_right_18.setOpacity(opac_right)
+    horse_right_18.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     shape_3_img_intro_3_new.setPos((x_loc_shape_3, -0.3))
+    shape_3_img_intro_3_new.setImage('task/stimuli/shapes/' + shape_3 + '.png')
     shape4_img_intro_3_new.setPos((x_loc_shape_4, -0.3))
+    shape4_img_intro_3_new.setImage('task/stimuli/shapes/' + shape_4 + '.png')
     # store start times for reminder_1
     reminder_1.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     reminder_1.tStart = globalClock.getTime(format='float')
@@ -5169,13 +5085,19 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         opac_left = 0;
         opac_right = 1;
     horse_right_19.setOpacity(opac_right)
+    horse_right_19.setImage('task/stimuli/horses/' + color_dict[right_distr] + '.png')
     # create starting attributes for key_resp_intro_9
     key_resp_intro_9.keys = []
     key_resp_intro_9.rt = []
     _key_resp_intro_9_allKeys = []
+    text_intro_19.setText('As a reminder, the ' + shape_1 + ' card is a strong indicator that the ' + color_dict[2] + ' horse is going to win. The ' + shape_2 + ' card is also an indicator that the ' + color_dict[2] + ' horse is going to win, but is not as strong of an indicator as the ' + shape_1 + ' card. Press the space key to continue.' 
+    )
     horse_left_19.setOpacity(opac_left)
+    horse_left_19.setImage('task/stimuli/horses/' + color_dict[left_distr] + '.png')
     shape1_img_intro_3_new.setPos((x_loc_shape_1, -0.3))
+    shape1_img_intro_3_new.setImage('task/stimuli/shapes/' + shape_1 + '.png')
     shape2_img_intro_3_new.setPos((x_loc_shape_2, -0.3))
+    shape2_img_intro_3_new.setImage('task/stimuli/shapes/' + shape_2 + '.png')
     # store start times for reminder_2
     reminder_2.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
     reminder_2.tStart = globalClock.getTime(format='float')
@@ -5586,7 +5508,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         shape3_img_train.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
         shape4_img_train.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
         shape5_img_train.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
-        NumTrialRemaining_train.setText('You are on hello' + str(trials. thisN + 1) + ' of ' + str(len(trials.trialList)) + ' training trials'
+        NumTrialRemaining_train.setText('You are on ' + str(trials. thisN + 1) + ' of ' + str(len(trials.trialList)) + ' training trials'
         )
         # Run 'Begin Routine' code from code_3
         thisExp.addData('trial_index', trial_ind)
@@ -6682,6 +6604,1328 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # if running in a Session with a Liaison client, send data up to now
         thisSession.sendExperimentData()
     
+    # --- Prepare to start Routine "transition_msg1" ---
+    # create an object to store info about Routine transition_msg1
+    transition_msg1 = data.Routine(
+        name='transition_msg1',
+        components=[text_tra, key],
+    )
+    transition_msg1.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # create starting attributes for key
+    key.keys = []
+    key.rt = []
+    _key_allKeys = []
+    # Run 'Begin Routine' code from code_15
+    num_completed = 0
+    counter = 0
+    num_accurate = 0
+    
+    # store start times for transition_msg1
+    transition_msg1.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    transition_msg1.tStart = globalClock.getTime(format='float')
+    transition_msg1.status = STARTED
+    thisExp.addData('transition_msg1.started', transition_msg1.tStart)
+    transition_msg1.maxDuration = None
+    # keep track of which components have finished
+    transition_msg1Components = transition_msg1.components
+    for thisComponent in transition_msg1.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "transition_msg1" ---
+    thisExp.currentRoutine = transition_msg1
+    transition_msg1.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+        # update/draw components on each frame
+        
+        # *text_tra* updates
+        
+        # if text_tra is starting this frame...
+        if text_tra.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            text_tra.frameNStart = frameN  # exact frame index
+            text_tra.tStart = t  # local t and not account for scr refresh
+            text_tra.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(text_tra, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'text_tra.started')
+            # update status
+            text_tra.status = STARTED
+            text_tra.setAutoDraw(True)
+        
+        # if text_tra is active this frame...
+        if text_tra.status == STARTED:
+            # update params
+            pass
+        
+        # *key* updates
+        waitOnFlip = False
+        
+        # if key is starting this frame...
+        if key.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            key.frameNStart = frameN  # exact frame index
+            key.tStart = t  # local t and not account for scr refresh
+            key.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(key, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'key.started')
+            # update status
+            key.status = STARTED
+            # keyboard checking is just starting
+            waitOnFlip = True
+            win.callOnFlip(key.clock.reset)  # t=0 on next screen flip
+            win.callOnFlip(key.clearEvents, eventType='keyboard')  # clear events on next screen flip
+        if key.status == STARTED and not waitOnFlip:
+            theseKeys = key.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+            _key_allKeys.extend(theseKeys)
+            if len(_key_allKeys):
+                key.keys = _key_allKeys[-1].name  # just the last key pressed
+                key.rt = _key_allKeys[-1].rt
+                key.duration = _key_allKeys[-1].duration
+                # a response ends the routine
+                continueRoutine = False
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        # pause experiment here if requested
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[routineTimer, globalClock], 
+                currentRoutine=transition_msg1,
+            )
+            # skip the frame we paused on
+            continue
+        
+        # has a Component requested the Routine to end?
+        if not continueRoutine:
+            transition_msg1.forceEnded = routineForceEnded = True
+        # has the Routine been forcibly ended?
+        if transition_msg1.forceEnded or routineForceEnded:
+            break
+        # has every Component finished?
+        continueRoutine = False
+        for thisComponent in transition_msg1.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break  # at least one component has not yet finished
+        
+        # refresh the screen
+        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+            win.flip()
+    
+    # --- Ending Routine "transition_msg1" ---
+    for thisComponent in transition_msg1.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    # store stop times for transition_msg1
+    transition_msg1.tStop = globalClock.getTime(format='float')
+    transition_msg1.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('transition_msg1.stopped', transition_msg1.tStop)
+    # check responses
+    if key.keys in ['', [], None]:  # No response was made
+        key.keys = None
+    thisExp.addData('key.keys',key.keys)
+    if key.keys != None:  # we had a response
+        thisExp.addData('key.rt', key.rt)
+        thisExp.addData('key.duration', key.duration)
+    thisExp.nextEntry()
+    # the Routine "transition_msg1" was not non-slip safe, so reset the non-slip timer
+    routineTimer.reset()
+    
+    # set up handler to look after randomisation of conditions etc
+    pretesting_trials = data.TrialHandler2(
+        name='pretesting_trials',
+        nReps=1.0, 
+        method='random', 
+        extraInfo=expInfo, 
+        originPath=-1, 
+        trialList=data.importConditions('task/trial-sequences/actual/pretesting_10.xlsx'), 
+        seed=None, 
+        isTrials=True, 
+    )
+    thisExp.addLoop(pretesting_trials)  # add the loop to the experiment
+    thisPretesting_trial = pretesting_trials.trialList[0]  # so we can initialise stimuli with some values
+    # abbreviate parameter names if possible (e.g. rgb = thisPretesting_trial.rgb)
+    if thisPretesting_trial != None:
+        for paramName in thisPretesting_trial:
+            globals()[paramName] = thisPretesting_trial[paramName]
+    if thisSession is not None:
+        # if running in a Session with a Liaison client, send data up to now
+        thisSession.sendExperimentData()
+    
+    for thisPretesting_trial in pretesting_trials:
+        pretesting_trials.status = STARTED
+        if hasattr(thisPretesting_trial, 'status'):
+            thisPretesting_trial.status = STARTED
+        currentLoop = pretesting_trials
+        thisExp.timestampOnFlip(win, 'thisRow.t', format=globalClock.format)
+        if thisSession is not None:
+            # if running in a Session with a Liaison client, send data up to now
+            thisSession.sendExperimentData()
+        # abbreviate parameter names if possible (e.g. rgb = thisPretesting_trial.rgb)
+        if thisPretesting_trial != None:
+            for paramName in thisPretesting_trial:
+                globals()[paramName] = thisPretesting_trial[paramName]
+        
+        # --- Prepare to start Routine "pretesting_trial" ---
+        # create an object to store info about Routine pretesting_trial
+        pretesting_trial = data.Routine(
+            name='pretesting_trial',
+            components=[shape1_img_test_12, shape2_img_test_12, shape3_img_test_12, shape4_img_test_12, shape5_img_test_12, NumTrialRemaining_test_12, horse_left, horse_right, key_resp_pretesting, text_intro1111_2],
+        )
+        pretesting_trial.status = NOT_STARTED
+        continueRoutine = True
+        # update component parameters for each repeat
+        shape1_img_test_12.setPos((place1[0], place1[1]))
+        shape1_img_test_12.setSize((size[0], size[1]))
+        shape1_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape1] + '.png')
+        shape2_img_test_12.setPos((place2[0], place2[1]))
+        shape2_img_test_12.setSize((size[0], size[1]))
+        shape2_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape2] + '.png')
+        shape3_img_test_12.setPos((place3[0], place3[1]))
+        shape3_img_test_12.setSize((size[0], size[1]))
+        shape3_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
+        shape4_img_test_12.setPos((place4[0], place4[1]))
+        shape4_img_test_12.setSize((size[0], size[1]))
+        shape4_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
+        shape5_img_test_12.setPos((place5[0], place5[1]))
+        shape5_img_test_12.setSize((size[0], size[1]))
+        shape5_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
+        NumTrialRemaining_test_12.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        # Run 'Begin Routine' code from code_16
+        thisExp.addData('trial_index', trial_ind)
+        thisExp.addData('type', '600_trials')
+        thisExp.addData('num_completed', num_completed)
+        thisExp.addData('counter', counter)
+        
+        if location_dict[distr] == "left":
+            x_pos_medal_test = -0.6
+        else:
+            x_pos_medal_test = 0.6
+        horse_left.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
+        # create starting attributes for key_resp_pretesting
+        key_resp_pretesting.keys = []
+        key_resp_pretesting.rt = []
+        _key_resp_pretesting_allKeys = []
+        # store start times for pretesting_trial
+        pretesting_trial.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+        pretesting_trial.tStart = globalClock.getTime(format='float')
+        pretesting_trial.status = STARTED
+        thisExp.addData('pretesting_trial.started', pretesting_trial.tStart)
+        pretesting_trial.maxDuration = None
+        # keep track of which components have finished
+        pretesting_trialComponents = pretesting_trial.components
+        for thisComponent in pretesting_trial.components:
+            thisComponent.tStart = None
+            thisComponent.tStop = None
+            thisComponent.tStartRefresh = None
+            thisComponent.tStopRefresh = None
+            if hasattr(thisComponent, 'status'):
+                thisComponent.status = NOT_STARTED
+        # reset timers
+        t = 0
+        _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+        frameN = -1
+        
+        # --- Run Routine "pretesting_trial" ---
+        thisExp.currentRoutine = pretesting_trial
+        pretesting_trial.forceEnded = routineForceEnded = not continueRoutine
+        while continueRoutine:
+            # if trial has changed, end Routine now
+            if hasattr(thisPretesting_trial, 'status') and thisPretesting_trial.status == STOPPING:
+                continueRoutine = False
+            # get current time
+            t = routineTimer.getTime()
+            tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+            tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+            frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+            # update/draw components on each frame
+            
+            # *shape1_img_test_12* updates
+            
+            # if shape1_img_test_12 is starting this frame...
+            if shape1_img_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape1_img_test_12.frameNStart = frameN  # exact frame index
+                shape1_img_test_12.tStart = t  # local t and not account for scr refresh
+                shape1_img_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape1_img_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape1_img_test_12.started')
+                # update status
+                shape1_img_test_12.status = STARTED
+                shape1_img_test_12.setAutoDraw(True)
+            
+            # if shape1_img_test_12 is active this frame...
+            if shape1_img_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *shape2_img_test_12* updates
+            
+            # if shape2_img_test_12 is starting this frame...
+            if shape2_img_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape2_img_test_12.frameNStart = frameN  # exact frame index
+                shape2_img_test_12.tStart = t  # local t and not account for scr refresh
+                shape2_img_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape2_img_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape2_img_test_12.started')
+                # update status
+                shape2_img_test_12.status = STARTED
+                shape2_img_test_12.setAutoDraw(True)
+            
+            # if shape2_img_test_12 is active this frame...
+            if shape2_img_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *shape3_img_test_12* updates
+            
+            # if shape3_img_test_12 is starting this frame...
+            if shape3_img_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape3_img_test_12.frameNStart = frameN  # exact frame index
+                shape3_img_test_12.tStart = t  # local t and not account for scr refresh
+                shape3_img_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape3_img_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape3_img_test_12.started')
+                # update status
+                shape3_img_test_12.status = STARTED
+                shape3_img_test_12.setAutoDraw(True)
+            
+            # if shape3_img_test_12 is active this frame...
+            if shape3_img_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *shape4_img_test_12* updates
+            
+            # if shape4_img_test_12 is starting this frame...
+            if shape4_img_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape4_img_test_12.frameNStart = frameN  # exact frame index
+                shape4_img_test_12.tStart = t  # local t and not account for scr refresh
+                shape4_img_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape4_img_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape4_img_test_12.started')
+                # update status
+                shape4_img_test_12.status = STARTED
+                shape4_img_test_12.setAutoDraw(True)
+            
+            # if shape4_img_test_12 is active this frame...
+            if shape4_img_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *shape5_img_test_12* updates
+            
+            # if shape5_img_test_12 is starting this frame...
+            if shape5_img_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape5_img_test_12.frameNStart = frameN  # exact frame index
+                shape5_img_test_12.tStart = t  # local t and not account for scr refresh
+                shape5_img_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape5_img_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape5_img_test_12.started')
+                # update status
+                shape5_img_test_12.status = STARTED
+                shape5_img_test_12.setAutoDraw(True)
+            
+            # if shape5_img_test_12 is active this frame...
+            if shape5_img_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *NumTrialRemaining_test_12* updates
+            
+            # if NumTrialRemaining_test_12 is starting this frame...
+            if NumTrialRemaining_test_12.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                NumTrialRemaining_test_12.frameNStart = frameN  # exact frame index
+                NumTrialRemaining_test_12.tStart = t  # local t and not account for scr refresh
+                NumTrialRemaining_test_12.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(NumTrialRemaining_test_12, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'NumTrialRemaining_test_12.started')
+                # update status
+                NumTrialRemaining_test_12.status = STARTED
+                NumTrialRemaining_test_12.setAutoDraw(True)
+            
+            # if NumTrialRemaining_test_12 is active this frame...
+            if NumTrialRemaining_test_12.status == STARTED:
+                # update params
+                pass
+            
+            # *horse_left* updates
+            
+            # if horse_left is starting this frame...
+            if horse_left.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_left.frameNStart = frameN  # exact frame index
+                horse_left.tStart = t  # local t and not account for scr refresh
+                horse_left.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_left, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_left.started')
+                # update status
+                horse_left.status = STARTED
+                horse_left.setAutoDraw(True)
+            
+            # if horse_left is active this frame...
+            if horse_left.status == STARTED:
+                # update params
+                pass
+            
+            # *horse_right* updates
+            
+            # if horse_right is starting this frame...
+            if horse_right.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_right.frameNStart = frameN  # exact frame index
+                horse_right.tStart = t  # local t and not account for scr refresh
+                horse_right.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_right, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_right.started')
+                # update status
+                horse_right.status = STARTED
+                horse_right.setAutoDraw(True)
+            
+            # if horse_right is active this frame...
+            if horse_right.status == STARTED:
+                # update params
+                pass
+            
+            # *key_resp_pretesting* updates
+            waitOnFlip = False
+            
+            # if key_resp_pretesting is starting this frame...
+            if key_resp_pretesting.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                key_resp_pretesting.frameNStart = frameN  # exact frame index
+                key_resp_pretesting.tStart = t  # local t and not account for scr refresh
+                key_resp_pretesting.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(key_resp_pretesting, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'key_resp_pretesting.started')
+                # update status
+                key_resp_pretesting.status = STARTED
+                # keyboard checking is just starting
+                waitOnFlip = True
+                win.callOnFlip(key_resp_pretesting.clock.reset)  # t=0 on next screen flip
+                win.callOnFlip(key_resp_pretesting.clearEvents, eventType='keyboard')  # clear events on next screen flip
+            if key_resp_pretesting.status == STARTED and not waitOnFlip:
+                theseKeys = key_resp_pretesting.getKeys(keyList=['left','right'], ignoreKeys=["escape"], waitRelease=False)
+                _key_resp_pretesting_allKeys.extend(theseKeys)
+                if len(_key_resp_pretesting_allKeys):
+                    key_resp_pretesting.keys = _key_resp_pretesting_allKeys[-1].name  # just the last key pressed
+                    key_resp_pretesting.rt = _key_resp_pretesting_allKeys[-1].rt
+                    key_resp_pretesting.duration = _key_resp_pretesting_allKeys[-1].duration
+                    # was this correct?
+                    if (key_resp_pretesting.keys == str(location_dict[distr])) or (key_resp_pretesting.keys == location_dict[distr]):
+                        key_resp_pretesting.corr = 1
+                    else:
+                        key_resp_pretesting.corr = 0
+                    # a response ends the routine
+                    continueRoutine = False
+            
+            # *text_intro1111_2* updates
+            
+            # if text_intro1111_2 is starting this frame...
+            if text_intro1111_2.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                text_intro1111_2.frameNStart = frameN  # exact frame index
+                text_intro1111_2.tStart = t  # local t and not account for scr refresh
+                text_intro1111_2.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(text_intro1111_2, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_intro1111_2.started')
+                # update status
+                text_intro1111_2.status = STARTED
+                text_intro1111_2.setAutoDraw(True)
+            
+            # if text_intro1111_2 is active this frame...
+            if text_intro1111_2.status == STARTED:
+                # update params
+                pass
+            
+            # check for quit (typically the Esc key)
+            if defaultKeyboard.getKeys(keyList=["escape"]):
+                thisExp.status = FINISHED
+            if thisExp.status == FINISHED or endExpNow:
+                endExperiment(thisExp, win=win)
+                return
+            # pause experiment here if requested
+            if thisExp.status == PAUSED:
+                pauseExperiment(
+                    thisExp=thisExp, 
+                    win=win, 
+                    timers=[routineTimer, globalClock], 
+                    currentRoutine=pretesting_trial,
+                )
+                # skip the frame we paused on
+                continue
+            
+            # has a Component requested the Routine to end?
+            if not continueRoutine:
+                pretesting_trial.forceEnded = routineForceEnded = True
+            # has the Routine been forcibly ended?
+            if pretesting_trial.forceEnded or routineForceEnded:
+                break
+            # has every Component finished?
+            continueRoutine = False
+            for thisComponent in pretesting_trial.components:
+                if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                    continueRoutine = True
+                    break  # at least one component has not yet finished
+            
+            # refresh the screen
+            if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+                win.flip()
+        
+        # --- Ending Routine "pretesting_trial" ---
+        for thisComponent in pretesting_trial.components:
+            if hasattr(thisComponent, "setAutoDraw"):
+                thisComponent.setAutoDraw(False)
+        # store stop times for pretesting_trial
+        pretesting_trial.tStop = globalClock.getTime(format='float')
+        pretesting_trial.tStopRefresh = tThisFlipGlobal
+        thisExp.addData('pretesting_trial.stopped', pretesting_trial.tStop)
+        # Run 'End Routine' code from code_16
+        if key_resp_pretesting.keys == "left":
+            x_pos_response_test = -0.6
+        else:
+            x_pos_response_test = 0.6
+            
+        pretesting_keys.append(key_resp_pretesting.keys)
+        pretesting_corr.append(key_resp_pretesting.corr)
+        # check responses
+        if key_resp_pretesting.keys in ['', [], None]:  # No response was made
+            key_resp_pretesting.keys = None
+            # was no response the correct answer?!
+            if str(location_dict[distr]).lower() == 'none':
+               key_resp_pretesting.corr = 1;  # correct non-response
+            else:
+               key_resp_pretesting.corr = 0;  # failed to respond (incorrectly)
+        # store data for pretesting_trials (TrialHandler)
+        pretesting_trials.addData('key_resp_pretesting.keys',key_resp_pretesting.keys)
+        pretesting_trials.addData('key_resp_pretesting.corr', key_resp_pretesting.corr)
+        if key_resp_pretesting.keys != None:  # we had a response
+            pretesting_trials.addData('key_resp_pretesting.rt', key_resp_pretesting.rt)
+            pretesting_trials.addData('key_resp_pretesting.duration', key_resp_pretesting.duration)
+        # the Routine "pretesting_trial" was not non-slip safe, so reset the non-slip timer
+        routineTimer.reset()
+        
+        # --- Prepare to start Routine "pretesting_trial_response" ---
+        # create an object to store info about Routine pretesting_trial_response
+        pretesting_trial_response = data.Routine(
+            name='pretesting_trial_response',
+            components=[shape1_img_test_13, shape2_img_test_13, shape3_img_test_13, shape4_img_test_13, shape5_img_test_13, horse_left_46, horse_right_46, response_indicator_21, NumTrialRemaining_test_13, text_intro111_2],
+        )
+        pretesting_trial_response.status = NOT_STARTED
+        continueRoutine = True
+        # update component parameters for each repeat
+        shape1_img_test_13.setPos((place1[0], place1[1]))
+        shape1_img_test_13.setSize((size[0], size[1]))
+        shape1_img_test_13.setImage('task/stimuli/shapes/' + shape_dict[shape1] + '.png')
+        shape2_img_test_13.setPos((place2[0], place2[1]))
+        shape2_img_test_13.setSize((size[0], size[1]))
+        shape2_img_test_13.setImage('task/stimuli/shapes/' + shape_dict[shape2] + '.png')
+        shape3_img_test_13.setPos((place3[0], place3[1]))
+        shape3_img_test_13.setSize((size[0], size[1]))
+        shape3_img_test_13.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
+        shape4_img_test_13.setPos((place4[0], place4[1]))
+        shape4_img_test_13.setSize((size[0], size[1]))
+        shape4_img_test_13.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
+        shape5_img_test_13.setPos((place5[0], place5[1]))
+        shape5_img_test_13.setSize((size[0], size[1]))
+        shape5_img_test_13.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
+        horse_left_46.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right_46.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
+        response_indicator_21.setOpacity(opac)
+        response_indicator_21.setPos((x_pos_response_test, -0.2))
+        NumTrialRemaining_test_13.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        # Run 'Begin Routine' code from codetrainfeedback_2
+        if key_resp_pretesting.keys: 
+            if key_resp_pretesting.corr: 
+                msg = ""
+                opac=1
+            else:
+                msg = ""
+                opac=1
+        else:
+            msg = "Elapsed" 
+            opac=0
+        
+        # store start times for pretesting_trial_response
+        pretesting_trial_response.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+        pretesting_trial_response.tStart = globalClock.getTime(format='float')
+        pretesting_trial_response.status = STARTED
+        thisExp.addData('pretesting_trial_response.started', pretesting_trial_response.tStart)
+        pretesting_trial_response.maxDuration = None
+        # keep track of which components have finished
+        pretesting_trial_responseComponents = pretesting_trial_response.components
+        for thisComponent in pretesting_trial_response.components:
+            thisComponent.tStart = None
+            thisComponent.tStop = None
+            thisComponent.tStartRefresh = None
+            thisComponent.tStopRefresh = None
+            if hasattr(thisComponent, 'status'):
+                thisComponent.status = NOT_STARTED
+        # reset timers
+        t = 0
+        _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+        frameN = -1
+        
+        # --- Run Routine "pretesting_trial_response" ---
+        thisExp.currentRoutine = pretesting_trial_response
+        pretesting_trial_response.forceEnded = routineForceEnded = not continueRoutine
+        while continueRoutine and routineTimer.getTime() < 0.1:
+            # if trial has changed, end Routine now
+            if hasattr(thisPretesting_trial, 'status') and thisPretesting_trial.status == STOPPING:
+                continueRoutine = False
+            # get current time
+            t = routineTimer.getTime()
+            tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+            tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+            frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+            # update/draw components on each frame
+            
+            # *shape1_img_test_13* updates
+            
+            # if shape1_img_test_13 is starting this frame...
+            if shape1_img_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape1_img_test_13.frameNStart = frameN  # exact frame index
+                shape1_img_test_13.tStart = t  # local t and not account for scr refresh
+                shape1_img_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape1_img_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape1_img_test_13.started')
+                # update status
+                shape1_img_test_13.status = STARTED
+                shape1_img_test_13.setAutoDraw(True)
+            
+            # if shape1_img_test_13 is active this frame...
+            if shape1_img_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if shape1_img_test_13 is stopping this frame...
+            if shape1_img_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape1_img_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape1_img_test_13.tStop = t  # not accounting for scr refresh
+                    shape1_img_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape1_img_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape1_img_test_13.stopped')
+                    # update status
+                    shape1_img_test_13.status = FINISHED
+                    shape1_img_test_13.setAutoDraw(False)
+            
+            # *shape2_img_test_13* updates
+            
+            # if shape2_img_test_13 is starting this frame...
+            if shape2_img_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape2_img_test_13.frameNStart = frameN  # exact frame index
+                shape2_img_test_13.tStart = t  # local t and not account for scr refresh
+                shape2_img_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape2_img_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape2_img_test_13.started')
+                # update status
+                shape2_img_test_13.status = STARTED
+                shape2_img_test_13.setAutoDraw(True)
+            
+            # if shape2_img_test_13 is active this frame...
+            if shape2_img_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if shape2_img_test_13 is stopping this frame...
+            if shape2_img_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape2_img_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape2_img_test_13.tStop = t  # not accounting for scr refresh
+                    shape2_img_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape2_img_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape2_img_test_13.stopped')
+                    # update status
+                    shape2_img_test_13.status = FINISHED
+                    shape2_img_test_13.setAutoDraw(False)
+            
+            # *shape3_img_test_13* updates
+            
+            # if shape3_img_test_13 is starting this frame...
+            if shape3_img_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape3_img_test_13.frameNStart = frameN  # exact frame index
+                shape3_img_test_13.tStart = t  # local t and not account for scr refresh
+                shape3_img_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape3_img_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape3_img_test_13.started')
+                # update status
+                shape3_img_test_13.status = STARTED
+                shape3_img_test_13.setAutoDraw(True)
+            
+            # if shape3_img_test_13 is active this frame...
+            if shape3_img_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if shape3_img_test_13 is stopping this frame...
+            if shape3_img_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape3_img_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape3_img_test_13.tStop = t  # not accounting for scr refresh
+                    shape3_img_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape3_img_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape3_img_test_13.stopped')
+                    # update status
+                    shape3_img_test_13.status = FINISHED
+                    shape3_img_test_13.setAutoDraw(False)
+            
+            # *shape4_img_test_13* updates
+            
+            # if shape4_img_test_13 is starting this frame...
+            if shape4_img_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape4_img_test_13.frameNStart = frameN  # exact frame index
+                shape4_img_test_13.tStart = t  # local t and not account for scr refresh
+                shape4_img_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape4_img_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape4_img_test_13.started')
+                # update status
+                shape4_img_test_13.status = STARTED
+                shape4_img_test_13.setAutoDraw(True)
+            
+            # if shape4_img_test_13 is active this frame...
+            if shape4_img_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if shape4_img_test_13 is stopping this frame...
+            if shape4_img_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape4_img_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape4_img_test_13.tStop = t  # not accounting for scr refresh
+                    shape4_img_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape4_img_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape4_img_test_13.stopped')
+                    # update status
+                    shape4_img_test_13.status = FINISHED
+                    shape4_img_test_13.setAutoDraw(False)
+            
+            # *shape5_img_test_13* updates
+            
+            # if shape5_img_test_13 is starting this frame...
+            if shape5_img_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                shape5_img_test_13.frameNStart = frameN  # exact frame index
+                shape5_img_test_13.tStart = t  # local t and not account for scr refresh
+                shape5_img_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(shape5_img_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'shape5_img_test_13.started')
+                # update status
+                shape5_img_test_13.status = STARTED
+                shape5_img_test_13.setAutoDraw(True)
+            
+            # if shape5_img_test_13 is active this frame...
+            if shape5_img_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if shape5_img_test_13 is stopping this frame...
+            if shape5_img_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape5_img_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape5_img_test_13.tStop = t  # not accounting for scr refresh
+                    shape5_img_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape5_img_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape5_img_test_13.stopped')
+                    # update status
+                    shape5_img_test_13.status = FINISHED
+                    shape5_img_test_13.setAutoDraw(False)
+            
+            # *horse_left_46* updates
+            
+            # if horse_left_46 is starting this frame...
+            if horse_left_46.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_left_46.frameNStart = frameN  # exact frame index
+                horse_left_46.tStart = t  # local t and not account for scr refresh
+                horse_left_46.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_left_46, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_left_46.started')
+                # update status
+                horse_left_46.status = STARTED
+                horse_left_46.setAutoDraw(True)
+            
+            # if horse_left_46 is active this frame...
+            if horse_left_46.status == STARTED:
+                # update params
+                pass
+            
+            # if horse_left_46 is stopping this frame...
+            if horse_left_46.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > horse_left_46.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    horse_left_46.tStop = t  # not accounting for scr refresh
+                    horse_left_46.tStopRefresh = tThisFlipGlobal  # on global time
+                    horse_left_46.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'horse_left_46.stopped')
+                    # update status
+                    horse_left_46.status = FINISHED
+                    horse_left_46.setAutoDraw(False)
+            
+            # *horse_right_46* updates
+            
+            # if horse_right_46 is starting this frame...
+            if horse_right_46.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_right_46.frameNStart = frameN  # exact frame index
+                horse_right_46.tStart = t  # local t and not account for scr refresh
+                horse_right_46.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_right_46, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_right_46.started')
+                # update status
+                horse_right_46.status = STARTED
+                horse_right_46.setAutoDraw(True)
+            
+            # if horse_right_46 is active this frame...
+            if horse_right_46.status == STARTED:
+                # update params
+                pass
+            
+            # if horse_right_46 is stopping this frame...
+            if horse_right_46.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > horse_right_46.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    horse_right_46.tStop = t  # not accounting for scr refresh
+                    horse_right_46.tStopRefresh = tThisFlipGlobal  # on global time
+                    horse_right_46.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'horse_right_46.stopped')
+                    # update status
+                    horse_right_46.status = FINISHED
+                    horse_right_46.setAutoDraw(False)
+            
+            # *response_indicator_21* updates
+            
+            # if response_indicator_21 is starting this frame...
+            if response_indicator_21.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                response_indicator_21.frameNStart = frameN  # exact frame index
+                response_indicator_21.tStart = t  # local t and not account for scr refresh
+                response_indicator_21.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(response_indicator_21, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'response_indicator_21.started')
+                # update status
+                response_indicator_21.status = STARTED
+                response_indicator_21.setAutoDraw(True)
+            
+            # if response_indicator_21 is active this frame...
+            if response_indicator_21.status == STARTED:
+                # update params
+                pass
+            
+            # if response_indicator_21 is stopping this frame...
+            if response_indicator_21.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > response_indicator_21.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    response_indicator_21.tStop = t  # not accounting for scr refresh
+                    response_indicator_21.tStopRefresh = tThisFlipGlobal  # on global time
+                    response_indicator_21.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'response_indicator_21.stopped')
+                    # update status
+                    response_indicator_21.status = FINISHED
+                    response_indicator_21.setAutoDraw(False)
+            
+            # *NumTrialRemaining_test_13* updates
+            
+            # if NumTrialRemaining_test_13 is starting this frame...
+            if NumTrialRemaining_test_13.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                NumTrialRemaining_test_13.frameNStart = frameN  # exact frame index
+                NumTrialRemaining_test_13.tStart = t  # local t and not account for scr refresh
+                NumTrialRemaining_test_13.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(NumTrialRemaining_test_13, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'NumTrialRemaining_test_13.started')
+                # update status
+                NumTrialRemaining_test_13.status = STARTED
+                NumTrialRemaining_test_13.setAutoDraw(True)
+            
+            # if NumTrialRemaining_test_13 is active this frame...
+            if NumTrialRemaining_test_13.status == STARTED:
+                # update params
+                pass
+            
+            # if NumTrialRemaining_test_13 is stopping this frame...
+            if NumTrialRemaining_test_13.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > NumTrialRemaining_test_13.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    NumTrialRemaining_test_13.tStop = t  # not accounting for scr refresh
+                    NumTrialRemaining_test_13.tStopRefresh = tThisFlipGlobal  # on global time
+                    NumTrialRemaining_test_13.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'NumTrialRemaining_test_13.stopped')
+                    # update status
+                    NumTrialRemaining_test_13.status = FINISHED
+                    NumTrialRemaining_test_13.setAutoDraw(False)
+            
+            # *text_intro111_2* updates
+            
+            # if text_intro111_2 is starting this frame...
+            if text_intro111_2.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                text_intro111_2.frameNStart = frameN  # exact frame index
+                text_intro111_2.tStart = t  # local t and not account for scr refresh
+                text_intro111_2.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(text_intro111_2, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_intro111_2.started')
+                # update status
+                text_intro111_2.status = STARTED
+                text_intro111_2.setAutoDraw(True)
+            
+            # if text_intro111_2 is active this frame...
+            if text_intro111_2.status == STARTED:
+                # update params
+                pass
+            
+            # if text_intro111_2 is stopping this frame...
+            if text_intro111_2.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > text_intro111_2.tStartRefresh + 0.1-frameTolerance:
+                    # keep track of stop time/frame for later
+                    text_intro111_2.tStop = t  # not accounting for scr refresh
+                    text_intro111_2.tStopRefresh = tThisFlipGlobal  # on global time
+                    text_intro111_2.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'text_intro111_2.stopped')
+                    # update status
+                    text_intro111_2.status = FINISHED
+                    text_intro111_2.setAutoDraw(False)
+            
+            # check for quit (typically the Esc key)
+            if defaultKeyboard.getKeys(keyList=["escape"]):
+                thisExp.status = FINISHED
+            if thisExp.status == FINISHED or endExpNow:
+                endExperiment(thisExp, win=win)
+                return
+            # pause experiment here if requested
+            if thisExp.status == PAUSED:
+                pauseExperiment(
+                    thisExp=thisExp, 
+                    win=win, 
+                    timers=[routineTimer, globalClock], 
+                    currentRoutine=pretesting_trial_response,
+                )
+                # skip the frame we paused on
+                continue
+            
+            # has a Component requested the Routine to end?
+            if not continueRoutine:
+                pretesting_trial_response.forceEnded = routineForceEnded = True
+            # has the Routine been forcibly ended?
+            if pretesting_trial_response.forceEnded or routineForceEnded:
+                break
+            # has every Component finished?
+            continueRoutine = False
+            for thisComponent in pretesting_trial_response.components:
+                if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                    continueRoutine = True
+                    break  # at least one component has not yet finished
+            
+            # refresh the screen
+            if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+                win.flip()
+        
+        # --- Ending Routine "pretesting_trial_response" ---
+        for thisComponent in pretesting_trial_response.components:
+            if hasattr(thisComponent, "setAutoDraw"):
+                thisComponent.setAutoDraw(False)
+        # store stop times for pretesting_trial_response
+        pretesting_trial_response.tStop = globalClock.getTime(format='float')
+        pretesting_trial_response.tStopRefresh = tThisFlipGlobal
+        thisExp.addData('pretesting_trial_response.stopped', pretesting_trial_response.tStop)
+        # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
+        if pretesting_trial_response.maxDurationReached:
+            routineTimer.addTime(-pretesting_trial_response.maxDuration)
+        elif pretesting_trial_response.forceEnded:
+            routineTimer.reset()
+        else:
+            routineTimer.addTime(-0.100000)
+        
+        # --- Prepare to start Routine "pretesting_feedback" ---
+        # create an object to store info about Routine pretesting_feedback
+        pretesting_feedback = data.Routine(
+            name='pretesting_feedback',
+            components=[text_feedback_test_5, NumTrialRemaining_testfeedback_6, medal_7, response_indicator_23, horse_left_47, horse_right_47, key_resp_19, textintro1_2],
+        )
+        pretesting_feedback.status = NOT_STARTED
+        continueRoutine = True
+        # update component parameters for each repeat
+        # Run 'Begin Routine' code from code_test_feedback_5
+        if key_resp_pretesting.keys:  
+            num_completed = num_completed + 1
+            if key_resp_pretesting.corr: 
+                msg = "Correct"
+                opac=1
+                num_accurate = num_accurate + 1
+                counter = counter + 1
+                yes_money_opac = 1
+            else:
+                msg = "Incorrect"
+                opac=1
+                counter = max(counter - 1, 0)
+                no_money_opac = 1
+        else:
+            msg = "Elapsed"  
+            opac=0
+        text_feedback_test_5.setText(msg)
+        NumTrialRemaining_testfeedback_6.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        medal_7.setOpacity(opac)
+        medal_7.setPos((x_pos_medal_test, -0.3))
+        response_indicator_23.setOpacity(opac)
+        response_indicator_23.setPos((x_pos_response_test, -0.2))
+        horse_left_47.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right_47.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
+        # create starting attributes for key_resp_19
+        key_resp_19.keys = []
+        key_resp_19.rt = []
+        _key_resp_19_allKeys = []
+        # store start times for pretesting_feedback
+        pretesting_feedback.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+        pretesting_feedback.tStart = globalClock.getTime(format='float')
+        pretesting_feedback.status = STARTED
+        thisExp.addData('pretesting_feedback.started', pretesting_feedback.tStart)
+        pretesting_feedback.maxDuration = None
+        # keep track of which components have finished
+        pretesting_feedbackComponents = pretesting_feedback.components
+        for thisComponent in pretesting_feedback.components:
+            thisComponent.tStart = None
+            thisComponent.tStop = None
+            thisComponent.tStartRefresh = None
+            thisComponent.tStopRefresh = None
+            if hasattr(thisComponent, 'status'):
+                thisComponent.status = NOT_STARTED
+        # reset timers
+        t = 0
+        _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+        frameN = -1
+        
+        # --- Run Routine "pretesting_feedback" ---
+        thisExp.currentRoutine = pretesting_feedback
+        pretesting_feedback.forceEnded = routineForceEnded = not continueRoutine
+        while continueRoutine:
+            # if trial has changed, end Routine now
+            if hasattr(thisPretesting_trial, 'status') and thisPretesting_trial.status == STOPPING:
+                continueRoutine = False
+            # get current time
+            t = routineTimer.getTime()
+            tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+            tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+            frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+            # update/draw components on each frame
+            
+            # *text_feedback_test_5* updates
+            
+            # if text_feedback_test_5 is starting this frame...
+            if text_feedback_test_5.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                text_feedback_test_5.frameNStart = frameN  # exact frame index
+                text_feedback_test_5.tStart = t  # local t and not account for scr refresh
+                text_feedback_test_5.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(text_feedback_test_5, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_feedback_test_5.started')
+                # update status
+                text_feedback_test_5.status = STARTED
+                text_feedback_test_5.setAutoDraw(True)
+            
+            # if text_feedback_test_5 is active this frame...
+            if text_feedback_test_5.status == STARTED:
+                # update params
+                pass
+            
+            # *NumTrialRemaining_testfeedback_6* updates
+            
+            # if NumTrialRemaining_testfeedback_6 is starting this frame...
+            if NumTrialRemaining_testfeedback_6.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                NumTrialRemaining_testfeedback_6.frameNStart = frameN  # exact frame index
+                NumTrialRemaining_testfeedback_6.tStart = t  # local t and not account for scr refresh
+                NumTrialRemaining_testfeedback_6.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(NumTrialRemaining_testfeedback_6, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'NumTrialRemaining_testfeedback_6.started')
+                # update status
+                NumTrialRemaining_testfeedback_6.status = STARTED
+                NumTrialRemaining_testfeedback_6.setAutoDraw(True)
+            
+            # if NumTrialRemaining_testfeedback_6 is active this frame...
+            if NumTrialRemaining_testfeedback_6.status == STARTED:
+                # update params
+                pass
+            
+            # *medal_7* updates
+            
+            # if medal_7 is starting this frame...
+            if medal_7.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                medal_7.frameNStart = frameN  # exact frame index
+                medal_7.tStart = t  # local t and not account for scr refresh
+                medal_7.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(medal_7, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'medal_7.started')
+                # update status
+                medal_7.status = STARTED
+                medal_7.setAutoDraw(True)
+            
+            # if medal_7 is active this frame...
+            if medal_7.status == STARTED:
+                # update params
+                pass
+            
+            # *response_indicator_23* updates
+            
+            # if response_indicator_23 is starting this frame...
+            if response_indicator_23.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                response_indicator_23.frameNStart = frameN  # exact frame index
+                response_indicator_23.tStart = t  # local t and not account for scr refresh
+                response_indicator_23.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(response_indicator_23, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'response_indicator_23.started')
+                # update status
+                response_indicator_23.status = STARTED
+                response_indicator_23.setAutoDraw(True)
+            
+            # if response_indicator_23 is active this frame...
+            if response_indicator_23.status == STARTED:
+                # update params
+                pass
+            
+            # *horse_left_47* updates
+            
+            # if horse_left_47 is starting this frame...
+            if horse_left_47.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_left_47.frameNStart = frameN  # exact frame index
+                horse_left_47.tStart = t  # local t and not account for scr refresh
+                horse_left_47.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_left_47, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_left_47.started')
+                # update status
+                horse_left_47.status = STARTED
+                horse_left_47.setAutoDraw(True)
+            
+            # if horse_left_47 is active this frame...
+            if horse_left_47.status == STARTED:
+                # update params
+                pass
+            
+            # *horse_right_47* updates
+            
+            # if horse_right_47 is starting this frame...
+            if horse_right_47.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                horse_right_47.frameNStart = frameN  # exact frame index
+                horse_right_47.tStart = t  # local t and not account for scr refresh
+                horse_right_47.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(horse_right_47, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'horse_right_47.started')
+                # update status
+                horse_right_47.status = STARTED
+                horse_right_47.setAutoDraw(True)
+            
+            # if horse_right_47 is active this frame...
+            if horse_right_47.status == STARTED:
+                # update params
+                pass
+            
+            # *key_resp_19* updates
+            waitOnFlip = False
+            
+            # if key_resp_19 is starting this frame...
+            if key_resp_19.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                key_resp_19.frameNStart = frameN  # exact frame index
+                key_resp_19.tStart = t  # local t and not account for scr refresh
+                key_resp_19.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(key_resp_19, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'key_resp_19.started')
+                # update status
+                key_resp_19.status = STARTED
+                # keyboard checking is just starting
+                waitOnFlip = True
+                win.callOnFlip(key_resp_19.clock.reset)  # t=0 on next screen flip
+                win.callOnFlip(key_resp_19.clearEvents, eventType='keyboard')  # clear events on next screen flip
+            if key_resp_19.status == STARTED and not waitOnFlip:
+                theseKeys = key_resp_19.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+                _key_resp_19_allKeys.extend(theseKeys)
+                if len(_key_resp_19_allKeys):
+                    key_resp_19.keys = _key_resp_19_allKeys[-1].name  # just the last key pressed
+                    key_resp_19.rt = _key_resp_19_allKeys[-1].rt
+                    key_resp_19.duration = _key_resp_19_allKeys[-1].duration
+                    # a response ends the routine
+                    continueRoutine = False
+            
+            # *textintro1_2* updates
+            
+            # if textintro1_2 is starting this frame...
+            if textintro1_2.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                textintro1_2.frameNStart = frameN  # exact frame index
+                textintro1_2.tStart = t  # local t and not account for scr refresh
+                textintro1_2.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(textintro1_2, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'textintro1_2.started')
+                # update status
+                textintro1_2.status = STARTED
+                textintro1_2.setAutoDraw(True)
+            
+            # if textintro1_2 is active this frame...
+            if textintro1_2.status == STARTED:
+                # update params
+                pass
+            
+            # check for quit (typically the Esc key)
+            if defaultKeyboard.getKeys(keyList=["escape"]):
+                thisExp.status = FINISHED
+            if thisExp.status == FINISHED or endExpNow:
+                endExperiment(thisExp, win=win)
+                return
+            # pause experiment here if requested
+            if thisExp.status == PAUSED:
+                pauseExperiment(
+                    thisExp=thisExp, 
+                    win=win, 
+                    timers=[routineTimer, globalClock], 
+                    currentRoutine=pretesting_feedback,
+                )
+                # skip the frame we paused on
+                continue
+            
+            # has a Component requested the Routine to end?
+            if not continueRoutine:
+                pretesting_feedback.forceEnded = routineForceEnded = True
+            # has the Routine been forcibly ended?
+            if pretesting_feedback.forceEnded or routineForceEnded:
+                break
+            # has every Component finished?
+            continueRoutine = False
+            for thisComponent in pretesting_feedback.components:
+                if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                    continueRoutine = True
+                    break  # at least one component has not yet finished
+            
+            # refresh the screen
+            if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+                win.flip()
+        
+        # --- Ending Routine "pretesting_feedback" ---
+        for thisComponent in pretesting_feedback.components:
+            if hasattr(thisComponent, "setAutoDraw"):
+                thisComponent.setAutoDraw(False)
+        # store stop times for pretesting_feedback
+        pretesting_feedback.tStop = globalClock.getTime(format='float')
+        pretesting_feedback.tStopRefresh = tThisFlipGlobal
+        thisExp.addData('pretesting_feedback.stopped', pretesting_feedback.tStop)
+        # Run 'End Routine' code from code_test_feedback_5
+        opac=0
+        yes_money_opac = 0
+        no_money_opac = 0
+        # check responses
+        if key_resp_19.keys in ['', [], None]:  # No response was made
+            key_resp_19.keys = None
+        pretesting_trials.addData('key_resp_19.keys',key_resp_19.keys)
+        if key_resp_19.keys != None:  # we had a response
+            pretesting_trials.addData('key_resp_19.rt', key_resp_19.rt)
+            pretesting_trials.addData('key_resp_19.duration', key_resp_19.duration)
+        # the Routine "pretesting_feedback" was not non-slip safe, so reset the non-slip timer
+        routineTimer.reset()
+        # mark thisPretesting_trial as finished
+        if hasattr(thisPretesting_trial, 'status'):
+            thisPretesting_trial.status = FINISHED
+        # if awaiting a pause, pause now
+        if pretesting_trials.status == PAUSED:
+            thisExp.status = PAUSED
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[globalClock], 
+            )
+            # once done pausing, restore running status
+            pretesting_trials.status = STARTED
+        thisExp.nextEntry()
+        
+    # completed 1.0 repeats of 'pretesting_trials'
+    pretesting_trials.status = FINISHED
+    
+    if thisSession is not None:
+        # if running in a Session with a Liaison client, send data up to now
+        thisSession.sendExperimentData()
+    
     # --- Prepare to start Routine "transition_msg" ---
     # create an object to store info about Routine transition_msg
     transition_msg = data.Routine(
@@ -6880,12 +8124,22 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         testing_trial.status = NOT_STARTED
         continueRoutine = True
         # update component parameters for each repeat
+        shape1_img_test.setPos((place1[0], place1[1]))
+        shape1_img_test.setSize((size[0], size[1]))
         shape1_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape1] + '.png')
+        shape2_img_test.setPos((place2[0], place2[1]))
+        shape2_img_test.setSize((size[0], size[1]))
         shape2_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape2] + '.png')
+        shape3_img_test.setPos((place3[0], place3[1]))
+        shape3_img_test.setSize((size[0], size[1]))
         shape3_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
+        shape4_img_test.setPos((place4[0], place4[1]))
+        shape4_img_test.setSize((size[0], size[1]))
         shape4_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
+        shape5_img_test.setPos((place5[0], place5[1]))
+        shape5_img_test.setSize((size[0], size[1]))
         shape5_img_test.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
-        NumTrialRemaining_test.setText('You are on hello' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
+        NumTrialRemaining_test.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
         # Run 'Begin Routine' code from code_4
         thisExp.addData('trial_index', trial_ind)
         thisExp.addData('type', '600_trials')
@@ -6896,6 +8150,8 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             x_pos_medal_test = -0.6
         else:
             x_pos_medal_test = 0.6
+        horse_left_7.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right_7.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         # create starting attributes for key_resp_testing
         key_resp_testing.keys = []
         key_resp_testing.rt = []
@@ -6905,7 +8161,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         testing_trial.tStart = globalClock.getTime(format='float')
         testing_trial.status = STARTED
         thisExp.addData('testing_trial.started', testing_trial.tStart)
-        testing_trial.maxDuration = None
+        testing_trial.maxDuration = 3
         # keep track of which components have finished
         testing_trialComponents = testing_trial.components
         for thisComponent in testing_trial.components:
@@ -6923,7 +8179,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # --- Run Routine "testing_trial" ---
         thisExp.currentRoutine = testing_trial
         testing_trial.forceEnded = routineForceEnded = not continueRoutine
-        while continueRoutine:
+        while continueRoutine and routineTimer.getTime() < 3.0:
             # if trial has changed, end Routine now
             if hasattr(thisTesting_trial, 'status') and thisTesting_trial.status == STOPPING:
                 continueRoutine = False
@@ -6933,6 +8189,10 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             tThisFlipGlobal = win.getFutureFlipTime(clock=None)
             frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
             # update/draw components on each frame
+            # is it time to end the Routine? (based on local clock)
+            if tThisFlip > testing_trial.maxDuration-frameTolerance:
+                testing_trial.maxDurationReached = True
+                continueRoutine = False
             
             # *shape1_img_test* updates
             
@@ -6954,6 +8214,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # update params
                 pass
             
+            # if shape1_img_test is stopping this frame...
+            if shape1_img_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape1_img_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape1_img_test.tStop = t  # not accounting for scr refresh
+                    shape1_img_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape1_img_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape1_img_test.stopped')
+                    # update status
+                    shape1_img_test.status = FINISHED
+                    shape1_img_test.setAutoDraw(False)
+            
             # *shape2_img_test* updates
             
             # if shape2_img_test is starting this frame...
@@ -6973,6 +8247,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             if shape2_img_test.status == STARTED:
                 # update params
                 pass
+            
+            # if shape2_img_test is stopping this frame...
+            if shape2_img_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape2_img_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape2_img_test.tStop = t  # not accounting for scr refresh
+                    shape2_img_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape2_img_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape2_img_test.stopped')
+                    # update status
+                    shape2_img_test.status = FINISHED
+                    shape2_img_test.setAutoDraw(False)
             
             # *shape3_img_test* updates
             
@@ -6994,6 +8282,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # update params
                 pass
             
+            # if shape3_img_test is stopping this frame...
+            if shape3_img_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape3_img_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape3_img_test.tStop = t  # not accounting for scr refresh
+                    shape3_img_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape3_img_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape3_img_test.stopped')
+                    # update status
+                    shape3_img_test.status = FINISHED
+                    shape3_img_test.setAutoDraw(False)
+            
             # *shape4_img_test* updates
             
             # if shape4_img_test is starting this frame...
@@ -7013,6 +8315,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             if shape4_img_test.status == STARTED:
                 # update params
                 pass
+            
+            # if shape4_img_test is stopping this frame...
+            if shape4_img_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape4_img_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape4_img_test.tStop = t  # not accounting for scr refresh
+                    shape4_img_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape4_img_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape4_img_test.stopped')
+                    # update status
+                    shape4_img_test.status = FINISHED
+                    shape4_img_test.setAutoDraw(False)
             
             # *shape5_img_test* updates
             
@@ -7034,6 +8350,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # update params
                 pass
             
+            # if shape5_img_test is stopping this frame...
+            if shape5_img_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > shape5_img_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    shape5_img_test.tStop = t  # not accounting for scr refresh
+                    shape5_img_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    shape5_img_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'shape5_img_test.stopped')
+                    # update status
+                    shape5_img_test.status = FINISHED
+                    shape5_img_test.setAutoDraw(False)
+            
             # *NumTrialRemaining_test* updates
             
             # if NumTrialRemaining_test is starting this frame...
@@ -7053,6 +8383,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             if NumTrialRemaining_test.status == STARTED:
                 # update params
                 pass
+            
+            # if NumTrialRemaining_test is stopping this frame...
+            if NumTrialRemaining_test.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > NumTrialRemaining_test.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    NumTrialRemaining_test.tStop = t  # not accounting for scr refresh
+                    NumTrialRemaining_test.tStopRefresh = tThisFlipGlobal  # on global time
+                    NumTrialRemaining_test.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'NumTrialRemaining_test.stopped')
+                    # update status
+                    NumTrialRemaining_test.status = FINISHED
+                    NumTrialRemaining_test.setAutoDraw(False)
             
             # *horse_left_7* updates
             
@@ -7074,6 +8418,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # update params
                 pass
             
+            # if horse_left_7 is stopping this frame...
+            if horse_left_7.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > horse_left_7.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    horse_left_7.tStop = t  # not accounting for scr refresh
+                    horse_left_7.tStopRefresh = tThisFlipGlobal  # on global time
+                    horse_left_7.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'horse_left_7.stopped')
+                    # update status
+                    horse_left_7.status = FINISHED
+                    horse_left_7.setAutoDraw(False)
+            
             # *horse_right_7* updates
             
             # if horse_right_7 is starting this frame...
@@ -7094,6 +8452,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 # update params
                 pass
             
+            # if horse_right_7 is stopping this frame...
+            if horse_right_7.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > horse_right_7.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    horse_right_7.tStop = t  # not accounting for scr refresh
+                    horse_right_7.tStopRefresh = tThisFlipGlobal  # on global time
+                    horse_right_7.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'horse_right_7.stopped')
+                    # update status
+                    horse_right_7.status = FINISHED
+                    horse_right_7.setAutoDraw(False)
+            
             # *key_resp_testing* updates
             waitOnFlip = False
             
@@ -7112,6 +8484,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 waitOnFlip = True
                 win.callOnFlip(key_resp_testing.clock.reset)  # t=0 on next screen flip
                 win.callOnFlip(key_resp_testing.clearEvents, eventType='keyboard')  # clear events on next screen flip
+            
+            # if key_resp_testing is stopping this frame...
+            if key_resp_testing.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > key_resp_testing.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    key_resp_testing.tStop = t  # not accounting for scr refresh
+                    key_resp_testing.tStopRefresh = tThisFlipGlobal  # on global time
+                    key_resp_testing.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'key_resp_testing.stopped')
+                    # update status
+                    key_resp_testing.status = FINISHED
+                    key_resp_testing.status = FINISHED
             if key_resp_testing.status == STARTED and not waitOnFlip:
                 theseKeys = key_resp_testing.getKeys(keyList=['left','right'], ignoreKeys=["escape"], waitRelease=False)
                 _key_resp_testing_allKeys.extend(theseKeys)
@@ -7146,6 +8532,20 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             if text_intro1111.status == STARTED:
                 # update params
                 pass
+            
+            # if text_intro1111 is stopping this frame...
+            if text_intro1111.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > text_intro1111.tStartRefresh + 3-frameTolerance:
+                    # keep track of stop time/frame for later
+                    text_intro1111.tStop = t  # not accounting for scr refresh
+                    text_intro1111.tStopRefresh = tThisFlipGlobal  # on global time
+                    text_intro1111.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'text_intro1111.stopped')
+                    # update status
+                    text_intro1111.status = FINISHED
+                    text_intro1111.setAutoDraw(False)
             
             # check for quit (typically the Esc key)
             if defaultKeyboard.getKeys(keyList=["escape"]):
@@ -7211,8 +8611,13 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         if key_resp_testing.keys != None:  # we had a response
             testing_trials.addData('key_resp_testing.rt', key_resp_testing.rt)
             testing_trials.addData('key_resp_testing.duration', key_resp_testing.duration)
-        # the Routine "testing_trial" was not non-slip safe, so reset the non-slip timer
-        routineTimer.reset()
+        # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
+        if testing_trial.maxDurationReached:
+            routineTimer.addTime(-testing_trial.maxDuration)
+        elif testing_trial.forceEnded:
+            routineTimer.reset()
+        else:
+            routineTimer.addTime(-3.000000)
         
         # --- Prepare to start Routine "testing_trial_response" ---
         # create an object to store info about Routine testing_trial_response
@@ -7223,11 +8628,23 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         testing_trial_response.status = NOT_STARTED
         continueRoutine = True
         # update component parameters for each repeat
+        shape1_img_test_2.setPos((place1[0], place1[1]))
+        shape1_img_test_2.setSize((size[0], size[1]))
         shape1_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape1] + '.png')
+        shape2_img_test_2.setPos((place2[0], place2[1]))
+        shape2_img_test_2.setSize((size[0], size[1]))
         shape2_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape2] + '.png')
+        shape3_img_test_2.setPos((place3[0], place3[1]))
+        shape3_img_test_2.setSize((size[0], size[1]))
         shape3_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape3] + '.png')
+        shape4_img_test_2.setPos((place4[0], place4[1]))
+        shape4_img_test_2.setSize((size[0], size[1]))
         shape4_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape4] + '.png')
+        shape5_img_test_2.setPos((place5[0], place5[1]))
+        shape5_img_test_2.setSize((size[0], size[1]))
         shape5_img_test_2.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
+        horse_left_8.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right_8.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         response_indicator_3.setOpacity(opac)
         response_indicator_3.setPos((x_pos_response_test, -0.2))
         NumTrialRemaining_test_2.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
@@ -7671,7 +9088,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # create an object to store info about Routine testing_feedback
         testing_feedback = data.Routine(
             name='testing_feedback',
-            components=[text_feedback_test, NumTrialRemaining_testfeedback, medal_2, response_indicator_4, horse_left_9, horse_right_9, key_resp_6, textintro1],
+            components=[NumTrialRemaining_testfeedback, response_indicator_4, horse_left_9, horse_right_9, key_resp_6, textintro1],
         )
         testing_feedback.status = NOT_STARTED
         continueRoutine = True
@@ -7693,12 +9110,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         else:
             msg = "Elapsed"  
             opac=0
-        text_feedback_test.setText(msg)
         NumTrialRemaining_testfeedback.setText('You are on ' + str(num_completed+1) + ' of ' + str(num_total-100) + ' testing trials')
-        medal_2.setOpacity(opac)
-        medal_2.setPos((x_pos_medal_test, -0.3))
         response_indicator_4.setOpacity(opac)
         response_indicator_4.setPos((x_pos_response_test, -0.2))
+        horse_left_9.setImage('task/stimuli/horses/' + color_dict[left_distr] + '_payoff.png')
+        horse_right_9.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         # create starting attributes for key_resp_6
         key_resp_6.keys = []
         key_resp_6.rt = []
@@ -7737,26 +9153,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
             # update/draw components on each frame
             
-            # *text_feedback_test* updates
-            
-            # if text_feedback_test is starting this frame...
-            if text_feedback_test.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-                # keep track of start time/frame for later
-                text_feedback_test.frameNStart = frameN  # exact frame index
-                text_feedback_test.tStart = t  # local t and not account for scr refresh
-                text_feedback_test.tStartRefresh = tThisFlipGlobal  # on global time
-                win.timeOnFlip(text_feedback_test, 'tStartRefresh')  # time at next scr refresh
-                # add timestamp to datafile
-                thisExp.timestampOnFlip(win, 'text_feedback_test.started')
-                # update status
-                text_feedback_test.status = STARTED
-                text_feedback_test.setAutoDraw(True)
-            
-            # if text_feedback_test is active this frame...
-            if text_feedback_test.status == STARTED:
-                # update params
-                pass
-            
             # *NumTrialRemaining_testfeedback* updates
             
             # if NumTrialRemaining_testfeedback is starting this frame...
@@ -7774,26 +9170,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             
             # if NumTrialRemaining_testfeedback is active this frame...
             if NumTrialRemaining_testfeedback.status == STARTED:
-                # update params
-                pass
-            
-            # *medal_2* updates
-            
-            # if medal_2 is starting this frame...
-            if medal_2.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-                # keep track of start time/frame for later
-                medal_2.frameNStart = frameN  # exact frame index
-                medal_2.tStart = t  # local t and not account for scr refresh
-                medal_2.tStartRefresh = tThisFlipGlobal  # on global time
-                win.timeOnFlip(medal_2, 'tStartRefresh')  # time at next scr refresh
-                # add timestamp to datafile
-                thisExp.timestampOnFlip(win, 'medal_2.started')
-                # update status
-                medal_2.status = STARTED
-                medal_2.setAutoDraw(True)
-            
-            # if medal_2 is active this frame...
-            if medal_2.status == STARTED:
                 # update params
                 pass
             

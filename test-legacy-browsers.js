@@ -16,6 +16,7 @@ let PILOTING = util.getUrlParameters().has('__pilotToken');
 var risk_choices = [];
 var risk_certain = [];
 var risk_gamble = [];
+var risk_certain_left = [];
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -249,8 +250,12 @@ var risk_attitude_task_instructionClock;
 var text_2;
 var key_resp_4;
 var risk_taskClock;
-var text_4;
 var key_resp_17;
+var Header;
+var Left_Option;
+var text_4;
+var Instructions;
+var Response_Indicator;
 var screeningClock;
 var text_screening;
 var screen_outClock;
@@ -484,19 +489,71 @@ async function experimentInit() {
   
   // Initialize components for Routine "risk_task"
   risk_taskClock = new util.Clock();
+  key_resp_17 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+  
+  Header = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Header',
+    text: 'I would rather have:',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, 0.25], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -2.0 
+  });
+  
+  Left_Option = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Left_Option',
+    text: '',
+    font: 'Arial',
+    units: undefined, 
+    pos: [(- 0.35), 0], draggable: false, height: 0.06,  wrapWidth: 0.4, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -3.0 
+  });
+  
   text_4 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_4',
     text: '',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    pos: [0.35, 0], draggable: false, height: 0.06,  wrapWidth: 0.4, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
-    depth: 0.0 
+    depth: -4.0 
   });
   
-  key_resp_17 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+  Instructions = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Instructions',
+    text: 'Press the LEFT arrow key to choose the left option, or the RIGHT arrow key to choose the right option.',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, (- 0.3)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -5.0 
+  });
+  
+  Response_Indicator = new visual.ShapeStim ({
+    win: psychoJS.window, name: 'Response_Indicator', 
+    vertices: [[-[0.05, 0.05][0]/2.0, -[0.05, 0.05][1]/2.0], [+[0.05, 0.05][0]/2.0, -[0.05, 0.05][1]/2.0], [0, [0.05, 0.05][1]/2.0]],
+    ori: 0.0, 
+    pos: [0, 0], 
+    draggable: false, 
+    anchor: 'center', 
+    lineWidth: 1.0, 
+    lineColor: new util.Color('white'), 
+    fillColor: new util.Color('white'), 
+    colorSpace: 'rgb', 
+    opacity: 1.0, 
+    depth: -6, 
+    interpolate: true, 
+  });
   
   // Initialize components for Routine "screening"
   screeningClock = new util.Clock();
@@ -2881,6 +2938,13 @@ function testing_trialsLoopEndIteration(scheduler, snapshot) {
 
 var risk_taskMaxDurationReached;
 var _key_resp_17_allKeys;
+var certain_left;
+var left_text;
+var right_text;
+var response_made;
+var response_time;
+var x_pos_risk_response;
+var risk_opac;
 var risk_taskMaxDuration;
 var risk_taskComponents;
 function risk_taskRoutineBegin(snapshot) {
@@ -2897,16 +2961,37 @@ function risk_taskRoutineBegin(snapshot) {
     routineTimer.reset();
     risk_taskMaxDurationReached = false;
     // update component parameters for each repeat
-    text_4.setText((((("I would rather have:\n\n (1)  $" + certain_amount.toString()) + " for sure                                                                                               (2) $") + gamble_amount.toString()) + " with a 50% chance\n\n\n\n       Press the LEFT arrow key to select Option 1, or the RIGHT arrow key to select Option 2."));
     key_resp_17.keys = undefined;
     key_resp_17.rt = undefined;
     _key_resp_17_allKeys = [];
+    // Run 'Begin Routine' code from code_10
+    certain_left = (Math.random() < 0.5);
+    if (certain_left) {
+        left_text = "$" + certain_amount.toString() + " for sure";
+        right_text = "$" + gamble_amount.toString() + " with a 50% chance";
+    } else {
+        left_text = "$" + gamble_amount.toString() + " with a 50% chance";
+        right_text = "$" + certain_amount.toString() + " for sure";
+    }
+    
+    response_made = false;
+    response_time = null;
+    x_pos_risk_response = 0;
+    risk_opac = 0;
+    Left_Option.setText(left_text);
+    text_4.setText(right_text);
+    Response_Indicator.setOpacity($risk_opac);
+    Response_Indicator.setPos([x_pos_risk_response, (- 0.15)]);
     psychoJS.experiment.addData('risk_task.started', globalClock.getTime());
     risk_taskMaxDuration = null
     // keep track of which components have finished
     risk_taskComponents = [];
-    risk_taskComponents.push(text_4);
     risk_taskComponents.push(key_resp_17);
+    risk_taskComponents.push(Header);
+    risk_taskComponents.push(Left_Option);
+    risk_taskComponents.push(text_4);
+    risk_taskComponents.push(Instructions);
+    risk_taskComponents.push(Response_Indicator);
     
     risk_taskComponents.forEach( function(thisComponent) {
       if ('status' in thisComponent)
@@ -2917,6 +3002,7 @@ function risk_taskRoutineBegin(snapshot) {
 }
 
 
+var frameRemains;
 function risk_taskRoutineEachFrame() {
   return async function () {
     //--- Loop for each frame of Routine 'risk_task' ---
@@ -2924,21 +3010,6 @@ function risk_taskRoutineEachFrame() {
     t = risk_taskClock.getTime();
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
-    
-    // *text_4* updates
-    if (t >= 0.0 && text_4.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      text_4.tStart = t;  // (not accounting for frame time here)
-      text_4.frameNStart = frameN;  // exact frame index
-      
-      text_4.setAutoDraw(true);
-    }
-    
-    
-    // if text_4 is active this frame...
-    if (text_4.status === PsychoJS.Status.STARTED) {
-    }
-    
     
     // *key_resp_17* updates
     if (t >= 0.0 && key_resp_17.status === PsychoJS.Status.NOT_STARTED) {
@@ -2963,9 +3034,142 @@ function risk_taskRoutineEachFrame() {
         key_resp_17.keys = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].name;  // just the last key pressed
         key_resp_17.rt = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].rt;
         key_resp_17.duration = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].duration;
-        // a response ends the routine
-        continueRoutine = false;
       }
+    }
+    
+    // Run 'Each Frame' code from code_10
+    if (key_resp_17.keys && !response_made) {
+        response_made = true;
+        response_time = t;
+        x_pos_risk_response = (key_resp_17.keys === 'left') ? -0.35 : 0.35;
+        risk_opac = 1;
+    }
+    if (response_made && t >= response_time + 1.0) {
+        continueRoutine = false;
+    }
+    
+    // *Header* updates
+    if (t >= 0.0 && Header.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Header.tStart = t;  // (not accounting for frame time here)
+      Header.frameNStart = frameN;  // exact frame index
+      
+      Header.setAutoDraw(true);
+    }
+    
+    
+    // if Header is active this frame...
+    if (Header.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (Header.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      Header.tStop = t;  // not accounting for scr refresh
+      Header.frameNStop = frameN;  // exact frame index
+      // update status
+      Header.status = PsychoJS.Status.FINISHED;
+      Header.setAutoDraw(false);
+    }
+    
+    
+    // *Left_Option* updates
+    if (t >= 0.0 && Left_Option.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Left_Option.tStart = t;  // (not accounting for frame time here)
+      Left_Option.frameNStart = frameN;  // exact frame index
+      
+      Left_Option.setAutoDraw(true);
+    }
+    
+    
+    // if Left_Option is active this frame...
+    if (Left_Option.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (Left_Option.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      Left_Option.tStop = t;  // not accounting for scr refresh
+      Left_Option.frameNStop = frameN;  // exact frame index
+      // update status
+      Left_Option.status = PsychoJS.Status.FINISHED;
+      Left_Option.setAutoDraw(false);
+    }
+    
+    
+    // *text_4* updates
+    if (t >= 0.0 && text_4.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_4.tStart = t;  // (not accounting for frame time here)
+      text_4.frameNStart = frameN;  // exact frame index
+      
+      text_4.setAutoDraw(true);
+    }
+    
+    
+    // if text_4 is active this frame...
+    if (text_4.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (text_4.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      text_4.tStop = t;  // not accounting for scr refresh
+      text_4.frameNStop = frameN;  // exact frame index
+      // update status
+      text_4.status = PsychoJS.Status.FINISHED;
+      text_4.setAutoDraw(false);
+    }
+    
+    
+    // *Instructions* updates
+    if (t >= 0.0 && Instructions.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Instructions.tStart = t;  // (not accounting for frame time here)
+      Instructions.frameNStart = frameN;  // exact frame index
+      
+      Instructions.setAutoDraw(true);
+    }
+    
+    
+    // if Instructions is active this frame...
+    if (Instructions.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (Instructions.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      Instructions.tStop = t;  // not accounting for scr refresh
+      Instructions.frameNStop = frameN;  // exact frame index
+      // update status
+      Instructions.status = PsychoJS.Status.FINISHED;
+      Instructions.setAutoDraw(false);
+    }
+    
+    
+    // *Response_Indicator* updates
+    if (t >= 0.0 && Response_Indicator.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Response_Indicator.tStart = t;  // (not accounting for frame time here)
+      Response_Indicator.frameNStart = frameN;  // exact frame index
+      
+      Response_Indicator.setAutoDraw(true);
+    }
+    
+    
+    // if Response_Indicator is active this frame...
+    if (Response_Indicator.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 1.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (Response_Indicator.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      Response_Indicator.tStop = t;  // not accounting for scr refresh
+      Response_Indicator.frameNStop = frameN;  // exact frame index
+      // update status
+      Response_Indicator.status = PsychoJS.Status.FINISHED;
+      Response_Indicator.setAutoDraw(false);
     }
     
     // check for quit (typically the Esc key)
@@ -3014,16 +3218,15 @@ function risk_taskRoutineEnd(snapshot) {
     if (typeof key_resp_17.keys !== 'undefined') {  // we had a response
         psychoJS.experiment.addData('key_resp_17.rt', key_resp_17.rt);
         psychoJS.experiment.addData('key_resp_17.duration', key_resp_17.duration);
-        routineTimer.reset();
         }
     
     key_resp_17.stop();
     // Run 'End Routine' code from code_10
-    chose_certain = ((key_resp_17.keys === "left") ? 1 : 0);
+    chose_certain = ((key_resp_17.keys === "left") === certain_left) ? 1 : 0;
     risk_choices.push(chose_certain);
     risk_certain.push(certain_amount);
     risk_gamble.push(gamble_amount);
-    
+    risk_certain_left.push(certain_left ? 1 : 0);
     // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
     
@@ -3098,7 +3301,6 @@ function screeningRoutineBegin(snapshot) {
 }
 
 
-var frameRemains;
 function screeningRoutineEachFrame() {
   return async function () {
     //--- Loop for each frame of Routine 'screening' ---
@@ -7446,7 +7648,7 @@ function testing_trialRoutineBegin(snapshot) {
     shape3_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape3]) + ".png"));
     shape4_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape4]) + ".png"));
     shape5_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
-    NumTrialRemaining_test.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+    NumTrialRemaining_test.setText((((("You are on hello" + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     // Run 'Begin Routine' code from code_4
     psychoJS.experiment.addData("trial_index", trial_ind);
     psychoJS.experiment.addData("type", "600_trials");

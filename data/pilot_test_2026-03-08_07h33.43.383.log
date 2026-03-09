@@ -1,0 +1,1859 @@
+25.9924 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+25.9931 	INFO 	Loaded monitor calibration from ['2026_02_06 13:45']
+26.2352 	INFO 	Using renderer 'Intel(R) UHD Graphics' for graphics
+26.2352 	INFO 	OpenGL version supported by driver is 4..
+26.2495 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002384E265840>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002384E2658A0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000023857930280>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(240.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+26.2496 	EXP 	window1: backgroundImage = ''
+26.2496 	EXP 	window1: backgroundFit = 'none'
+26.2706 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.2838 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.2972 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3104 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3237 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3365 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3495 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3630 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3776 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.3913 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4052 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4189 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4325 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4458 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4600 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4731 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4862 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.4990 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5118 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5251 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5379 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5384 	DEBUG 	Uploading Texture Font fontname to graphics card
+26.5449 	DEBUG 	Upload of Texture Font fontname complete
+26.5633 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5768 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5901 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.5904 	DEBUG 	Uploading Texture Font fontname to graphics card
+26.5942 	DEBUG 	Upload of Texture Font fontname complete
+26.5962 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+26.5962 	EXP 	window1: recordFrameIntervals = False
+26.6743 	EXP 	window1: recordFrameIntervals = True
+26.7518 	EXP 	Screen (0) actual frame rate measured at 144.32Hz
+26.7519 	EXP 	window1: recordFrameIntervals = False
+26.7717 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.7847 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.7978 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8113 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8252 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8392 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8526 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8660 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8799 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8936 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+26.8940 	DEBUG 	Uploading Texture Font fontname to graphics card
+26.8945 	DEBUG 	Upload of Texture Font fontname complete
+26.9441 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+27.2048 	INFO 	keyboard.Keyboard is using iohub backend.
+27.2048 	EXP 	test: status = STARTED
+27.3105 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.03), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.2)
+27.3173 	EXP 	Created Header = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='Header', opacity=1, ori=0.0, pos=array([0.  , 0.25]), rgb=UNKNOWN, text='I would rather have:', units='height', win=Window(...), wrapWidth=1)
+27.3185 	EXP 	Created Left_Option = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.06, italic=False, languageStyle='LTR', name='Left_Option', opacity=1, ori=0.0, pos=array([-0.35,  0.  ]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=0.4)
+27.3191 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.06, italic=False, languageStyle='LTR', name='text_4', opacity=1, ori=0.0, pos=array([0.35, 0.  ]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=0.4)
+27.3330 	EXP 	Created Instructions = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='Instructions', opacity=1, ori=0.0, pos=array([ 0. , -0.3]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.3365 	EXP 	Created Response_Indicator = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-6.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='Response_Indicator', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+27.3439 	EXP 	Created text_screening = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_screening', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Calculating your results, please wait...', units='height', win=Window(...), wrapWidth=1)
+27.3495 	EXP 	Created text_12 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_12', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.3672 	EXP 	Created text_intro = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.03), italic=False, languageStyle='LTR', name='text_intro', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.2)
+27.3788 	EXP 	Created text_intro_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_2', opacity=1, ori=0.0, pos=array([0.  , 0.15]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.3962 	EXP 	Created horse_left_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_2', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.3998 	EXP 	Created horse_right_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_2', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4029 	EXP 	Created shape1_img_intro = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_intro', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4061 	EXP 	Created shape2_img_intro = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_intro', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4092 	EXP 	Created shape3_img_intro = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_intro', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4123 	EXP 	Created shape4_img_intro = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_intro', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4155 	EXP 	Created horse_left_15 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_15', opacity=1.0, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4161 	EXP 	Created text_intro_14 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_14', opacity=1, ori=0.0, pos=array([0.  , 0.15]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.4197 	EXP 	Created horse_right_16 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_16', opacity=1.0, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4228 	EXP 	Created shape3_img_intro_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_intro_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4261 	EXP 	Created shape4_img_intro_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_intro_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4292 	EXP 	Created horse_right_15 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_15', opacity=1.0, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4300 	EXP 	Created text_intro_15 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_15', opacity=1, ori=0.0, pos=array([0.  , 0.15]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.4344 	EXP 	Created horse_left_16 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_16', opacity=1.0, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4381 	EXP 	Created shape1_img_intro_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_intro_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4413 	EXP 	Created shape2_img_intro_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_intro_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.4484 	EXP 	Created text_intro_5 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_5', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.4523 	EXP 	Created horse_left_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_10', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4552 	EXP 	Created horse_right_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_10', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4580 	EXP 	Created shape1_img_demo = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_demo', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4610 	EXP 	Created shape2_img_demo = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_demo', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4640 	EXP 	Created shape3_img_demo = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_demo', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4674 	EXP 	Created shape4_img_demo = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_demo', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4703 	EXP 	Created shape5_img_demo = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_demo', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4732 	EXP 	Created text_intro_7 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_7', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.4762 	EXP 	Created horse_left_11 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_11', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4793 	EXP 	Created horse_right_11 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_11', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.4827 	EXP 	Created shape1_img_demo_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_demo_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4860 	EXP 	Created shape2_img_demo_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_demo_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4895 	EXP 	Created shape3_img_demo_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_demo_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4929 	EXP 	Created shape4_img_demo_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_demo_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4963 	EXP 	Created shape5_img_demo_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_demo_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.4980 	EXP 	Created response_indicator_5 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_5', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+27.5046 	EXP 	Created text_intro_6 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_6', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.5083 	EXP 	Created text_intro_13 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_13', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='Press space to continue.', units='height', win=Window(...), wrapWidth=1)
+27.5120 	EXP 	Created horse_left_40 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_40', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5153 	EXP 	Created horse_right_40 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_40', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5186 	EXP 	Created shape1_img_demo_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_demo_10', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5219 	EXP 	Created shape2_img_demo_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_demo_10', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5250 	EXP 	Created shape3_img_demo_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_demo_10', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5290 	EXP 	Created shape4_img_demo_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_demo_10', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5323 	EXP 	Created shape5_img_demo_10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_demo_10', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5328 	EXP 	Created text_intro_12 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_12', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.2)
+27.5367 	EXP 	Created text_intro_24 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_24', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='Press space to continue.\n', units='height', win=Window(...), wrapWidth=1)
+27.5381 	EXP 	Created response_indicator_19 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-10.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_19', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+27.5414 	EXP 	Created horse_left_42 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_42', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5446 	EXP 	Created horse_right_42 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_42', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5478 	EXP 	Created shape1_img_demo_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_demo_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5515 	EXP 	Created shape2_img_demo_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_demo_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5565 	EXP 	Created shape3_img_demo_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_demo_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5603 	EXP 	Created shape4_img_demo_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_demo_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5639 	EXP 	Created shape5_img_demo_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_demo_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+27.5646 	EXP 	Created text_intro_17 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_17', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=0.9)
+27.5734 	EXP 	Created text_intro_41 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_41', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.5774 	EXP 	Created horse_left_18 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_18', opacity=1.0, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5780 	EXP 	Created text_intro_18 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_18', opacity=1, ori=0.0, pos=array([0.  , 0.15]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.5810 	EXP 	Created horse_right_18 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_18', opacity=1.0, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5840 	EXP 	Created shape_3_img_intro_3_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape_3_img_intro_3_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.5870 	EXP 	Created shape4_img_intro_3_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_intro_3_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.5909 	EXP 	Created horse_right_19 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_19', opacity=1.0, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5917 	EXP 	Created text_intro_19 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_intro_19', opacity=1, ori=0.0, pos=array([0.  , 0.15]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.5949 	EXP 	Created horse_left_19 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_19', opacity=1.0, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.5984 	EXP 	Created shape1_img_intro_3_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_intro_3_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.6026 	EXP 	Created shape2_img_intro_3_new = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_intro_3_new', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.2 , 0.25]), texRes=128.0, units='height', win=Window(...))
+27.6135 	EXP 	Created text_intro_30 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_30', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+27.6176 	EXP 	Created text_intro_42 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_42', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+27.6217 	EXP 	Created shape1_img_train = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_train', opacity=1, ori=0.0, pos=array([0. , 0.2]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.6252 	EXP 	Created shape2_img_train = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_train', opacity=1, ori=0.0, pos=array([0.19, 0.06]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.6283 	EXP 	Created shape3_img_train = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_train', opacity=1, ori=0.0, pos=array([ 0.12, -0.16]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.6314 	EXP 	Created shape4_img_train = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_train', opacity=1, ori=0.0, pos=array([-0.12, -0.16]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.6348 	EXP 	Created shape5_img_train = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_train', opacity=1, ori=0.0, pos=array([-0.19,  0.06]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.6355 	EXP 	Created NumTrialRemaining_train = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_train', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.7371 	EXP 	Created horse_left_4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/purple.png', interpolate=True, mask=None, maskParams=None, name='horse_left_4', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.8064 	EXP 	Created horse_right_4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/green.png', interpolate=True, mask=None, maskParams=None, name='horse_right_4', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.8099 	EXP 	Created text_intro_43 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_43', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+27.8141 	EXP 	Created shape1_img_train_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_train_2', opacity=1, ori=0.0, pos=array([0. , 0.2]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.8172 	EXP 	Created shape2_img_train_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_train_2', opacity=1, ori=0.0, pos=array([0.19, 0.06]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.8203 	EXP 	Created shape3_img_train_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_train_2', opacity=1, ori=0.0, pos=array([ 0.12, -0.16]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.8238 	EXP 	Created shape4_img_train_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_train_2', opacity=1, ori=0.0, pos=array([-0.12, -0.16]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.8271 	EXP 	Created shape5_img_train_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_train_2', opacity=1, ori=0.0, pos=array([-0.19,  0.06]), size=array([0.16, 0.2 ]), texRes=128.0, units='height', win=Window(...))
+27.8276 	EXP 	Created NumTrialRemaining_train_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_train_2', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.8989 	EXP 	Created horse_left_5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/purple.png', interpolate=True, mask=None, maskParams=None, name='horse_left_5', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.9775 	EXP 	Created horse_right_5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/green.png', interpolate=True, mask=None, maskParams=None, name='horse_right_5', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+27.9789 	EXP 	Created response_indicator = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-10.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+27.9794 	EXP 	Created text_feedback_train_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_feedback_train_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.9800 	EXP 	Created NumTrialRemaining_trainfeedback_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_trainfeedback_2', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.0554 	EXP 	Created horse_left_14 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/purple.png', interpolate=True, mask=None, maskParams=None, name='horse_left_14', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.1552 	EXP 	Created horse_right_14 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/horses/green.png', interpolate=True, mask=None, maskParams=None, name='horse_right_14', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.1683 	EXP 	Created medal_3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/medal/medal.png', interpolate=True, mask=None, maskParams=None, name='medal_3', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+28.1697 	EXP 	Created response_indicator_8 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_8', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+28.1724 	EXP 	Created text_intro_44 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro_44', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press space to proceed to the next trial. ', units='height', win=Window(...), wrapWidth=0.9)
+28.1936 	EXP 	Created text_tra = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_tra', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+28.1970 	EXP 	Created shape1_img_test_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_test_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2000 	EXP 	Created shape2_img_test_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_test_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2029 	EXP 	Created shape3_img_test_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_test_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2057 	EXP 	Created shape4_img_test_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_test_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2088 	EXP 	Created shape5_img_test_12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_test_12', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2093 	EXP 	Created NumTrialRemaining_test_12 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_test_12', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.2122 	EXP 	Created horse_left = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2150 	EXP 	Created horse_right = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2178 	EXP 	Created text_intro1111_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro1111_2', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+28.2208 	EXP 	Created shape1_img_test_13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_test_13', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2238 	EXP 	Created shape2_img_test_13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_test_13', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2266 	EXP 	Created shape3_img_test_13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_test_13', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2297 	EXP 	Created shape4_img_test_13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_test_13', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2330 	EXP 	Created shape5_img_test_13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_test_13', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2367 	EXP 	Created horse_left_46 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_46', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2404 	EXP 	Created horse_right_46 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_46', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2419 	EXP 	Created response_indicator_21 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_21', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+28.2424 	EXP 	Created NumTrialRemaining_test_13 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_test_13', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.2450 	EXP 	Created text_intro111_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro111_2', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+28.2454 	EXP 	Created text_feedback_test_5 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_feedback_test_5', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.2460 	EXP 	Created NumTrialRemaining_testfeedback_6 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_testfeedback_6', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.2579 	EXP 	Created medal_7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='task/stimuli/medal/medal.png', interpolate=True, mask=None, maskParams=None, name='medal_7', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+28.2597 	EXP 	Created response_indicator_23 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-4.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_23', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+28.2635 	EXP 	Created horse_left_47 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_47', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2672 	EXP 	Created horse_right_47 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_47', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.2700 	EXP 	Created textintro1_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='textintro1_2', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press space to proceed to the next trial. ', units='height', win=Window(...), wrapWidth=0.9)
+28.2807 	EXP 	Created text_transition = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_transition', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+28.2843 	EXP 	Created shape1_img_test = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_test', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2873 	EXP 	Created shape2_img_test = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_test', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2900 	EXP 	Created shape3_img_test = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_test', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2930 	EXP 	Created shape4_img_test = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_test', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2960 	EXP 	Created shape5_img_test = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_test', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.2965 	EXP 	Created NumTrialRemaining_test = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_test', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.2995 	EXP 	Created horse_left_7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_7', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3024 	EXP 	Created horse_right_7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_7', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3051 	EXP 	Created text_intro1111 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro1111', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+28.3084 	EXP 	Created shape1_img_test_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape1_img_test_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.3114 	EXP 	Created shape2_img_test_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape2_img_test_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.3144 	EXP 	Created shape3_img_test_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape3_img_test_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.3174 	EXP 	Created shape4_img_test_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape4_img_test_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.3207 	EXP 	Created shape5_img_test_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='shape5_img_test_2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+28.3240 	EXP 	Created horse_left_8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_8', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3269 	EXP 	Created horse_right_8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_8', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3283 	EXP 	Created response_indicator_3 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_3', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+28.3287 	EXP 	Created NumTrialRemaining_test_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_test_2', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.3313 	EXP 	Created text_intro111 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='text_intro111', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press left or right to make a prediction. ', units='height', win=Window(...), wrapWidth=0.9)
+28.3317 	EXP 	Created NumTrialRemaining_testfeedback = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='NumTrialRemaining_testfeedback', opacity=1, ori=0.0, pos=array([ 0. , -0.4]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+28.3330 	EXP 	Created response_indicator_4 = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-2.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='response_indicator_4', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+28.3361 	EXP 	Created horse_left_9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_left_9', opacity=1, ori=0.0, pos=array([-0.6,  0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3391 	EXP 	Created horse_right_9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='horse_right_9', opacity=1, ori=0.0, pos=array([0.6, 0. ]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+28.3420 	EXP 	Created textintro1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='textintro1', opacity=1, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Press space to proceed to the next trial. ', units='height', win=Window(...), wrapWidth=0.9)
+28.3427 	EXP 	Created text_end = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_end', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0191 	INFO 	Keyboard events cleared
+0.0186 	EXP 	text_2: autoDraw = True
+8.9999 	EXP 	Device response: <KeyPress from None: t=8.990086799996789, value=space, duration=None>
+9.0082 	DEBUG 	Read excel file with openpyxl: risk_conditions.xlsx
+9.0102 	EXP 	Imported risk_conditions.xlsx as conditions, 60 conditions, 3 params
+9.0107 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'certain_amount': 21, 'gamble_amount': 25, 'trial_num': 50, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+9.0292 	DATA 	Keypress: space
+9.0326 	INFO 	Keyboard events cleared
+9.0323 	EXP 	text_2: autoDraw = False
+9.0323 	EXP 	Left_Option: height = np.float64(0.06)
+9.0323 	EXP 	Left_Option: height = np.float64(0.06)
+9.0323 	EXP 	Left_Option: height = np.float64(0.06)
+9.0323 	EXP 	Left_Option: text = '$21 for sure'
+9.0323 	EXP 	text_4: height = np.float64(0.06)
+9.0323 	EXP 	text_4: height = np.float64(0.06)
+9.0323 	EXP 	text_4: height = np.float64(0.06)
+9.0323 	EXP 	text_4: text = '$25 with a 50% chance'
+9.0323 	EXP 	Header: autoDraw = True
+9.0323 	EXP 	Left_Option: autoDraw = True
+9.0323 	EXP 	text_4: autoDraw = True
+9.0323 	EXP 	Instructions: autoDraw = True
+9.0323 	EXP 	Response_Indicator: autoDraw = True
+9.1106 	EXP 	Device response: <KeyPress from None: t=8.990086799996789, value=space, duration=0.11614670000199112>
+9.9687 	EXP 	Device response: <KeyPress from None: t=9.963986199996725, value=left, duration=None>
+9.9718 	DATA 	Keypress: left
+10.0898 	EXP 	Device response: <KeyPress from None: t=9.963986199996725, value=left, duration=0.12272850000226754>
+10.9707 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'certain_amount': 29, 'gamble_amount': 46, 'trial_num': 16, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+10.9917 	INFO 	Keyboard events cleared
+10.9911 	EXP 	Header: autoDraw = False
+10.9911 	EXP 	Left_Option: autoDraw = False
+10.9911 	EXP 	text_4: autoDraw = False
+10.9911 	EXP 	Instructions: autoDraw = False
+10.9911 	EXP 	Response_Indicator: autoDraw = False
+10.9911 	EXP 	Left_Option: height = np.float64(0.06)
+10.9911 	EXP 	Left_Option: height = np.float64(0.06)
+10.9911 	EXP 	Left_Option: height = np.float64(0.06)
+10.9911 	EXP 	Left_Option: text = '$29 for sure'
+10.9911 	EXP 	text_4: height = np.float64(0.06)
+10.9911 	EXP 	text_4: height = np.float64(0.06)
+10.9911 	EXP 	text_4: height = np.float64(0.06)
+10.9911 	EXP 	text_4: text = '$46 with a 50% chance'
+10.9911 	EXP 	Header: autoDraw = True
+10.9911 	EXP 	Left_Option: autoDraw = True
+10.9911 	EXP 	text_4: autoDraw = True
+10.9911 	EXP 	Instructions: autoDraw = True
+10.9911 	EXP 	Response_Indicator: autoDraw = True
+11.3385 	EXP 	Device response: <KeyPress from None: t=11.335356199997477, value=left, duration=None>
+11.3420 	DATA 	Keypress: left
+12.3405 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'certain_amount': 15, 'gamble_amount': 34, 'trial_num': 34, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+12.3516 	INFO 	Keyboard events cleared
+12.3513 	EXP 	Header: autoDraw = False
+12.3513 	EXP 	Left_Option: autoDraw = False
+12.3513 	EXP 	text_4: autoDraw = False
+12.3513 	EXP 	Instructions: autoDraw = False
+12.3513 	EXP 	Response_Indicator: autoDraw = False
+12.3513 	EXP 	Left_Option: height = np.float64(0.06)
+12.3513 	EXP 	Left_Option: height = np.float64(0.06)
+12.3513 	EXP 	Left_Option: height = np.float64(0.06)
+12.3513 	EXP 	Left_Option: text = '$15 for sure'
+12.3513 	EXP 	text_4: height = np.float64(0.06)
+12.3513 	EXP 	text_4: height = np.float64(0.06)
+12.3513 	EXP 	text_4: height = np.float64(0.06)
+12.3513 	EXP 	text_4: text = '$34 with a 50% chance'
+12.3513 	EXP 	Header: autoDraw = True
+12.3513 	EXP 	Left_Option: autoDraw = True
+12.3513 	EXP 	text_4: autoDraw = True
+12.3513 	EXP 	Instructions: autoDraw = True
+12.3513 	EXP 	Response_Indicator: autoDraw = True
+12.6561 	EXP 	Device response: <KeyPress from None: t=12.650415299998713, value=left, duration=None>
+12.6592 	DATA 	Keypress: left
+12.7953 	EXP 	Device response: <KeyPress from None: t=11.335356199997477, value=left, duration=1.4468808000019635>
+13.6579 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'certain_amount': 19, 'gamble_amount': 51, 'trial_num': 31, 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+13.6721 	INFO 	Keyboard events cleared
+13.6715 	EXP 	Header: autoDraw = False
+13.6715 	EXP 	Left_Option: autoDraw = False
+13.6715 	EXP 	text_4: autoDraw = False
+13.6715 	EXP 	Instructions: autoDraw = False
+13.6715 	EXP 	Response_Indicator: autoDraw = False
+13.6715 	EXP 	Left_Option: height = np.float64(0.06)
+13.6715 	EXP 	Left_Option: height = np.float64(0.06)
+13.6715 	EXP 	Left_Option: height = np.float64(0.06)
+13.6715 	EXP 	Left_Option: text = '$51 with a 50% chance'
+13.6715 	EXP 	text_4: height = np.float64(0.06)
+13.6715 	EXP 	text_4: height = np.float64(0.06)
+13.6715 	EXP 	text_4: height = np.float64(0.06)
+13.6715 	EXP 	text_4: text = '$19 for sure'
+13.6715 	EXP 	Header: autoDraw = True
+13.6715 	EXP 	Left_Option: autoDraw = True
+13.6715 	EXP 	text_4: autoDraw = True
+13.6715 	EXP 	Instructions: autoDraw = True
+13.6715 	EXP 	Response_Indicator: autoDraw = True
+14.0024 	EXP 	Device response: <KeyPress from None: t=13.999426499998663, value=right, duration=None>
+14.0064 	DATA 	Keypress: right
+14.1409 	EXP 	Device response: <KeyPress from None: t=12.650415299998713, value=left, duration=1.489718199998606>
+15.0051 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'certain_amount': 37, 'gamble_amount': 44, 'trial_num': 25, 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+15.0203 	INFO 	Keyboard events cleared
+15.0198 	EXP 	Header: autoDraw = False
+15.0198 	EXP 	Left_Option: autoDraw = False
+15.0198 	EXP 	text_4: autoDraw = False
+15.0198 	EXP 	Instructions: autoDraw = False
+15.0198 	EXP 	Response_Indicator: autoDraw = False
+15.0198 	EXP 	Left_Option: height = np.float64(0.06)
+15.0198 	EXP 	Left_Option: height = np.float64(0.06)
+15.0198 	EXP 	Left_Option: height = np.float64(0.06)
+15.0198 	EXP 	Left_Option: text = '$44 with a 50% chance'
+15.0198 	EXP 	text_4: height = np.float64(0.06)
+15.0198 	EXP 	text_4: height = np.float64(0.06)
+15.0198 	EXP 	text_4: height = np.float64(0.06)
+15.0198 	EXP 	text_4: text = '$37 for sure'
+15.0198 	EXP 	Header: autoDraw = True
+15.0198 	EXP 	Left_Option: autoDraw = True
+15.0198 	EXP 	text_4: autoDraw = True
+15.0198 	EXP 	Instructions: autoDraw = True
+15.0198 	EXP 	Response_Indicator: autoDraw = True
+15.4323 	DATA 	Keypress: right
+15.5732 	EXP 	Device response: <KeyPress from None: t=13.999426499998663, value=right, duration=1.5728348000011465>
+16.0309 	EXP 	Device response: <KeyPress from None: t=16.020000799999252, value=right, duration=None>
+16.0344 	DATA 	Keypress: right
+16.1697 	EXP 	Device response: <KeyPress from None: t=16.020000799999252, value=right, duration=0.14332649999778369>
+17.0445 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'certain_amount': 2, 'gamble_amount': 64, 'trial_num': 12, 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+17.0623 	INFO 	Keyboard events cleared
+17.0615 	EXP 	Header: autoDraw = False
+17.0615 	EXP 	Left_Option: autoDraw = False
+17.0615 	EXP 	text_4: autoDraw = False
+17.0615 	EXP 	Instructions: autoDraw = False
+17.0615 	EXP 	Response_Indicator: autoDraw = False
+17.0615 	EXP 	Left_Option: height = np.float64(0.06)
+17.0615 	EXP 	Left_Option: height = np.float64(0.06)
+17.0615 	EXP 	Left_Option: height = np.float64(0.06)
+17.0615 	EXP 	Left_Option: text = '$2 for sure'
+17.0615 	EXP 	text_4: height = np.float64(0.06)
+17.0615 	EXP 	text_4: height = np.float64(0.06)
+17.0615 	EXP 	text_4: height = np.float64(0.06)
+17.0615 	EXP 	text_4: text = '$64 with a 50% chance'
+17.0615 	EXP 	Header: autoDraw = True
+17.0615 	EXP 	Left_Option: autoDraw = True
+17.0615 	EXP 	text_4: autoDraw = True
+17.0615 	EXP 	Instructions: autoDraw = True
+17.0615 	EXP 	Response_Indicator: autoDraw = True
+17.4406 	EXP 	Device response: <KeyPress from None: t=17.43673459999991, value=left, duration=None>
+17.4438 	DATA 	Keypress: left
+17.5508 	EXP 	Device response: <KeyPress from None: t=17.43673459999991, value=left, duration=0.10347589999946649>
+18.4422 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'certain_amount': 27, 'gamble_amount': 47, 'trial_num': 21, 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+18.4566 	INFO 	Keyboard events cleared
+18.4560 	EXP 	Header: autoDraw = False
+18.4560 	EXP 	Left_Option: autoDraw = False
+18.4560 	EXP 	text_4: autoDraw = False
+18.4560 	EXP 	Instructions: autoDraw = False
+18.4560 	EXP 	Response_Indicator: autoDraw = False
+18.4560 	EXP 	Left_Option: height = np.float64(0.06)
+18.4560 	EXP 	Left_Option: height = np.float64(0.06)
+18.4560 	EXP 	Left_Option: height = np.float64(0.06)
+18.4560 	EXP 	Left_Option: text = '$27 for sure'
+18.4560 	EXP 	text_4: height = np.float64(0.06)
+18.4560 	EXP 	text_4: height = np.float64(0.06)
+18.4560 	EXP 	text_4: height = np.float64(0.06)
+18.4560 	EXP 	text_4: text = '$47 with a 50% chance'
+18.4560 	EXP 	Header: autoDraw = True
+18.4560 	EXP 	Left_Option: autoDraw = True
+18.4560 	EXP 	text_4: autoDraw = True
+18.4560 	EXP 	Instructions: autoDraw = True
+18.4560 	EXP 	Response_Indicator: autoDraw = True
+18.7963 	DATA 	Keypress: left
+18.8084 	EXP 	Device response: <KeyPress from None: t=18.795444899998984, value=left, duration=None>
+18.9197 	EXP 	Device response: <KeyPress from None: t=18.795444899998984, value=left, duration=0.12128279999888036>
+19.8093 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'certain_amount': 20, 'gamble_amount': 80, 'trial_num': 46, 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+19.8260 	INFO 	Keyboard events cleared
+19.8254 	EXP 	Header: autoDraw = False
+19.8254 	EXP 	Left_Option: autoDraw = False
+19.8254 	EXP 	text_4: autoDraw = False
+19.8254 	EXP 	Instructions: autoDraw = False
+19.8254 	EXP 	Response_Indicator: autoDraw = False
+19.8254 	EXP 	Left_Option: height = np.float64(0.06)
+19.8254 	EXP 	Left_Option: height = np.float64(0.06)
+19.8254 	EXP 	Left_Option: height = np.float64(0.06)
+19.8254 	EXP 	Left_Option: text = '$80 with a 50% chance'
+19.8254 	EXP 	text_4: height = np.float64(0.06)
+19.8254 	EXP 	text_4: height = np.float64(0.06)
+19.8254 	EXP 	text_4: height = np.float64(0.06)
+19.8254 	EXP 	text_4: text = '$20 for sure'
+19.8254 	EXP 	Header: autoDraw = True
+19.8254 	EXP 	Left_Option: autoDraw = True
+19.8254 	EXP 	text_4: autoDraw = True
+19.8254 	EXP 	Instructions: autoDraw = True
+19.8254 	EXP 	Response_Indicator: autoDraw = True
+20.1485 	EXP 	Device response: <KeyPress from None: t=20.14304319999792, value=right, duration=None>
+20.1511 	DATA 	Keypress: right
+20.2470 	EXP 	Device response: <KeyPress from None: t=20.14304319999792, value=right, duration=0.09228209999855608>
+21.1499 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'certain_amount': 24, 'gamble_amount': 70, 'trial_num': 13, 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+21.1666 	INFO 	Keyboard events cleared
+21.1660 	EXP 	Header: autoDraw = False
+21.1660 	EXP 	Left_Option: autoDraw = False
+21.1660 	EXP 	text_4: autoDraw = False
+21.1660 	EXP 	Instructions: autoDraw = False
+21.1660 	EXP 	Response_Indicator: autoDraw = False
+21.1660 	EXP 	Left_Option: height = np.float64(0.06)
+21.1660 	EXP 	Left_Option: height = np.float64(0.06)
+21.1660 	EXP 	Left_Option: height = np.float64(0.06)
+21.1660 	EXP 	Left_Option: text = '$70 with a 50% chance'
+21.1660 	EXP 	text_4: height = np.float64(0.06)
+21.1660 	EXP 	text_4: height = np.float64(0.06)
+21.1660 	EXP 	text_4: height = np.float64(0.06)
+21.1660 	EXP 	text_4: text = '$24 for sure'
+21.1660 	EXP 	Header: autoDraw = True
+21.1660 	EXP 	Left_Option: autoDraw = True
+21.1660 	EXP 	text_4: autoDraw = True
+21.1660 	EXP 	Instructions: autoDraw = True
+21.1660 	EXP 	Response_Indicator: autoDraw = True
+21.5901 	DATA 	Keypress: right
+22.2243 	EXP 	Device response: <KeyPress from None: t=22.21956059999866, value=right, duration=None>
+22.2270 	DATA 	Keypress: right
+22.3241 	EXP 	Device response: <KeyPress from None: t=22.21956059999866, value=right, duration=0.10296379999999772>
+23.2260 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'certain_amount': 2, 'gamble_amount': 21, 'trial_num': 42, 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+23.2423 	INFO 	Keyboard events cleared
+23.2418 	EXP 	Header: autoDraw = False
+23.2418 	EXP 	Left_Option: autoDraw = False
+23.2418 	EXP 	text_4: autoDraw = False
+23.2418 	EXP 	Instructions: autoDraw = False
+23.2418 	EXP 	Response_Indicator: autoDraw = False
+23.2418 	EXP 	Left_Option: height = np.float64(0.06)
+23.2418 	EXP 	Left_Option: height = np.float64(0.06)
+23.2418 	EXP 	Left_Option: height = np.float64(0.06)
+23.2418 	EXP 	Left_Option: text = '$2 for sure'
+23.2418 	EXP 	text_4: height = np.float64(0.06)
+23.2418 	EXP 	text_4: height = np.float64(0.06)
+23.2418 	EXP 	text_4: height = np.float64(0.06)
+23.2418 	EXP 	text_4: text = '$21 with a 50% chance'
+23.2418 	EXP 	Header: autoDraw = True
+23.2418 	EXP 	Left_Option: autoDraw = True
+23.2418 	EXP 	text_4: autoDraw = True
+23.2418 	EXP 	Instructions: autoDraw = True
+23.2418 	EXP 	Response_Indicator: autoDraw = True
+23.6497 	EXP 	Device response: <KeyPress from None: t=23.645475199999055, value=left, duration=None>
+23.6524 	DATA 	Keypress: left
+23.7605 	EXP 	Device response: <KeyPress from None: t=23.645475199999055, value=left, duration=0.10942449999856763>
+24.6642 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'certain_amount': 12, 'gamble_amount': 27, 'trial_num': 17, 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+24.6802 	INFO 	Keyboard events cleared
+24.6796 	EXP 	Header: autoDraw = False
+24.6796 	EXP 	Left_Option: autoDraw = False
+24.6796 	EXP 	text_4: autoDraw = False
+24.6796 	EXP 	Instructions: autoDraw = False
+24.6796 	EXP 	Response_Indicator: autoDraw = False
+24.6796 	EXP 	Left_Option: height = np.float64(0.06)
+24.6796 	EXP 	Left_Option: height = np.float64(0.06)
+24.6796 	EXP 	Left_Option: height = np.float64(0.06)
+24.6796 	EXP 	Left_Option: text = '$12 for sure'
+24.6796 	EXP 	text_4: height = np.float64(0.06)
+24.6796 	EXP 	text_4: height = np.float64(0.06)
+24.6796 	EXP 	text_4: height = np.float64(0.06)
+24.6796 	EXP 	text_4: text = '$27 with a 50% chance'
+24.6796 	EXP 	Header: autoDraw = True
+24.6796 	EXP 	Left_Option: autoDraw = True
+24.6796 	EXP 	text_4: autoDraw = True
+24.6796 	EXP 	Instructions: autoDraw = True
+24.6796 	EXP 	Response_Indicator: autoDraw = True
+25.0308 	EXP 	Device response: <KeyPress from None: t=25.02468829999998, value=left, duration=None>
+25.0341 	DATA 	Keypress: left
+25.1832 	EXP 	Device response: <KeyPress from None: t=25.02468829999998, value=left, duration=0.1574120999976003>
+26.0443 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'certain_amount': 5, 'gamble_amount': 16, 'trial_num': 14, 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+26.0611 	INFO 	Keyboard events cleared
+26.0607 	EXP 	Header: autoDraw = False
+26.0607 	EXP 	Left_Option: autoDraw = False
+26.0607 	EXP 	text_4: autoDraw = False
+26.0607 	EXP 	Instructions: autoDraw = False
+26.0607 	EXP 	Response_Indicator: autoDraw = False
+26.0607 	EXP 	Left_Option: height = np.float64(0.06)
+26.0607 	EXP 	Left_Option: height = np.float64(0.06)
+26.0607 	EXP 	Left_Option: height = np.float64(0.06)
+26.0607 	EXP 	Left_Option: text = '$16 with a 50% chance'
+26.0607 	EXP 	text_4: height = np.float64(0.06)
+26.0607 	EXP 	text_4: height = np.float64(0.06)
+26.0607 	EXP 	text_4: height = np.float64(0.06)
+26.0607 	EXP 	text_4: text = '$5 for sure'
+26.0607 	EXP 	Header: autoDraw = True
+26.0607 	EXP 	Left_Option: autoDraw = True
+26.0607 	EXP 	text_4: autoDraw = True
+26.0607 	EXP 	Instructions: autoDraw = True
+26.0607 	EXP 	Response_Indicator: autoDraw = True
+26.3574 	EXP 	Device response: <KeyPress from None: t=26.350148899997293, value=right, duration=None>
+26.3602 	DATA 	Keypress: right
+26.4947 	EXP 	Device response: <KeyPress from None: t=26.350148899997293, value=right, duration=0.13335379999989527>
+27.3585 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'certain_amount': 6, 'gamble_amount': 13, 'trial_num': 9, 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+27.3741 	INFO 	Keyboard events cleared
+27.3736 	EXP 	Header: autoDraw = False
+27.3736 	EXP 	Left_Option: autoDraw = False
+27.3736 	EXP 	text_4: autoDraw = False
+27.3736 	EXP 	Instructions: autoDraw = False
+27.3736 	EXP 	Response_Indicator: autoDraw = False
+27.3736 	EXP 	Left_Option: height = np.float64(0.06)
+27.3736 	EXP 	Left_Option: height = np.float64(0.06)
+27.3736 	EXP 	Left_Option: height = np.float64(0.06)
+27.3736 	EXP 	Left_Option: text = '$13 with a 50% chance'
+27.3736 	EXP 	text_4: height = np.float64(0.06)
+27.3736 	EXP 	text_4: height = np.float64(0.06)
+27.3736 	EXP 	text_4: height = np.float64(0.06)
+27.3736 	EXP 	text_4: text = '$6 for sure'
+27.3736 	EXP 	Header: autoDraw = True
+27.3736 	EXP 	Left_Option: autoDraw = True
+27.3736 	EXP 	text_4: autoDraw = True
+27.3736 	EXP 	Instructions: autoDraw = True
+27.3736 	EXP 	Response_Indicator: autoDraw = True
+27.6714 	EXP 	Device response: <KeyPress from None: t=27.666043599998375, value=right, duration=None>
+27.6749 	DATA 	Keypress: right
+27.8085 	EXP 	Device response: <KeyPress from None: t=27.666043599998375, value=right, duration=0.135599799999909>
+28.6852 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'certain_amount': 12, 'gamble_amount': 35, 'trial_num': 52, 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+28.7007 	INFO 	Keyboard events cleared
+28.7001 	EXP 	Header: autoDraw = False
+28.7001 	EXP 	Left_Option: autoDraw = False
+28.7001 	EXP 	text_4: autoDraw = False
+28.7001 	EXP 	Instructions: autoDraw = False
+28.7001 	EXP 	Response_Indicator: autoDraw = False
+28.7001 	EXP 	Left_Option: height = np.float64(0.06)
+28.7001 	EXP 	Left_Option: height = np.float64(0.06)
+28.7001 	EXP 	Left_Option: height = np.float64(0.06)
+28.7001 	EXP 	Left_Option: text = '$35 with a 50% chance'
+28.7001 	EXP 	text_4: height = np.float64(0.06)
+28.7001 	EXP 	text_4: height = np.float64(0.06)
+28.7001 	EXP 	text_4: height = np.float64(0.06)
+28.7001 	EXP 	text_4: text = '$12 for sure'
+28.7001 	EXP 	Header: autoDraw = True
+28.7001 	EXP 	Left_Option: autoDraw = True
+28.7001 	EXP 	text_4: autoDraw = True
+28.7001 	EXP 	Instructions: autoDraw = True
+28.7001 	EXP 	Response_Indicator: autoDraw = True
+29.0940 	EXP 	Device response: <KeyPress from None: t=29.08279330000005, value=left, duration=None>
+29.0940 	EXP 	Device response: <KeyPress from None: t=29.0930343, value=right, duration=None>
+29.0972 	DATA 	Keypress: left
+29.0973 	DATA 	Keypress: right
+29.1071 	EXP 	Device response: <KeyPress from None: t=29.08279330000005, value=left, duration=0.023182299999461975>
+30.0948 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'certain_amount': 5, 'gamble_amount': 50, 'trial_num': 24, 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+30.1175 	INFO 	Keyboard events cleared
+30.1166 	EXP 	Header: autoDraw = False
+30.1166 	EXP 	Left_Option: autoDraw = False
+30.1166 	EXP 	text_4: autoDraw = False
+30.1166 	EXP 	Instructions: autoDraw = False
+30.1166 	EXP 	Response_Indicator: autoDraw = False
+30.1166 	EXP 	Left_Option: height = np.float64(0.06)
+30.1166 	EXP 	Left_Option: height = np.float64(0.06)
+30.1166 	EXP 	Left_Option: height = np.float64(0.06)
+30.1166 	EXP 	Left_Option: text = '$50 with a 50% chance'
+30.1166 	EXP 	text_4: height = np.float64(0.06)
+30.1166 	EXP 	text_4: height = np.float64(0.06)
+30.1166 	EXP 	text_4: height = np.float64(0.06)
+30.1166 	EXP 	text_4: text = '$5 for sure'
+30.1166 	EXP 	Header: autoDraw = True
+30.1166 	EXP 	Left_Option: autoDraw = True
+30.1166 	EXP 	text_4: autoDraw = True
+30.1166 	EXP 	Instructions: autoDraw = True
+30.1166 	EXP 	Response_Indicator: autoDraw = True
+30.3826 	EXP 	Device response: <KeyPress from None: t=30.38166359999741, value=right, duration=None>
+30.3849 	DATA 	Keypress: right
+30.5238 	EXP 	Device response: <KeyPress from None: t=29.0930343, value=right, duration=1.4282473999992362>
+31.3871 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'certain_amount': 39, 'gamble_amount': 81, 'trial_num': 47, 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+31.4026 	INFO 	Keyboard events cleared
+31.4020 	EXP 	Header: autoDraw = False
+31.4020 	EXP 	Left_Option: autoDraw = False
+31.4020 	EXP 	text_4: autoDraw = False
+31.4020 	EXP 	Instructions: autoDraw = False
+31.4020 	EXP 	Response_Indicator: autoDraw = False
+31.4020 	EXP 	Left_Option: height = np.float64(0.06)
+31.4020 	EXP 	Left_Option: height = np.float64(0.06)
+31.4020 	EXP 	Left_Option: height = np.float64(0.06)
+31.4020 	EXP 	Left_Option: text = '$81 with a 50% chance'
+31.4020 	EXP 	text_4: height = np.float64(0.06)
+31.4020 	EXP 	text_4: height = np.float64(0.06)
+31.4020 	EXP 	text_4: height = np.float64(0.06)
+31.4020 	EXP 	text_4: text = '$39 for sure'
+31.4020 	EXP 	Header: autoDraw = True
+31.4020 	EXP 	Left_Option: autoDraw = True
+31.4020 	EXP 	text_4: autoDraw = True
+31.4020 	EXP 	Instructions: autoDraw = True
+31.4020 	EXP 	Response_Indicator: autoDraw = True
+31.7107 	EXP 	Device response: <KeyPress from None: t=31.70348659999945, value=right, duration=None>
+31.7139 	DATA 	Keypress: right
+31.8364 	EXP 	Device response: <KeyPress from None: t=30.38166359999741, value=right, duration=1.4512035000007018>
+32.7194 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'certain_amount': 8, 'gamble_amount': 45, 'trial_num': 8, 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+32.7349 	INFO 	Keyboard events cleared
+32.7344 	EXP 	Header: autoDraw = False
+32.7344 	EXP 	Left_Option: autoDraw = False
+32.7344 	EXP 	text_4: autoDraw = False
+32.7344 	EXP 	Instructions: autoDraw = False
+32.7344 	EXP 	Response_Indicator: autoDraw = False
+32.7344 	EXP 	Left_Option: height = np.float64(0.06)
+32.7344 	EXP 	Left_Option: height = np.float64(0.06)
+32.7344 	EXP 	Left_Option: height = np.float64(0.06)
+32.7344 	EXP 	Left_Option: text = '$45 with a 50% chance'
+32.7344 	EXP 	text_4: height = np.float64(0.06)
+32.7344 	EXP 	text_4: height = np.float64(0.06)
+32.7344 	EXP 	text_4: height = np.float64(0.06)
+32.7344 	EXP 	text_4: text = '$8 for sure'
+32.7344 	EXP 	Header: autoDraw = True
+32.7344 	EXP 	Left_Option: autoDraw = True
+32.7344 	EXP 	text_4: autoDraw = True
+32.7344 	EXP 	Instructions: autoDraw = True
+32.7344 	EXP 	Response_Indicator: autoDraw = True
+33.0177 	EXP 	Device response: <KeyPress from None: t=33.01277739999932, value=right, duration=None>
+33.0215 	DATA 	Keypress: right
+33.1690 	EXP 	Device response: <KeyPress from None: t=31.70348659999945, value=right, duration=1.4598688000005495>
+34.0309 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'certain_amount': 34, 'gamble_amount': 48, 'trial_num': 40, 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+34.0480 	INFO 	Keyboard events cleared
+34.0473 	EXP 	Header: autoDraw = False
+34.0473 	EXP 	Left_Option: autoDraw = False
+34.0473 	EXP 	text_4: autoDraw = False
+34.0473 	EXP 	Instructions: autoDraw = False
+34.0473 	EXP 	Response_Indicator: autoDraw = False
+34.0473 	EXP 	Left_Option: height = np.float64(0.06)
+34.0473 	EXP 	Left_Option: height = np.float64(0.06)
+34.0473 	EXP 	Left_Option: height = np.float64(0.06)
+34.0473 	EXP 	Left_Option: text = '$34 for sure'
+34.0473 	EXP 	text_4: height = np.float64(0.06)
+34.0473 	EXP 	text_4: height = np.float64(0.06)
+34.0473 	EXP 	text_4: height = np.float64(0.06)
+34.0473 	EXP 	text_4: text = '$48 with a 50% chance'
+34.0473 	EXP 	Header: autoDraw = True
+34.0473 	EXP 	Left_Option: autoDraw = True
+34.0473 	EXP 	text_4: autoDraw = True
+34.0473 	EXP 	Instructions: autoDraw = True
+34.0473 	EXP 	Response_Indicator: autoDraw = True
+34.3442 	EXP 	Device response: <KeyPress from None: t=34.34205119999751, value=left, duration=None>
+34.3475 	DATA 	Keypress: left
+34.4834 	EXP 	Device response: <KeyPress from None: t=33.01277739999932, value=right, duration=1.4686621999971976>
+35.3514 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'certain_amount': 42, 'gamble_amount': 73, 'trial_num': 33, 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+35.3676 	INFO 	Keyboard events cleared
+35.3669 	EXP 	Header: autoDraw = False
+35.3669 	EXP 	Left_Option: autoDraw = False
+35.3669 	EXP 	text_4: autoDraw = False
+35.3669 	EXP 	Instructions: autoDraw = False
+35.3669 	EXP 	Response_Indicator: autoDraw = False
+35.3669 	EXP 	Left_Option: height = np.float64(0.06)
+35.3669 	EXP 	Left_Option: height = np.float64(0.06)
+35.3669 	EXP 	Left_Option: height = np.float64(0.06)
+35.3669 	EXP 	Left_Option: text = '$73 with a 50% chance'
+35.3669 	EXP 	text_4: height = np.float64(0.06)
+35.3669 	EXP 	text_4: height = np.float64(0.06)
+35.3669 	EXP 	text_4: height = np.float64(0.06)
+35.3669 	EXP 	text_4: text = '$42 for sure'
+35.3669 	EXP 	Header: autoDraw = True
+35.3669 	EXP 	Left_Option: autoDraw = True
+35.3669 	EXP 	text_4: autoDraw = True
+35.3669 	EXP 	Instructions: autoDraw = True
+35.3669 	EXP 	Response_Indicator: autoDraw = True
+35.5664 	EXP 	Device response: <KeyPress from None: t=35.55771189999723, value=left, duration=None>
+35.5698 	DATA 	Keypress: left
+36.5673 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'certain_amount': 28, 'gamble_amount': 89, 'trial_num': 6, 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+36.5814 	INFO 	Keyboard events cleared
+36.5808 	EXP 	Header: autoDraw = False
+36.5808 	EXP 	Left_Option: autoDraw = False
+36.5808 	EXP 	text_4: autoDraw = False
+36.5808 	EXP 	Instructions: autoDraw = False
+36.5808 	EXP 	Response_Indicator: autoDraw = False
+36.5808 	EXP 	Left_Option: height = np.float64(0.06)
+36.5808 	EXP 	Left_Option: height = np.float64(0.06)
+36.5808 	EXP 	Left_Option: height = np.float64(0.06)
+36.5808 	EXP 	Left_Option: text = '$28 for sure'
+36.5808 	EXP 	text_4: height = np.float64(0.06)
+36.5808 	EXP 	text_4: height = np.float64(0.06)
+36.5808 	EXP 	text_4: height = np.float64(0.06)
+36.5808 	EXP 	text_4: text = '$89 with a 50% chance'
+36.5808 	EXP 	Header: autoDraw = True
+36.5808 	EXP 	Left_Option: autoDraw = True
+36.5808 	EXP 	text_4: autoDraw = True
+36.5808 	EXP 	Instructions: autoDraw = True
+36.5808 	EXP 	Response_Indicator: autoDraw = True
+36.9757 	EXP 	Device response: <KeyPress from None: t=36.96515869999712, value=left, duration=None>
+36.9793 	DATA 	Keypress: left
+37.1000 	EXP 	Device response: <KeyPress from None: t=34.34205119999751, value=left, duration=2.752018400002271>
+37.9897 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'certain_amount': 3, 'gamble_amount': 12, 'trial_num': 59, 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+38.0057 	INFO 	Keyboard events cleared
+38.0053 	EXP 	Header: autoDraw = False
+38.0053 	EXP 	Left_Option: autoDraw = False
+38.0053 	EXP 	text_4: autoDraw = False
+38.0053 	EXP 	Instructions: autoDraw = False
+38.0053 	EXP 	Response_Indicator: autoDraw = False
+38.0053 	EXP 	Left_Option: height = np.float64(0.06)
+38.0053 	EXP 	Left_Option: height = np.float64(0.06)
+38.0053 	EXP 	Left_Option: height = np.float64(0.06)
+38.0053 	EXP 	Left_Option: text = '$12 with a 50% chance'
+38.0053 	EXP 	text_4: height = np.float64(0.06)
+38.0053 	EXP 	text_4: height = np.float64(0.06)
+38.0053 	EXP 	text_4: height = np.float64(0.06)
+38.0053 	EXP 	text_4: text = '$3 for sure'
+38.0053 	EXP 	Header: autoDraw = True
+38.0053 	EXP 	Left_Option: autoDraw = True
+38.0053 	EXP 	text_4: autoDraw = True
+38.0053 	EXP 	Instructions: autoDraw = True
+38.0053 	EXP 	Response_Indicator: autoDraw = True
+38.3001 	EXP 	Device response: <KeyPress from None: t=38.29575869999826, value=right, duration=None>
+38.3036 	DATA 	Keypress: right
+38.4380 	EXP 	Device response: <KeyPress from None: t=35.55771189999723, value=left, duration=2.8771923999993305>
+39.3019 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'certain_amount': 63, 'gamble_amount': 100, 'trial_num': 23, 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+39.3189 	INFO 	Keyboard events cleared
+39.3184 	EXP 	Header: autoDraw = False
+39.3184 	EXP 	Left_Option: autoDraw = False
+39.3184 	EXP 	text_4: autoDraw = False
+39.3184 	EXP 	Instructions: autoDraw = False
+39.3184 	EXP 	Response_Indicator: autoDraw = False
+39.3184 	EXP 	Left_Option: height = np.float64(0.06)
+39.3184 	EXP 	Left_Option: height = np.float64(0.06)
+39.3184 	EXP 	Left_Option: height = np.float64(0.06)
+39.3184 	EXP 	Left_Option: text = '$63 for sure'
+39.3184 	EXP 	text_4: height = np.float64(0.06)
+39.3184 	EXP 	text_4: height = np.float64(0.06)
+39.3184 	EXP 	text_4: height = np.float64(0.06)
+39.3184 	EXP 	text_4: text = '$100 with a 50% chance'
+39.3184 	EXP 	Header: autoDraw = True
+39.3184 	EXP 	Left_Option: autoDraw = True
+39.3184 	EXP 	text_4: autoDraw = True
+39.3184 	EXP 	Instructions: autoDraw = True
+39.3184 	EXP 	Response_Indicator: autoDraw = True
+39.5471 	DATA 	Keypress: right
+39.6268 	EXP 	Device response: <KeyPress from None: t=36.96515869999712, value=left, duration=2.6591745000005176>
+40.0462 	EXP 	Device response: <KeyPress from None: t=40.0452129999976, value=left, duration=None>
+40.0483 	DATA 	Keypress: left
+40.1703 	EXP 	Device response: <KeyPress from None: t=38.29575869999826, value=right, duration=1.872092400000838>
+41.0592 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'certain_amount': 1, 'gamble_amount': 30, 'trial_num': 55, 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+41.0762 	INFO 	Keyboard events cleared
+41.0754 	EXP 	Header: autoDraw = False
+41.0754 	EXP 	Left_Option: autoDraw = False
+41.0754 	EXP 	text_4: autoDraw = False
+41.0754 	EXP 	Instructions: autoDraw = False
+41.0754 	EXP 	Response_Indicator: autoDraw = False
+41.0754 	EXP 	Left_Option: height = np.float64(0.06)
+41.0754 	EXP 	Left_Option: height = np.float64(0.06)
+41.0754 	EXP 	Left_Option: height = np.float64(0.06)
+41.0754 	EXP 	Left_Option: text = '$1 for sure'
+41.0754 	EXP 	text_4: height = np.float64(0.06)
+41.0754 	EXP 	text_4: height = np.float64(0.06)
+41.0754 	EXP 	text_4: height = np.float64(0.06)
+41.0754 	EXP 	text_4: text = '$30 with a 50% chance'
+41.0754 	EXP 	Header: autoDraw = True
+41.0754 	EXP 	Left_Option: autoDraw = True
+41.0754 	EXP 	text_4: autoDraw = True
+41.0754 	EXP 	Instructions: autoDraw = True
+41.0754 	EXP 	Response_Indicator: autoDraw = True
+41.4679 	EXP 	Device response: <KeyPress from None: t=41.46227319999889, value=left, duration=None>
+41.4709 	DATA 	Keypress: left
+41.5649 	EXP 	Device response: <KeyPress from None: t=40.0452129999976, value=left, duration=1.5089258000007248>
+42.4708 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'certain_amount': 6, 'gamble_amount': 15, 'trial_num': 15, 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+42.4914 	INFO 	Keyboard events cleared
+42.4909 	EXP 	Header: autoDraw = False
+42.4909 	EXP 	Left_Option: autoDraw = False
+42.4909 	EXP 	text_4: autoDraw = False
+42.4909 	EXP 	Instructions: autoDraw = False
+42.4909 	EXP 	Response_Indicator: autoDraw = False
+42.4909 	EXP 	Left_Option: height = np.float64(0.06)
+42.4909 	EXP 	Left_Option: height = np.float64(0.06)
+42.4909 	EXP 	Left_Option: height = np.float64(0.06)
+42.4909 	EXP 	Left_Option: text = '$15 with a 50% chance'
+42.4909 	EXP 	text_4: height = np.float64(0.06)
+42.4909 	EXP 	text_4: height = np.float64(0.06)
+42.4909 	EXP 	text_4: height = np.float64(0.06)
+42.4909 	EXP 	text_4: text = '$6 for sure'
+42.4909 	EXP 	Header: autoDraw = True
+42.4909 	EXP 	Left_Option: autoDraw = True
+42.4909 	EXP 	text_4: autoDraw = True
+42.4909 	EXP 	Instructions: autoDraw = True
+42.4909 	EXP 	Response_Indicator: autoDraw = True
+42.8565 	EXP 	Device response: <KeyPress from None: t=42.84858189999795, value=right, duration=None>
+42.8592 	DATA 	Keypress: right
+42.9541 	EXP 	Device response: <KeyPress from None: t=41.46227319999889, value=left, duration=1.4837875999983225>
+43.8581 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'certain_amount': 8, 'gamble_amount': 23, 'trial_num': 57, 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+43.8736 	INFO 	Keyboard events cleared
+43.8730 	EXP 	Header: autoDraw = False
+43.8730 	EXP 	Left_Option: autoDraw = False
+43.8730 	EXP 	text_4: autoDraw = False
+43.8730 	EXP 	Instructions: autoDraw = False
+43.8730 	EXP 	Response_Indicator: autoDraw = False
+43.8730 	EXP 	Left_Option: height = np.float64(0.06)
+43.8730 	EXP 	Left_Option: height = np.float64(0.06)
+43.8730 	EXP 	Left_Option: height = np.float64(0.06)
+43.8730 	EXP 	Left_Option: text = '$23 with a 50% chance'
+43.8730 	EXP 	text_4: height = np.float64(0.06)
+43.8730 	EXP 	text_4: height = np.float64(0.06)
+43.8730 	EXP 	text_4: height = np.float64(0.06)
+43.8730 	EXP 	text_4: text = '$8 for sure'
+43.8730 	EXP 	Header: autoDraw = True
+43.8730 	EXP 	Left_Option: autoDraw = True
+43.8730 	EXP 	text_4: autoDraw = True
+43.8730 	EXP 	Instructions: autoDraw = True
+43.8730 	EXP 	Response_Indicator: autoDraw = True
+44.1878 	DATA 	Keypress: right
+44.3085 	EXP 	Device response: <KeyPress from None: t=42.84858189999795, value=right, duration=1.4496684000005189>
+44.6859 	DATA 	Keypress: right
+44.8216 	EXP 	Device response: <KeyPress from None: t=44.81661359999998, value=right, duration=None>
+45.8234 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'certain_amount': 1, 'gamble_amount': 33, 'trial_num': 45, 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+45.8390 	INFO 	Keyboard events cleared
+45.8385 	EXP 	Header: autoDraw = False
+45.8385 	EXP 	Left_Option: autoDraw = False
+45.8385 	EXP 	text_4: autoDraw = False
+45.8385 	EXP 	Instructions: autoDraw = False
+45.8385 	EXP 	Response_Indicator: autoDraw = False
+45.8385 	EXP 	Left_Option: height = np.float64(0.06)
+45.8385 	EXP 	Left_Option: height = np.float64(0.06)
+45.8385 	EXP 	Left_Option: height = np.float64(0.06)
+45.8385 	EXP 	Left_Option: text = '$1 for sure'
+45.8385 	EXP 	text_4: height = np.float64(0.06)
+45.8385 	EXP 	text_4: height = np.float64(0.06)
+45.8385 	EXP 	text_4: height = np.float64(0.06)
+45.8385 	EXP 	text_4: text = '$33 with a 50% chance'
+45.8385 	EXP 	Header: autoDraw = True
+45.8385 	EXP 	Left_Option: autoDraw = True
+45.8385 	EXP 	text_4: autoDraw = True
+45.8385 	EXP 	Instructions: autoDraw = True
+45.8385 	EXP 	Response_Indicator: autoDraw = True
+46.2323 	EXP 	Device response: <KeyPress from None: t=46.22569359999761, value=left, duration=None>
+46.2358 	DATA 	Keypress: left
+46.3980 	EXP 	Device response: <KeyPress from None: t=46.22569359999761, value=left, duration=0.16790760000003502>
+47.2333 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'certain_amount': 14, 'gamble_amount': 29, 'trial_num': 20, 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+47.2497 	INFO 	Keyboard events cleared
+47.2491 	EXP 	Header: autoDraw = False
+47.2491 	EXP 	Left_Option: autoDraw = False
+47.2491 	EXP 	text_4: autoDraw = False
+47.2491 	EXP 	Instructions: autoDraw = False
+47.2491 	EXP 	Response_Indicator: autoDraw = False
+47.2491 	EXP 	Left_Option: height = np.float64(0.06)
+47.2491 	EXP 	Left_Option: height = np.float64(0.06)
+47.2491 	EXP 	Left_Option: height = np.float64(0.06)
+47.2491 	EXP 	Left_Option: text = '$14 for sure'
+47.2491 	EXP 	text_4: height = np.float64(0.06)
+47.2491 	EXP 	text_4: height = np.float64(0.06)
+47.2491 	EXP 	text_4: height = np.float64(0.06)
+47.2491 	EXP 	text_4: text = '$29 with a 50% chance'
+47.2491 	EXP 	Header: autoDraw = True
+47.2491 	EXP 	Left_Option: autoDraw = True
+47.2491 	EXP 	text_4: autoDraw = True
+47.2491 	EXP 	Instructions: autoDraw = True
+47.2491 	EXP 	Response_Indicator: autoDraw = True
+47.6577 	DATA 	Keypress: right
+47.7249 	EXP 	Device response: <KeyPress from None: t=47.714045999997325, value=right, duration=None>
+48.7268 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'certain_amount': 53, 'gamble_amount': 98, 'trial_num': 49, 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+48.7424 	INFO 	Keyboard events cleared
+48.7417 	EXP 	Header: autoDraw = False
+48.7417 	EXP 	Left_Option: autoDraw = False
+48.7417 	EXP 	text_4: autoDraw = False
+48.7417 	EXP 	Instructions: autoDraw = False
+48.7417 	EXP 	Response_Indicator: autoDraw = False
+48.7417 	EXP 	Left_Option: height = np.float64(0.06)
+48.7417 	EXP 	Left_Option: height = np.float64(0.06)
+48.7417 	EXP 	Left_Option: height = np.float64(0.06)
+48.7417 	EXP 	Left_Option: text = '$53 for sure'
+48.7417 	EXP 	text_4: height = np.float64(0.06)
+48.7417 	EXP 	text_4: height = np.float64(0.06)
+48.7417 	EXP 	text_4: height = np.float64(0.06)
+48.7417 	EXP 	text_4: text = '$98 with a 50% chance'
+48.7417 	EXP 	Header: autoDraw = True
+48.7417 	EXP 	Left_Option: autoDraw = True
+48.7417 	EXP 	text_4: autoDraw = True
+48.7417 	EXP 	Instructions: autoDraw = True
+48.7417 	EXP 	Response_Indicator: autoDraw = True
+49.0791 	EXP 	Device response: <KeyPress from None: t=49.07313079999949, value=left, duration=None>
+49.0822 	DATA 	Keypress: left
+49.2594 	EXP 	Device response: <KeyPress from None: t=49.07313079999949, value=left, duration=0.18499739999970188>
+50.0813 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'certain_amount': 45, 'gamble_amount': 86, 'trial_num': 51, 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+50.0967 	INFO 	Keyboard events cleared
+50.0962 	EXP 	Header: autoDraw = False
+50.0962 	EXP 	Left_Option: autoDraw = False
+50.0962 	EXP 	text_4: autoDraw = False
+50.0962 	EXP 	Instructions: autoDraw = False
+50.0962 	EXP 	Response_Indicator: autoDraw = False
+50.0962 	EXP 	Left_Option: height = np.float64(0.06)
+50.0962 	EXP 	Left_Option: height = np.float64(0.06)
+50.0962 	EXP 	Left_Option: height = np.float64(0.06)
+50.0962 	EXP 	Left_Option: text = '$86 with a 50% chance'
+50.0962 	EXP 	text_4: height = np.float64(0.06)
+50.0962 	EXP 	text_4: height = np.float64(0.06)
+50.0962 	EXP 	text_4: height = np.float64(0.06)
+50.0962 	EXP 	text_4: text = '$45 for sure'
+50.0962 	EXP 	Header: autoDraw = True
+50.0962 	EXP 	Left_Option: autoDraw = True
+50.0962 	EXP 	text_4: autoDraw = True
+50.0962 	EXP 	Instructions: autoDraw = True
+50.0962 	EXP 	Response_Indicator: autoDraw = True
+50.4204 	EXP 	Device response: <KeyPress from None: t=50.412534199997026, value=right, duration=None>
+50.4237 	DATA 	Keypress: right
+50.5448 	EXP 	Device response: <KeyPress from None: t=50.412534199997026, value=right, duration=0.12460970000029192>
+51.4218 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'certain_amount': 17, 'gamble_amount': 43, 'trial_num': 39, 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+51.4369 	INFO 	Keyboard events cleared
+51.4363 	EXP 	Header: autoDraw = False
+51.4363 	EXP 	Left_Option: autoDraw = False
+51.4363 	EXP 	text_4: autoDraw = False
+51.4363 	EXP 	Instructions: autoDraw = False
+51.4363 	EXP 	Response_Indicator: autoDraw = False
+51.4363 	EXP 	Left_Option: height = np.float64(0.06)
+51.4363 	EXP 	Left_Option: height = np.float64(0.06)
+51.4363 	EXP 	Left_Option: height = np.float64(0.06)
+51.4363 	EXP 	Left_Option: text = '$43 with a 50% chance'
+51.4363 	EXP 	text_4: height = np.float64(0.06)
+51.4363 	EXP 	text_4: height = np.float64(0.06)
+51.4363 	EXP 	text_4: height = np.float64(0.06)
+51.4363 	EXP 	text_4: text = '$17 for sure'
+51.4363 	EXP 	Header: autoDraw = True
+51.4363 	EXP 	Left_Option: autoDraw = True
+51.4363 	EXP 	text_4: autoDraw = True
+51.4363 	EXP 	Instructions: autoDraw = True
+51.4363 	EXP 	Response_Indicator: autoDraw = True
+51.7323 	EXP 	Device response: <KeyPress from None: t=51.7289869999986, value=right, duration=None>
+51.7360 	DATA 	Keypress: right
+51.8580 	EXP 	Device response: <KeyPress from None: t=51.7289869999986, value=right, duration=0.12040569999953732>
+52.7460 	EXP 	New trial (rep=0, index=30): <Trial 30 (30 in rep 0) data={'certain_amount': 11, 'gamble_amount': 26, 'trial_num': 4, 'thisN': 30, 'thisTrialN': 30, 'thisRepN': 0}>
+52.7631 	INFO 	Keyboard events cleared
+52.7624 	EXP 	Header: autoDraw = False
+52.7624 	EXP 	Left_Option: autoDraw = False
+52.7624 	EXP 	text_4: autoDraw = False
+52.7624 	EXP 	Instructions: autoDraw = False
+52.7624 	EXP 	Response_Indicator: autoDraw = False
+52.7624 	EXP 	Left_Option: height = np.float64(0.06)
+52.7624 	EXP 	Left_Option: height = np.float64(0.06)
+52.7624 	EXP 	Left_Option: height = np.float64(0.06)
+52.7624 	EXP 	Left_Option: text = '$26 with a 50% chance'
+52.7624 	EXP 	text_4: height = np.float64(0.06)
+52.7624 	EXP 	text_4: height = np.float64(0.06)
+52.7624 	EXP 	text_4: height = np.float64(0.06)
+52.7624 	EXP 	text_4: text = '$11 for sure'
+52.7624 	EXP 	Header: autoDraw = True
+52.7624 	EXP 	Left_Option: autoDraw = True
+52.7624 	EXP 	text_4: autoDraw = True
+52.7624 	EXP 	Instructions: autoDraw = True
+52.7624 	EXP 	Response_Indicator: autoDraw = True
+53.2325 	EXP 	Device response: <KeyPress from None: t=53.22650669999712, value=right, duration=None>
+53.2358 	DATA 	Keypress: right
+53.3579 	EXP 	Device response: <KeyPress from None: t=53.22650669999712, value=right, duration=0.1279054000005999>
+54.2476 	EXP 	New trial (rep=0, index=31): <Trial 31 (31 in rep 0) data={'certain_amount': 14, 'gamble_amount': 22, 'trial_num': 54, 'thisN': 31, 'thisTrialN': 31, 'thisRepN': 0}>
+54.2628 	INFO 	Keyboard events cleared
+54.2622 	EXP 	Header: autoDraw = False
+54.2622 	EXP 	Left_Option: autoDraw = False
+54.2622 	EXP 	text_4: autoDraw = False
+54.2622 	EXP 	Instructions: autoDraw = False
+54.2622 	EXP 	Response_Indicator: autoDraw = False
+54.2622 	EXP 	Left_Option: height = np.float64(0.06)
+54.2622 	EXP 	Left_Option: height = np.float64(0.06)
+54.2622 	EXP 	Left_Option: height = np.float64(0.06)
+54.2622 	EXP 	Left_Option: text = '$14 for sure'
+54.2622 	EXP 	text_4: height = np.float64(0.06)
+54.2622 	EXP 	text_4: height = np.float64(0.06)
+54.2622 	EXP 	text_4: height = np.float64(0.06)
+54.2622 	EXP 	text_4: text = '$22 with a 50% chance'
+54.2622 	EXP 	Header: autoDraw = True
+54.2622 	EXP 	Left_Option: autoDraw = True
+54.2622 	EXP 	text_4: autoDraw = True
+54.2622 	EXP 	Instructions: autoDraw = True
+54.2622 	EXP 	Response_Indicator: autoDraw = True
+54.6131 	EXP 	Device response: <KeyPress from None: t=54.6125162999997, value=left, duration=None>
+54.6157 	DATA 	Keypress: left
+55.6283 	EXP 	New trial (rep=0, index=32): <Trial 32 (32 in rep 0) data={'certain_amount': 58, 'gamble_amount': 69, 'trial_num': 58, 'thisN': 32, 'thisTrialN': 32, 'thisRepN': 0}>
+55.6452 	INFO 	Keyboard events cleared
+55.6447 	EXP 	Header: autoDraw = False
+55.6447 	EXP 	Left_Option: autoDraw = False
+55.6447 	EXP 	text_4: autoDraw = False
+55.6447 	EXP 	Instructions: autoDraw = False
+55.6447 	EXP 	Response_Indicator: autoDraw = False
+55.6447 	EXP 	Left_Option: height = np.float64(0.06)
+55.6447 	EXP 	Left_Option: height = np.float64(0.06)
+55.6447 	EXP 	Left_Option: height = np.float64(0.06)
+55.6447 	EXP 	Left_Option: text = '$69 with a 50% chance'
+55.6447 	EXP 	text_4: height = np.float64(0.06)
+55.6447 	EXP 	text_4: height = np.float64(0.06)
+55.6447 	EXP 	text_4: height = np.float64(0.06)
+55.6447 	EXP 	text_4: text = '$58 for sure'
+55.6447 	EXP 	Header: autoDraw = True
+55.6447 	EXP 	Left_Option: autoDraw = True
+55.6447 	EXP 	text_4: autoDraw = True
+55.6447 	EXP 	Instructions: autoDraw = True
+55.6447 	EXP 	Response_Indicator: autoDraw = True
+55.9995 	DATA 	Keypress: right
+56.0093 	EXP 	Device response: <KeyPress from None: t=55.99836460000006, value=right, duration=None>
+56.1219 	EXP 	Device response: <KeyPress from None: t=54.6125162999997, value=left, duration=1.5053935999967507>
+57.0242 	EXP 	New trial (rep=0, index=33): <Trial 33 (33 in rep 0) data={'certain_amount': 9, 'gamble_amount': 18, 'trial_num': 60, 'thisN': 33, 'thisTrialN': 33, 'thisRepN': 0}>
+57.0406 	INFO 	Keyboard events cleared
+57.0399 	EXP 	Header: autoDraw = False
+57.0399 	EXP 	Left_Option: autoDraw = False
+57.0399 	EXP 	text_4: autoDraw = False
+57.0399 	EXP 	Instructions: autoDraw = False
+57.0399 	EXP 	Response_Indicator: autoDraw = False
+57.0399 	EXP 	Left_Option: height = np.float64(0.06)
+57.0399 	EXP 	Left_Option: height = np.float64(0.06)
+57.0399 	EXP 	Left_Option: height = np.float64(0.06)
+57.0399 	EXP 	Left_Option: text = '$9 for sure'
+57.0399 	EXP 	text_4: height = np.float64(0.06)
+57.0399 	EXP 	text_4: height = np.float64(0.06)
+57.0399 	EXP 	text_4: height = np.float64(0.06)
+57.0399 	EXP 	text_4: text = '$18 with a 50% chance'
+57.0399 	EXP 	Header: autoDraw = True
+57.0399 	EXP 	Left_Option: autoDraw = True
+57.0399 	EXP 	text_4: autoDraw = True
+57.0399 	EXP 	Instructions: autoDraw = True
+57.0399 	EXP 	Response_Indicator: autoDraw = True
+58.2205 	DATA 	Keypress: left
+58.3286 	EXP 	Device response: <KeyPress from None: t=55.99836460000006, value=right, duration=2.3219988999990164>
+58.9404 	EXP 	Device response: <KeyPress from None: t=58.938469499997154, value=left, duration=None>
+58.9435 	DATA 	Keypress: left
+59.0517 	EXP 	Device response: <KeyPress from None: t=58.938469499997154, value=left, duration=0.10186539999995148>
+59.9568 	EXP 	New trial (rep=0, index=34): <Trial 34 (34 in rep 0) data={'certain_amount': 15, 'gamble_amount': 31, 'trial_num': 30, 'thisN': 34, 'thisTrialN': 34, 'thisRepN': 0}>
+59.9789 	INFO 	Keyboard events cleared
+59.9781 	EXP 	Header: autoDraw = False
+59.9781 	EXP 	Left_Option: autoDraw = False
+59.9781 	EXP 	text_4: autoDraw = False
+59.9781 	EXP 	Instructions: autoDraw = False
+59.9781 	EXP 	Response_Indicator: autoDraw = False
+59.9781 	EXP 	Left_Option: height = np.float64(0.06)
+59.9781 	EXP 	Left_Option: height = np.float64(0.06)
+59.9781 	EXP 	Left_Option: height = np.float64(0.06)
+59.9781 	EXP 	Left_Option: text = '$15 for sure'
+59.9781 	EXP 	text_4: height = np.float64(0.06)
+59.9781 	EXP 	text_4: height = np.float64(0.06)
+59.9781 	EXP 	text_4: height = np.float64(0.06)
+59.9781 	EXP 	text_4: text = '$31 with a 50% chance'
+59.9781 	EXP 	Header: autoDraw = True
+59.9781 	EXP 	Left_Option: autoDraw = True
+59.9781 	EXP 	text_4: autoDraw = True
+59.9781 	EXP 	Instructions: autoDraw = True
+59.9781 	EXP 	Response_Indicator: autoDraw = True
+60.4691 	EXP 	Device response: <KeyPress from None: t=60.462297499998385, value=left, duration=None>
+60.4724 	DATA 	Keypress: left
+60.5505 	EXP 	Device response: <KeyPress from None: t=60.462297499998385, value=left, duration=0.07845620000080089>
+61.4820 	EXP 	New trial (rep=0, index=35): <Trial 35 (35 in rep 0) data={'certain_amount': 31, 'gamble_amount': 78, 'trial_num': 36, 'thisN': 35, 'thisTrialN': 35, 'thisRepN': 0}>
+61.4991 	INFO 	Keyboard events cleared
+61.4985 	EXP 	Header: autoDraw = False
+61.4985 	EXP 	Left_Option: autoDraw = False
+61.4985 	EXP 	text_4: autoDraw = False
+61.4985 	EXP 	Instructions: autoDraw = False
+61.4985 	EXP 	Response_Indicator: autoDraw = False
+61.4985 	EXP 	Left_Option: height = np.float64(0.06)
+61.4985 	EXP 	Left_Option: height = np.float64(0.06)
+61.4985 	EXP 	Left_Option: height = np.float64(0.06)
+61.4985 	EXP 	Left_Option: text = '$78 with a 50% chance'
+61.4985 	EXP 	text_4: height = np.float64(0.06)
+61.4985 	EXP 	text_4: height = np.float64(0.06)
+61.4985 	EXP 	text_4: height = np.float64(0.06)
+61.4985 	EXP 	text_4: text = '$31 for sure'
+61.4985 	EXP 	Header: autoDraw = True
+61.4985 	EXP 	Left_Option: autoDraw = True
+61.4985 	EXP 	text_4: autoDraw = True
+61.4985 	EXP 	Instructions: autoDraw = True
+61.4985 	EXP 	Response_Indicator: autoDraw = True
+64.3496 	EXP 	Device response: <KeyPress from None: t=64.33870849999948, value=left, duration=None>
+64.3524 	DATA 	Keypress: left
+64.4336 	EXP 	Device response: <KeyPress from None: t=64.33870849999948, value=left, duration=0.09274569999979576>
+65.3531 	EXP 	New trial (rep=0, index=36): <Trial 36 (36 in rep 0) data={'certain_amount': 16, 'gamble_amount': 38, 'trial_num': 38, 'thisN': 36, 'thisTrialN': 36, 'thisRepN': 0}>
+65.3743 	INFO 	Keyboard events cleared
+65.3734 	EXP 	Header: autoDraw = False
+65.3734 	EXP 	Left_Option: autoDraw = False
+65.3734 	EXP 	text_4: autoDraw = False
+65.3734 	EXP 	Instructions: autoDraw = False
+65.3734 	EXP 	Response_Indicator: autoDraw = False
+65.3734 	EXP 	Left_Option: height = np.float64(0.06)
+65.3734 	EXP 	Left_Option: height = np.float64(0.06)
+65.3734 	EXP 	Left_Option: height = np.float64(0.06)
+65.3734 	EXP 	Left_Option: text = '$38 with a 50% chance'
+65.3734 	EXP 	text_4: height = np.float64(0.06)
+65.3734 	EXP 	text_4: height = np.float64(0.06)
+65.3734 	EXP 	text_4: height = np.float64(0.06)
+65.3734 	EXP 	text_4: text = '$16 for sure'
+65.3734 	EXP 	Header: autoDraw = True
+65.3734 	EXP 	Left_Option: autoDraw = True
+65.3734 	EXP 	text_4: autoDraw = True
+65.3734 	EXP 	Instructions: autoDraw = True
+65.3734 	EXP 	Response_Indicator: autoDraw = True
+65.6019 	EXP 	Device response: <KeyPress from None: t=65.6004718999975, value=left, duration=None>
+65.6059 	DATA 	Keypress: left
+65.7174 	EXP 	Device response: <KeyPress from None: t=65.6004718999975, value=left, duration=0.10736360000009881>
+66.6145 	EXP 	New trial (rep=0, index=37): <Trial 37 (37 in rep 0) data={'certain_amount': 30, 'gamble_amount': 68, 'trial_num': 28, 'thisN': 37, 'thisTrialN': 37, 'thisRepN': 0}>
+66.6304 	INFO 	Keyboard events cleared
+66.6300 	EXP 	Header: autoDraw = False
+66.6300 	EXP 	Left_Option: autoDraw = False
+66.6300 	EXP 	text_4: autoDraw = False
+66.6300 	EXP 	Instructions: autoDraw = False
+66.6300 	EXP 	Response_Indicator: autoDraw = False
+66.6300 	EXP 	Left_Option: height = np.float64(0.06)
+66.6300 	EXP 	Left_Option: height = np.float64(0.06)
+66.6300 	EXP 	Left_Option: height = np.float64(0.06)
+66.6300 	EXP 	Left_Option: text = '$30 for sure'
+66.6300 	EXP 	text_4: height = np.float64(0.06)
+66.6300 	EXP 	text_4: height = np.float64(0.06)
+66.6300 	EXP 	text_4: height = np.float64(0.06)
+66.6300 	EXP 	text_4: text = '$68 with a 50% chance'
+66.6300 	EXP 	Header: autoDraw = True
+66.6300 	EXP 	Left_Option: autoDraw = True
+66.6300 	EXP 	text_4: autoDraw = True
+66.6300 	EXP 	Instructions: autoDraw = True
+66.6300 	EXP 	Response_Indicator: autoDraw = True
+66.8897 	EXP 	Device response: <KeyPress from None: t=66.88768720000007, value=left, duration=None>
+66.8936 	DATA 	Keypress: left
+67.8927 	EXP 	New trial (rep=0, index=38): <Trial 38 (38 in rep 0) data={'certain_amount': 18, 'gamble_amount': 39, 'trial_num': 22, 'thisN': 38, 'thisTrialN': 38, 'thisRepN': 0}>
+67.9086 	INFO 	Keyboard events cleared
+67.9079 	EXP 	Header: autoDraw = False
+67.9079 	EXP 	Left_Option: autoDraw = False
+67.9079 	EXP 	text_4: autoDraw = False
+67.9079 	EXP 	Instructions: autoDraw = False
+67.9079 	EXP 	Response_Indicator: autoDraw = False
+67.9079 	EXP 	Left_Option: height = np.float64(0.06)
+67.9079 	EXP 	Left_Option: height = np.float64(0.06)
+67.9079 	EXP 	Left_Option: height = np.float64(0.06)
+67.9079 	EXP 	Left_Option: text = '$39 with a 50% chance'
+67.9079 	EXP 	text_4: height = np.float64(0.06)
+67.9079 	EXP 	text_4: height = np.float64(0.06)
+67.9079 	EXP 	text_4: height = np.float64(0.06)
+67.9079 	EXP 	text_4: text = '$18 for sure'
+67.9079 	EXP 	Header: autoDraw = True
+67.9079 	EXP 	Left_Option: autoDraw = True
+67.9079 	EXP 	text_4: autoDraw = True
+67.9079 	EXP 	Instructions: autoDraw = True
+67.9079 	EXP 	Response_Indicator: autoDraw = True
+68.3014 	EXP 	Device response: <KeyPress from None: t=68.29379530000006, value=right, duration=None>
+68.3042 	DATA 	Keypress: right
+68.3977 	EXP 	Device response: <KeyPress from None: t=66.88768720000007, value=left, duration=1.5005981999966025>
+69.3154 	EXP 	New trial (rep=0, index=39): <Trial 39 (39 in rep 0) data={'certain_amount': 46, 'gamble_amount': 65, 'trial_num': 11, 'thisN': 39, 'thisTrialN': 39, 'thisRepN': 0}>
+69.3316 	INFO 	Keyboard events cleared
+69.3311 	EXP 	Header: autoDraw = False
+69.3311 	EXP 	Left_Option: autoDraw = False
+69.3311 	EXP 	text_4: autoDraw = False
+69.3311 	EXP 	Instructions: autoDraw = False
+69.3311 	EXP 	Response_Indicator: autoDraw = False
+69.3311 	EXP 	Left_Option: height = np.float64(0.06)
+69.3311 	EXP 	Left_Option: height = np.float64(0.06)
+69.3311 	EXP 	Left_Option: height = np.float64(0.06)
+69.3311 	EXP 	Left_Option: text = '$65 with a 50% chance'
+69.3311 	EXP 	text_4: height = np.float64(0.06)
+69.3311 	EXP 	text_4: height = np.float64(0.06)
+69.3311 	EXP 	text_4: height = np.float64(0.06)
+69.3311 	EXP 	text_4: text = '$46 for sure'
+69.3311 	EXP 	Header: autoDraw = True
+69.3311 	EXP 	Left_Option: autoDraw = True
+69.3311 	EXP 	text_4: autoDraw = True
+69.3311 	EXP 	Instructions: autoDraw = True
+69.3311 	EXP 	Response_Indicator: autoDraw = True
+69.6544 	EXP 	Device response: <KeyPress from None: t=69.64874379999674, value=right, duration=None>
+69.6574 	DATA 	Keypress: right
+69.7803 	EXP 	Device response: <KeyPress from None: t=68.29379530000006, value=right, duration=1.4750893999989785>
+70.6566 	EXP 	New trial (rep=0, index=40): <Trial 40 (40 in rep 0) data={'certain_amount': 4, 'gamble_amount': 14, 'trial_num': 2, 'thisN': 40, 'thisTrialN': 40, 'thisRepN': 0}>
+70.6722 	INFO 	Keyboard events cleared
+70.6716 	EXP 	Header: autoDraw = False
+70.6716 	EXP 	Left_Option: autoDraw = False
+70.6716 	EXP 	text_4: autoDraw = False
+70.6716 	EXP 	Instructions: autoDraw = False
+70.6716 	EXP 	Response_Indicator: autoDraw = False
+70.6716 	EXP 	Left_Option: height = np.float64(0.06)
+70.6716 	EXP 	Left_Option: height = np.float64(0.06)
+70.6716 	EXP 	Left_Option: height = np.float64(0.06)
+70.6716 	EXP 	Left_Option: text = '$14 with a 50% chance'
+70.6716 	EXP 	text_4: height = np.float64(0.06)
+70.6716 	EXP 	text_4: height = np.float64(0.06)
+70.6716 	EXP 	text_4: height = np.float64(0.06)
+70.6716 	EXP 	text_4: text = '$4 for sure'
+70.6716 	EXP 	Header: autoDraw = True
+70.6716 	EXP 	Left_Option: autoDraw = True
+70.6716 	EXP 	text_4: autoDraw = True
+70.6716 	EXP 	Instructions: autoDraw = True
+70.6716 	EXP 	Response_Indicator: autoDraw = True
+70.9983 	DATA 	Keypress: left
+71.0085 	EXP 	Device response: <KeyPress from None: t=70.9967192999975, value=left, duration=None>
+71.1479 	EXP 	Device response: <KeyPress from None: t=69.64874379999674, value=right, duration=1.4924315000025672>
+72.0095 	EXP 	New trial (rep=0, index=41): <Trial 41 (41 in rep 0) data={'certain_amount': 22, 'gamble_amount': 59, 'trial_num': 19, 'thisN': 41, 'thisTrialN': 41, 'thisRepN': 0}>
+72.0261 	INFO 	Keyboard events cleared
+72.0255 	EXP 	Header: autoDraw = False
+72.0255 	EXP 	Left_Option: autoDraw = False
+72.0255 	EXP 	text_4: autoDraw = False
+72.0255 	EXP 	Instructions: autoDraw = False
+72.0255 	EXP 	Response_Indicator: autoDraw = False
+72.0255 	EXP 	Left_Option: height = np.float64(0.06)
+72.0255 	EXP 	Left_Option: height = np.float64(0.06)
+72.0255 	EXP 	Left_Option: height = np.float64(0.06)
+72.0255 	EXP 	Left_Option: text = '$22 for sure'
+72.0255 	EXP 	text_4: height = np.float64(0.06)
+72.0255 	EXP 	text_4: height = np.float64(0.06)
+72.0255 	EXP 	text_4: height = np.float64(0.06)
+72.0255 	EXP 	text_4: text = '$59 with a 50% chance'
+72.0255 	EXP 	Header: autoDraw = True
+72.0255 	EXP 	Left_Option: autoDraw = True
+72.0255 	EXP 	text_4: autoDraw = True
+72.0255 	EXP 	Instructions: autoDraw = True
+72.0255 	EXP 	Response_Indicator: autoDraw = True
+72.3488 	EXP 	Device response: <KeyPress from None: t=72.34353639999972, value=left, duration=None>
+72.3519 	DATA 	Keypress: left
+72.5038 	EXP 	Device response: <KeyPress from None: t=70.9967192999975, value=left, duration=1.5062625999999>
+73.3505 	EXP 	New trial (rep=0, index=42): <Trial 42 (42 in rep 0) data={'certain_amount': 9, 'gamble_amount': 32, 'trial_num': 18, 'thisN': 42, 'thisTrialN': 42, 'thisRepN': 0}>
+73.3661 	INFO 	Keyboard events cleared
+73.3656 	EXP 	Header: autoDraw = False
+73.3656 	EXP 	Left_Option: autoDraw = False
+73.3656 	EXP 	text_4: autoDraw = False
+73.3656 	EXP 	Instructions: autoDraw = False
+73.3656 	EXP 	Response_Indicator: autoDraw = False
+73.3656 	EXP 	Left_Option: height = np.float64(0.06)
+73.3656 	EXP 	Left_Option: height = np.float64(0.06)
+73.3656 	EXP 	Left_Option: height = np.float64(0.06)
+73.3656 	EXP 	Left_Option: text = '$9 for sure'
+73.3656 	EXP 	text_4: height = np.float64(0.06)
+73.3656 	EXP 	text_4: height = np.float64(0.06)
+73.3656 	EXP 	text_4: height = np.float64(0.06)
+73.3656 	EXP 	text_4: text = '$32 with a 50% chance'
+73.3656 	EXP 	Header: autoDraw = True
+73.3656 	EXP 	Left_Option: autoDraw = True
+73.3656 	EXP 	text_4: autoDraw = True
+73.3656 	EXP 	Instructions: autoDraw = True
+73.3656 	EXP 	Response_Indicator: autoDraw = True
+73.7720 	EXP 	Device response: <KeyPress from None: t=73.76486189999923, value=left, duration=None>
+73.7749 	DATA 	Keypress: left
+73.9114 	EXP 	Device response: <KeyPress from None: t=72.34353639999972, value=left, duration=1.5663059999969846>
+74.7734 	EXP 	New trial (rep=0, index=43): <Trial 43 (43 in rep 0) data={'certain_amount': 4, 'gamble_amount': 11, 'trial_num': 3, 'thisN': 43, 'thisTrialN': 43, 'thisRepN': 0}>
+74.7900 	INFO 	Keyboard events cleared
+74.7894 	EXP 	Header: autoDraw = False
+74.7894 	EXP 	Left_Option: autoDraw = False
+74.7894 	EXP 	text_4: autoDraw = False
+74.7894 	EXP 	Instructions: autoDraw = False
+74.7894 	EXP 	Response_Indicator: autoDraw = False
+74.7894 	EXP 	Left_Option: height = np.float64(0.06)
+74.7894 	EXP 	Left_Option: height = np.float64(0.06)
+74.7894 	EXP 	Left_Option: height = np.float64(0.06)
+74.7894 	EXP 	Left_Option: text = '$4 for sure'
+74.7894 	EXP 	text_4: height = np.float64(0.06)
+74.7894 	EXP 	text_4: height = np.float64(0.06)
+74.7894 	EXP 	text_4: height = np.float64(0.06)
+74.7894 	EXP 	text_4: text = '$11 with a 50% chance'
+74.7894 	EXP 	Header: autoDraw = True
+74.7894 	EXP 	Left_Option: autoDraw = True
+74.7894 	EXP 	text_4: autoDraw = True
+74.7894 	EXP 	Instructions: autoDraw = True
+74.7894 	EXP 	Response_Indicator: autoDraw = True
+75.1315 	DATA 	Keypress: left
+75.1419 	EXP 	Device response: <KeyPress from None: t=75.13049699999829, value=left, duration=None>
+75.2519 	EXP 	Device response: <KeyPress from None: t=73.76486189999923, value=left, duration=1.4855553999987023>
+76.1565 	EXP 	New trial (rep=0, index=44): <Trial 44 (44 in rep 0) data={'certain_amount': 16, 'gamble_amount': 28, 'trial_num': 29, 'thisN': 44, 'thisTrialN': 44, 'thisRepN': 0}>
+76.1717 	INFO 	Keyboard events cleared
+76.1712 	EXP 	Header: autoDraw = False
+76.1712 	EXP 	Left_Option: autoDraw = False
+76.1712 	EXP 	text_4: autoDraw = False
+76.1712 	EXP 	Instructions: autoDraw = False
+76.1712 	EXP 	Response_Indicator: autoDraw = False
+76.1712 	EXP 	Left_Option: height = np.float64(0.06)
+76.1712 	EXP 	Left_Option: height = np.float64(0.06)
+76.1712 	EXP 	Left_Option: height = np.float64(0.06)
+76.1712 	EXP 	Left_Option: text = '$16 for sure'
+76.1712 	EXP 	text_4: height = np.float64(0.06)
+76.1712 	EXP 	text_4: height = np.float64(0.06)
+76.1712 	EXP 	text_4: height = np.float64(0.06)
+76.1712 	EXP 	text_4: text = '$28 with a 50% chance'
+76.1712 	EXP 	Header: autoDraw = True
+76.1712 	EXP 	Left_Option: autoDraw = True
+76.1712 	EXP 	text_4: autoDraw = True
+76.1712 	EXP 	Instructions: autoDraw = True
+76.1712 	EXP 	Response_Indicator: autoDraw = True
+76.4253 	EXP 	Device response: <KeyPress from None: t=76.42023569999947, value=left, duration=None>
+76.4286 	DATA 	Keypress: left
+76.5503 	EXP 	Device response: <KeyPress from None: t=75.13049699999829, value=left, duration=1.4107837999981712>
+77.4270 	EXP 	New trial (rep=0, index=45): <Trial 45 (45 in rep 0) data={'certain_amount': 33, 'gamble_amount': 66, 'trial_num': 56, 'thisN': 45, 'thisTrialN': 45, 'thisRepN': 0}>
+77.4424 	INFO 	Keyboard events cleared
+77.4420 	EXP 	Header: autoDraw = False
+77.4420 	EXP 	Left_Option: autoDraw = False
+77.4420 	EXP 	text_4: autoDraw = False
+77.4420 	EXP 	Instructions: autoDraw = False
+77.4420 	EXP 	Response_Indicator: autoDraw = False
+77.4420 	EXP 	Left_Option: height = np.float64(0.06)
+77.4420 	EXP 	Left_Option: height = np.float64(0.06)
+77.4420 	EXP 	Left_Option: height = np.float64(0.06)
+77.4420 	EXP 	Left_Option: text = '$33 for sure'
+77.4420 	EXP 	text_4: height = np.float64(0.06)
+77.4420 	EXP 	text_4: height = np.float64(0.06)
+77.4420 	EXP 	text_4: height = np.float64(0.06)
+77.4420 	EXP 	text_4: text = '$66 with a 50% chance'
+77.4420 	EXP 	Header: autoDraw = True
+77.4420 	EXP 	Left_Option: autoDraw = True
+77.4420 	EXP 	text_4: autoDraw = True
+77.4420 	EXP 	Instructions: autoDraw = True
+77.4420 	EXP 	Response_Indicator: autoDraw = True
+77.7094 	EXP 	Device response: <KeyPress from None: t=77.70633899999666, value=left, duration=None>
+77.7123 	DATA 	Keypress: left
+77.8202 	EXP 	Device response: <KeyPress from None: t=76.42023569999947, value=left, duration=1.3950989000004483>
+78.7248 	EXP 	New trial (rep=0, index=46): <Trial 46 (46 in rep 0) data={'certain_amount': 7, 'gamble_amount': 10, 'trial_num': 5, 'thisN': 46, 'thisTrialN': 46, 'thisRepN': 0}>
+78.7409 	INFO 	Keyboard events cleared
+78.7404 	EXP 	Header: autoDraw = False
+78.7404 	EXP 	Left_Option: autoDraw = False
+78.7404 	EXP 	text_4: autoDraw = False
+78.7404 	EXP 	Instructions: autoDraw = False
+78.7404 	EXP 	Response_Indicator: autoDraw = False
+78.7404 	EXP 	Left_Option: height = np.float64(0.06)
+78.7404 	EXP 	Left_Option: height = np.float64(0.06)
+78.7404 	EXP 	Left_Option: height = np.float64(0.06)
+78.7404 	EXP 	Left_Option: text = '$7 for sure'
+78.7404 	EXP 	text_4: height = np.float64(0.06)
+78.7404 	EXP 	text_4: height = np.float64(0.06)
+78.7404 	EXP 	text_4: height = np.float64(0.06)
+78.7404 	EXP 	text_4: text = '$10 with a 50% chance'
+78.7404 	EXP 	Header: autoDraw = True
+78.7404 	EXP 	Left_Option: autoDraw = True
+78.7404 	EXP 	text_4: autoDraw = True
+78.7404 	EXP 	Instructions: autoDraw = True
+78.7404 	EXP 	Response_Indicator: autoDraw = True
+78.9529 	EXP 	Device response: <KeyPress from None: t=78.9442859999981, value=left, duration=None>
+78.9556 	DATA 	Keypress: left
+79.0782 	EXP 	Device response: <KeyPress from None: t=77.70633899999666, value=left, duration=1.3665221000010206>
+79.9671 	EXP 	New trial (rep=0, index=47): <Trial 47 (47 in rep 0) data={'certain_amount': 20, 'gamble_amount': 37, 'trial_num': 48, 'thisN': 47, 'thisTrialN': 47, 'thisRepN': 0}>
+79.9839 	INFO 	Keyboard events cleared
+79.9834 	EXP 	Header: autoDraw = False
+79.9834 	EXP 	Left_Option: autoDraw = False
+79.9834 	EXP 	text_4: autoDraw = False
+79.9834 	EXP 	Instructions: autoDraw = False
+79.9834 	EXP 	Response_Indicator: autoDraw = False
+79.9834 	EXP 	Left_Option: height = np.float64(0.06)
+79.9834 	EXP 	Left_Option: height = np.float64(0.06)
+79.9834 	EXP 	Left_Option: height = np.float64(0.06)
+79.9834 	EXP 	Left_Option: text = '$37 with a 50% chance'
+79.9834 	EXP 	text_4: height = np.float64(0.06)
+79.9834 	EXP 	text_4: height = np.float64(0.06)
+79.9834 	EXP 	text_4: height = np.float64(0.06)
+79.9834 	EXP 	text_4: text = '$20 for sure'
+79.9834 	EXP 	Header: autoDraw = True
+79.9834 	EXP 	Left_Option: autoDraw = True
+79.9834 	EXP 	text_4: autoDraw = True
+79.9834 	EXP 	Instructions: autoDraw = True
+79.9834 	EXP 	Response_Indicator: autoDraw = True
+80.3486 	EXP 	Device response: <KeyPress from None: t=80.34285259999888, value=right, duration=None>
+80.3514 	DATA 	Keypress: right
+80.4740 	EXP 	Device response: <KeyPress from None: t=78.9442859999981, value=left, duration=1.5275394000018423>
+81.3495 	EXP 	New trial (rep=0, index=48): <Trial 48 (48 in rep 0) data={'certain_amount': 40, 'gamble_amount': 95, 'trial_num': 1, 'thisN': 48, 'thisTrialN': 48, 'thisRepN': 0}>
+81.3654 	INFO 	Keyboard events cleared
+81.3648 	EXP 	Header: autoDraw = False
+81.3648 	EXP 	Left_Option: autoDraw = False
+81.3648 	EXP 	text_4: autoDraw = False
+81.3648 	EXP 	Instructions: autoDraw = False
+81.3648 	EXP 	Response_Indicator: autoDraw = False
+81.3648 	EXP 	Left_Option: height = np.float64(0.06)
+81.3648 	EXP 	Left_Option: height = np.float64(0.06)
+81.3648 	EXP 	Left_Option: height = np.float64(0.06)
+81.3648 	EXP 	Left_Option: text = '$95 with a 50% chance'
+81.3648 	EXP 	text_4: height = np.float64(0.06)
+81.3648 	EXP 	text_4: height = np.float64(0.06)
+81.3648 	EXP 	text_4: height = np.float64(0.06)
+81.3648 	EXP 	text_4: text = '$40 for sure'
+81.3648 	EXP 	Header: autoDraw = True
+81.3648 	EXP 	Left_Option: autoDraw = True
+81.3648 	EXP 	text_4: autoDraw = True
+81.3648 	EXP 	Instructions: autoDraw = True
+81.3648 	EXP 	Response_Indicator: autoDraw = True
+81.7452 	EXP 	Device response: <KeyPress from None: t=81.74312539999664, value=right, duration=None>
+81.7478 	DATA 	Keypress: right
+81.8979 	EXP 	Device response: <KeyPress from None: t=80.34285259999888, value=right, duration=1.5453154999995604>
+82.7579 	EXP 	New trial (rep=0, index=49): <Trial 49 (49 in rep 0) data={'certain_amount': 26, 'gamble_amount': 92, 'trial_num': 35, 'thisN': 49, 'thisTrialN': 49, 'thisRepN': 0}>
+82.7678 	INFO 	Keyboard events cleared
+82.7675 	EXP 	Header: autoDraw = False
+82.7675 	EXP 	Left_Option: autoDraw = False
+82.7675 	EXP 	text_4: autoDraw = False
+82.7675 	EXP 	Instructions: autoDraw = False
+82.7675 	EXP 	Response_Indicator: autoDraw = False
+82.7675 	EXP 	Left_Option: height = np.float64(0.06)
+82.7675 	EXP 	Left_Option: height = np.float64(0.06)
+82.7675 	EXP 	Left_Option: height = np.float64(0.06)
+82.7675 	EXP 	Left_Option: text = '$92 with a 50% chance'
+82.7675 	EXP 	text_4: height = np.float64(0.06)
+82.7675 	EXP 	text_4: height = np.float64(0.06)
+82.7675 	EXP 	text_4: height = np.float64(0.06)
+82.7675 	EXP 	text_4: text = '$26 for sure'
+82.7675 	EXP 	Header: autoDraw = True
+82.7675 	EXP 	Left_Option: autoDraw = True
+82.7675 	EXP 	text_4: autoDraw = True
+82.7675 	EXP 	Instructions: autoDraw = True
+82.7675 	EXP 	Response_Indicator: autoDraw = True
+83.0986 	EXP 	Device response: <KeyPress from None: t=83.09415029999946, value=right, duration=None>
+83.1013 	DATA 	Keypress: right
+84.0998 	EXP 	New trial (rep=0, index=50): <Trial 50 (50 in rep 0) data={'certain_amount': 13, 'gamble_amount': 24, 'trial_num': 26, 'thisN': 50, 'thisTrialN': 50, 'thisRepN': 0}>
+84.1156 	INFO 	Keyboard events cleared
+84.1153 	EXP 	Header: autoDraw = False
+84.1153 	EXP 	Left_Option: autoDraw = False
+84.1153 	EXP 	text_4: autoDraw = False
+84.1153 	EXP 	Instructions: autoDraw = False
+84.1153 	EXP 	Response_Indicator: autoDraw = False
+84.1153 	EXP 	Left_Option: height = np.float64(0.06)
+84.1153 	EXP 	Left_Option: height = np.float64(0.06)
+84.1153 	EXP 	Left_Option: height = np.float64(0.06)
+84.1153 	EXP 	Left_Option: text = '$13 for sure'
+84.1153 	EXP 	text_4: height = np.float64(0.06)
+84.1153 	EXP 	text_4: height = np.float64(0.06)
+84.1153 	EXP 	text_4: height = np.float64(0.06)
+84.1153 	EXP 	text_4: text = '$24 with a 50% chance'
+84.1153 	EXP 	Header: autoDraw = True
+84.1153 	EXP 	Left_Option: autoDraw = True
+84.1153 	EXP 	text_4: autoDraw = True
+84.1153 	EXP 	Instructions: autoDraw = True
+84.1153 	EXP 	Response_Indicator: autoDraw = True
+84.4677 	EXP 	Device response: <KeyPress from None: t=84.46563409999726, value=left, duration=None>
+84.4712 	DATA 	Keypress: left
+85.4831 	EXP 	New trial (rep=0, index=51): <Trial 51 (51 in rep 0) data={'certain_amount': 18, 'gamble_amount': 36, 'trial_num': 7, 'thisN': 51, 'thisTrialN': 51, 'thisRepN': 0}>
+85.4985 	INFO 	Keyboard events cleared
+85.4980 	EXP 	Header: autoDraw = False
+85.4980 	EXP 	Left_Option: autoDraw = False
+85.4980 	EXP 	text_4: autoDraw = False
+85.4980 	EXP 	Instructions: autoDraw = False
+85.4980 	EXP 	Response_Indicator: autoDraw = False
+85.4980 	EXP 	Left_Option: height = np.float64(0.06)
+85.4980 	EXP 	Left_Option: height = np.float64(0.06)
+85.4980 	EXP 	Left_Option: height = np.float64(0.06)
+85.4980 	EXP 	Left_Option: text = '$18 for sure'
+85.4980 	EXP 	text_4: height = np.float64(0.06)
+85.4980 	EXP 	text_4: height = np.float64(0.06)
+85.4980 	EXP 	text_4: height = np.float64(0.06)
+85.4980 	EXP 	text_4: text = '$36 with a 50% chance'
+85.4980 	EXP 	Header: autoDraw = True
+85.4980 	EXP 	Left_Option: autoDraw = True
+85.4980 	EXP 	text_4: autoDraw = True
+85.4980 	EXP 	Instructions: autoDraw = True
+85.4980 	EXP 	Response_Indicator: autoDraw = True
+85.7940 	EXP 	Device response: <KeyPress from None: t=85.78343239999958, value=left, duration=None>
+85.7966 	DATA 	Keypress: left
+85.8912 	EXP 	Device response: <KeyPress from None: t=81.74312539999664, value=right, duration=4.142066200001864>
+86.8084 	EXP 	New trial (rep=0, index=52): <Trial 52 (52 in rep 0) data={'certain_amount': 25, 'gamble_amount': 54, 'trial_num': 43, 'thisN': 52, 'thisTrialN': 52, 'thisRepN': 0}>
+86.8250 	INFO 	Keyboard events cleared
+86.8243 	EXP 	Header: autoDraw = False
+86.8243 	EXP 	Left_Option: autoDraw = False
+86.8243 	EXP 	text_4: autoDraw = False
+86.8243 	EXP 	Instructions: autoDraw = False
+86.8243 	EXP 	Response_Indicator: autoDraw = False
+86.8243 	EXP 	Left_Option: height = np.float64(0.06)
+86.8243 	EXP 	Left_Option: height = np.float64(0.06)
+86.8243 	EXP 	Left_Option: height = np.float64(0.06)
+86.8243 	EXP 	Left_Option: text = '$54 with a 50% chance'
+86.8243 	EXP 	text_4: height = np.float64(0.06)
+86.8243 	EXP 	text_4: height = np.float64(0.06)
+86.8243 	EXP 	text_4: height = np.float64(0.06)
+86.8243 	EXP 	text_4: text = '$25 for sure'
+86.8243 	EXP 	Header: autoDraw = True
+86.8243 	EXP 	Left_Option: autoDraw = True
+86.8243 	EXP 	text_4: autoDraw = True
+86.8243 	EXP 	Instructions: autoDraw = True
+86.8243 	EXP 	Response_Indicator: autoDraw = True
+87.0639 	EXP 	Device response: <KeyPress from None: t=87.05431819999649, value=left, duration=None>
+87.0665 	DATA 	Keypress: left
+87.1468 	EXP 	Device response: <KeyPress from None: t=83.09415029999946, value=right, duration=4.050968699997611>
+88.0124 	DATA 	Keypress: left
+88.0230 	EXP 	Device response: <KeyPress from None: t=88.01144519999798, value=left, duration=None>
+88.0657 	EXP 	New trial (rep=0, index=53): <Trial 53 (53 in rep 0) data={'certain_amount': 13, 'gamble_amount': 41, 'trial_num': 53, 'thisN': 53, 'thisTrialN': 53, 'thisRepN': 0}>
+88.0823 	INFO 	Keyboard events cleared
+88.0811 	EXP 	Header: autoDraw = False
+88.0811 	EXP 	Left_Option: autoDraw = False
+88.0811 	EXP 	text_4: autoDraw = False
+88.0811 	EXP 	Instructions: autoDraw = False
+88.0811 	EXP 	Response_Indicator: autoDraw = False
+88.0811 	EXP 	Left_Option: height = np.float64(0.06)
+88.0811 	EXP 	Left_Option: height = np.float64(0.06)
+88.0811 	EXP 	Left_Option: height = np.float64(0.06)
+88.0811 	EXP 	Left_Option: text = '$41 with a 50% chance'
+88.0811 	EXP 	text_4: height = np.float64(0.06)
+88.0811 	EXP 	text_4: height = np.float64(0.06)
+88.0811 	EXP 	text_4: height = np.float64(0.06)
+88.0811 	EXP 	text_4: text = '$13 for sure'
+88.0811 	EXP 	Header: autoDraw = True
+88.0811 	EXP 	Left_Option: autoDraw = True
+88.0811 	EXP 	text_4: autoDraw = True
+88.0811 	EXP 	Instructions: autoDraw = True
+88.0811 	EXP 	Response_Indicator: autoDraw = True
+88.1698 	EXP 	Device response: <KeyPress from None: t=88.16434939999817, value=left, duration=None>
+88.1734 	DATA 	Keypress: left
+88.2788 	EXP 	Device response: <KeyPress from None: t=84.46563409999726, value=left, duration=3.8104597000019567>
+88.3632 	EXP 	Device response: <KeyPress from None: t=88.36029239999698, value=left, duration=None>
+88.3659 	DATA 	Keypress: left
+88.4465 	EXP 	Device response: <KeyPress from None: t=85.78343239999958, value=left, duration=2.6589308000002347>
+88.5708 	EXP 	Device response: <KeyPress from None: t=88.56385409999712, value=left, duration=None>
+88.5735 	DATA 	Keypress: left
+88.6399 	EXP 	Device response: <KeyPress from None: t=87.05431819999649, value=left, duration=1.575628800001141>
+88.7511 	EXP 	Device response: <KeyPress from None: t=88.74059979999947, value=left, duration=None>
+88.7542 	DATA 	Keypress: left
+88.9328 	EXP 	Device response: <KeyPress from None: t=88.92757429999983, value=left, duration=None>
+88.9361 	DATA 	Keypress: left
+89.0883 	DATA 	Keypress: left
+89.1535 	EXP 	Device response: <KeyPress from None: t=88.01144519999798, value=left, duration=1.1340897000009136>
+89.1826 	EXP 	New trial (rep=0, index=54): <Trial 54 (54 in rep 0) data={'certain_amount': 11, 'gamble_amount': 62, 'trial_num': 32, 'thisN': 54, 'thisTrialN': 54, 'thisRepN': 0}>
+89.1991 	INFO 	Keyboard events cleared
+89.1986 	EXP 	Header: autoDraw = False
+89.1986 	EXP 	Left_Option: autoDraw = False
+89.1986 	EXP 	text_4: autoDraw = False
+89.1986 	EXP 	Instructions: autoDraw = False
+89.1986 	EXP 	Response_Indicator: autoDraw = False
+89.1986 	EXP 	Left_Option: height = np.float64(0.06)
+89.1986 	EXP 	Left_Option: height = np.float64(0.06)
+89.1986 	EXP 	Left_Option: height = np.float64(0.06)
+89.1986 	EXP 	Left_Option: text = '$11 for sure'
+89.1986 	EXP 	text_4: height = np.float64(0.06)
+89.1986 	EXP 	text_4: height = np.float64(0.06)
+89.1986 	EXP 	text_4: height = np.float64(0.06)
+89.1986 	EXP 	text_4: text = '$62 with a 50% chance'
+89.1986 	EXP 	Header: autoDraw = True
+89.1986 	EXP 	Left_Option: autoDraw = True
+89.1986 	EXP 	text_4: autoDraw = True
+89.1986 	EXP 	Instructions: autoDraw = True
+89.1986 	EXP 	Response_Indicator: autoDraw = True
+89.2589 	EXP 	Device response: <KeyPress from None: t=89.2561708999965, value=left, duration=None>
+89.2619 	DATA 	Keypress: left
+89.5794 	EXP 	Device response: <KeyPress from None: t=89.57163409999703, value=left, duration=None>
+89.5834 	DATA 	Keypress: left
+89.6620 	EXP 	Device response: <KeyPress from None: t=88.16434939999817, value=left, duration=1.4900482000011834>
+89.8554 	EXP 	Device response: <KeyPress from None: t=89.85131849999743, value=left, duration=None>
+89.8590 	DATA 	Keypress: left
+90.2609 	EXP 	New trial (rep=0, index=55): <Trial 55 (55 in rep 0) data={'certain_amount': 3, 'gamble_amount': 17, 'trial_num': 27, 'thisN': 55, 'thisTrialN': 55, 'thisRepN': 0}>
+90.2762 	INFO 	Keyboard events cleared
+90.2756 	EXP 	Header: autoDraw = False
+90.2756 	EXP 	Left_Option: autoDraw = False
+90.2756 	EXP 	text_4: autoDraw = False
+90.2756 	EXP 	Instructions: autoDraw = False
+90.2756 	EXP 	Response_Indicator: autoDraw = False
+90.2756 	EXP 	Left_Option: height = np.float64(0.06)
+90.2756 	EXP 	Left_Option: height = np.float64(0.06)
+90.2756 	EXP 	Left_Option: height = np.float64(0.06)
+90.2756 	EXP 	Left_Option: text = '$17 with a 50% chance'
+90.2756 	EXP 	text_4: height = np.float64(0.06)
+90.2756 	EXP 	text_4: height = np.float64(0.06)
+90.2756 	EXP 	text_4: height = np.float64(0.06)
+90.2756 	EXP 	text_4: text = '$3 for sure'
+90.2756 	EXP 	Header: autoDraw = True
+90.2756 	EXP 	Left_Option: autoDraw = True
+90.2756 	EXP 	text_4: autoDraw = True
+90.2756 	EXP 	Instructions: autoDraw = True
+90.2756 	EXP 	Response_Indicator: autoDraw = True
+90.6641 	DATA 	Keypress: right
+90.7717 	EXP 	Device response: <KeyPress from None: t=88.36029239999698, value=left, duration=2.409728400001768>
+91.1751 	EXP 	Device response: <KeyPress from None: t=91.16717099999732, value=right, duration=None>
+91.1786 	DATA 	Keypress: right
+91.2875 	EXP 	Device response: <KeyPress from None: t=88.56385409999712, value=left, duration=2.7152406999994128>
+92.1762 	EXP 	New trial (rep=0, index=56): <Trial 56 (56 in rep 0) data={'certain_amount': 10, 'gamble_amount': 19, 'trial_num': 10, 'thisN': 56, 'thisTrialN': 56, 'thisRepN': 0}>
+92.1932 	INFO 	Keyboard events cleared
+92.1925 	EXP 	Header: autoDraw = False
+92.1925 	EXP 	Left_Option: autoDraw = False
+92.1925 	EXP 	text_4: autoDraw = False
+92.1925 	EXP 	Instructions: autoDraw = False
+92.1925 	EXP 	Response_Indicator: autoDraw = False
+92.1925 	EXP 	Left_Option: height = np.float64(0.06)
+92.1925 	EXP 	Left_Option: height = np.float64(0.06)
+92.1925 	EXP 	Left_Option: height = np.float64(0.06)
+92.1925 	EXP 	Left_Option: text = '$10 for sure'
+92.1925 	EXP 	text_4: height = np.float64(0.06)
+92.1925 	EXP 	text_4: height = np.float64(0.06)
+92.1925 	EXP 	text_4: height = np.float64(0.06)
+92.1925 	EXP 	text_4: text = '$19 with a 50% chance'
+92.1925 	EXP 	Header: autoDraw = True
+92.1925 	EXP 	Left_Option: autoDraw = True
+92.1925 	EXP 	text_4: autoDraw = True
+92.1925 	EXP 	Instructions: autoDraw = True
+92.1925 	EXP 	Response_Indicator: autoDraw = True
+92.5573 	EXP 	Device response: <KeyPress from None: t=92.55464719999873, value=left, duration=None>
+92.5604 	DATA 	Keypress: left
+92.6959 	EXP 	Device response: <KeyPress from None: t=88.74059979999947, value=left, duration=3.943810400000075>
+93.0167 	EXP 	Device response: <KeyPress from None: t=93.01339879999796, value=left, duration=None>
+93.0205 	DATA 	Keypress: left
+93.1119 	EXP 	Device response: <KeyPress from None: t=88.92757429999983, value=left, duration=4.176290899999003>
+93.2100 	EXP 	Device response: <KeyPress from None: t=93.20235049999974, value=left, duration=None>
+93.2138 	DATA 	Keypress: left
+93.3065 	EXP 	Device response: <KeyPress from None: t=89.2561708999965, value=left, duration=4.046316100000695>
+93.4054 	EXP 	Device response: <KeyPress from None: t=93.39800099999775, value=left, duration=None>
+93.4080 	DATA 	Keypress: left
+93.5023 	EXP 	Device response: <KeyPress from None: t=89.57163409999703, value=left, duration=3.9281278000016755>
+93.5705 	EXP 	New trial (rep=0, index=57): <Trial 57 (57 in rep 0) data={'certain_amount': 10, 'gamble_amount': 40, 'trial_num': 37, 'thisN': 57, 'thisTrialN': 57, 'thisRepN': 0}>
+93.5885 	INFO 	Keyboard events cleared
+93.5879 	EXP 	Header: autoDraw = False
+93.5879 	EXP 	Left_Option: autoDraw = False
+93.5879 	EXP 	text_4: autoDraw = False
+93.5879 	EXP 	Instructions: autoDraw = False
+93.5879 	EXP 	Response_Indicator: autoDraw = False
+93.5879 	EXP 	Left_Option: height = np.float64(0.06)
+93.5879 	EXP 	Left_Option: height = np.float64(0.06)
+93.5879 	EXP 	Left_Option: height = np.float64(0.06)
+93.5879 	EXP 	Left_Option: text = '$40 with a 50% chance'
+93.5879 	EXP 	text_4: height = np.float64(0.06)
+93.5879 	EXP 	text_4: height = np.float64(0.06)
+93.5879 	EXP 	text_4: height = np.float64(0.06)
+93.5879 	EXP 	text_4: text = '$10 for sure'
+93.5879 	EXP 	Header: autoDraw = True
+93.5879 	EXP 	Left_Option: autoDraw = True
+93.5879 	EXP 	text_4: autoDraw = True
+93.5879 	EXP 	Instructions: autoDraw = True
+93.5879 	EXP 	Response_Indicator: autoDraw = True
+93.5936 	DATA 	Keypress: left
+93.6896 	EXP 	Device response: <KeyPress from None: t=89.85131849999743, value=left, duration=3.8347014999999374>
+93.8707 	EXP 	Device response: <KeyPress from None: t=93.86623749999853, value=left, duration=None>
+93.8731 	DATA 	Keypress: left
+93.9537 	EXP 	Device response: <KeyPress from None: t=91.16717099999732, value=right, duration=2.7764893999992637>
+94.1162 	DATA 	Keypress: left
+94.2793 	EXP 	Device response: <KeyPress from None: t=94.27833509999982, value=left, duration=None>
+94.2814 	DATA 	Keypress: left
+94.3767 	EXP 	Device response: <KeyPress from None: t=92.55464719999873, value=left, duration=1.8189325999992434>
+94.4900 	DATA 	Keypress: left
+94.6840 	DATA 	Keypress: left
+94.7508 	EXP 	Device response: <KeyPress from None: t=93.01339879999796, value=left, duration=1.7350571999995736>
+94.8663 	DATA 	Keypress: left
+94.8762 	EXP 	New trial (rep=0, index=58): <Trial 58 (58 in rep 0) data={'certain_amount': 22, 'gamble_amount': 42, 'trial_num': 44, 'thisN': 58, 'thisTrialN': 58, 'thisRepN': 0}>
+94.8947 	INFO 	Keyboard events cleared
+94.8939 	EXP 	Header: autoDraw = False
+94.8939 	EXP 	Left_Option: autoDraw = False
+94.8939 	EXP 	text_4: autoDraw = False
+94.8939 	EXP 	Instructions: autoDraw = False
+94.8939 	EXP 	Response_Indicator: autoDraw = False
+94.8939 	EXP 	Left_Option: height = np.float64(0.06)
+94.8939 	EXP 	Left_Option: height = np.float64(0.06)
+94.8939 	EXP 	Left_Option: height = np.float64(0.06)
+94.8939 	EXP 	Left_Option: text = '$42 with a 50% chance'
+94.8939 	EXP 	text_4: height = np.float64(0.06)
+94.8939 	EXP 	text_4: height = np.float64(0.06)
+94.8939 	EXP 	text_4: height = np.float64(0.06)
+94.8939 	EXP 	text_4: text = '$22 for sure'
+94.8939 	EXP 	Header: autoDraw = True
+94.8939 	EXP 	Left_Option: autoDraw = True
+94.8939 	EXP 	text_4: autoDraw = True
+94.8939 	EXP 	Instructions: autoDraw = True
+94.8939 	EXP 	Response_Indicator: autoDraw = True
+94.9539 	EXP 	Device response: <KeyPress from None: t=93.20235049999974, value=left, duration=1.7450625999990734>
+95.0788 	EXP 	Device response: <KeyPress from None: t=95.07664339999974, value=left, duration=None>
+95.0822 	DATA 	Keypress: left
+95.1494 	EXP 	Device response: <KeyPress from None: t=93.39800099999775, value=left, duration=1.746860100000049>
+95.2439 	EXP 	Device response: <KeyPress from None: t=95.23916519999693, value=left, duration=None>
+95.2468 	DATA 	Keypress: left
+95.3541 	EXP 	Device response: <KeyPress from None: t=93.86623749999853, value=left, duration=1.4777085999994597>
+95.4532 	EXP 	Device response: <KeyPress from None: t=95.44430719999946, value=left, duration=None>
+95.4576 	DATA 	Keypress: left
+95.5509 	EXP 	Device response: <KeyPress from None: t=94.27833509999982, value=left, duration=1.2615730999968946>
+95.6479 	EXP 	Device response: <KeyPress from None: t=95.64201409999805, value=left, duration=None>
+95.6510 	DATA 	Keypress: left
+95.7178 	EXP 	Device response: <KeyPress from None: t=95.07664339999974, value=left, duration=0.63863279999714>
+95.8316 	DATA 	Keypress: left
+95.9253 	EXP 	Device response: <KeyPress from None: t=95.23916519999693, value=left, duration=0.6786635000025854>
+96.0225 	EXP 	Device response: <KeyPress from None: t=96.01651739999943, value=left, duration=None>
+96.0264 	DATA 	Keypress: left
+96.0928 	EXP 	New trial (rep=0, index=59): <Trial 59 (59 in rep 0) data={'certain_amount': 7, 'gamble_amount': 71, 'trial_num': 41, 'thisN': 59, 'thisTrialN': 59, 'thisRepN': 0}>
+96.1089 	INFO 	Keyboard events cleared
+96.1081 	EXP 	Header: autoDraw = False
+96.1081 	EXP 	Left_Option: autoDraw = False
+96.1081 	EXP 	text_4: autoDraw = False
+96.1081 	EXP 	Instructions: autoDraw = False
+96.1081 	EXP 	Response_Indicator: autoDraw = False
+96.1081 	EXP 	Left_Option: height = np.float64(0.06)
+96.1081 	EXP 	Left_Option: height = np.float64(0.06)
+96.1081 	EXP 	Left_Option: height = np.float64(0.06)
+96.1081 	EXP 	Left_Option: text = '$71 with a 50% chance'
+96.1081 	EXP 	text_4: height = np.float64(0.06)
+96.1081 	EXP 	text_4: height = np.float64(0.06)
+96.1081 	EXP 	text_4: height = np.float64(0.06)
+96.1081 	EXP 	text_4: text = '$7 for sure'
+96.1081 	EXP 	Header: autoDraw = True
+96.1081 	EXP 	Left_Option: autoDraw = True
+96.1081 	EXP 	text_4: autoDraw = True
+96.1081 	EXP 	Instructions: autoDraw = True
+96.1081 	EXP 	Response_Indicator: autoDraw = True
+96.1257 	EXP 	Device response: <KeyPress from None: t=95.44430719999946, value=left, duration=0.674917500000447>
+96.2114 	EXP 	Device response: <KeyPress from None: t=96.20899309999731, value=left, duration=None>
+96.2155 	DATA 	Keypress: left
+96.3081 	EXP 	Device response: <KeyPress from None: t=95.64201409999805, value=left, duration=0.6624255999995512>
+96.4192 	EXP 	Device response: <KeyPress from None: t=96.40902569999889, value=left, duration=None>
+96.4228 	DATA 	Keypress: left
+96.4892 	EXP 	Device response: <KeyPress from None: t=96.01651739999943, value=left, duration=0.47149889999855077>
+96.6069 	EXP 	Device response: <KeyPress from None: t=96.60456239999985, value=left, duration=None>
+96.6100 	DATA 	Keypress: left
+96.7014 	EXP 	Device response: <KeyPress from None: t=96.20899309999731, value=left, duration=0.48823780000020633>
+96.8138 	EXP 	Device response: <KeyPress from None: t=96.80829679999806, value=left, duration=None>
+96.8167 	DATA 	Keypress: left
+96.8956 	EXP 	Device response: <KeyPress from None: t=96.40902569999889, value=left, duration=0.47684880000088015>
+97.0130 	DATA 	Keypress: left
+97.0219 	EXP 	Device response: <KeyPress from None: t=97.01207239999712, value=left, duration=None>
+97.0918 	EXP 	Device response: <KeyPress from None: t=96.60456239999985, value=left, duration=0.4851956999991671>
+97.2173 	EXP 	Device response: <KeyPress from None: t=97.20938499999829, value=left, duration=None>
+97.2395 	DATA 	Keypress: left
+97.2466 	EXP 	Header: autoDraw = False
+97.2466 	EXP 	Left_Option: autoDraw = False
+97.2466 	EXP 	text_4: autoDraw = False
+97.2466 	EXP 	Instructions: autoDraw = False
+97.2466 	EXP 	Response_Indicator: autoDraw = False
+97.2466 	EXP 	text_screening: autoDraw = True
+97.2910 	EXP 	Device response: <KeyPress from None: t=96.80829679999806, value=left, duration=0.48052240000106394>
+97.4368 	DATA 	Keypress: left
+97.4436 	EXP 	Device response: <KeyPress from None: t=97.43617559999984, value=left, duration=None>
+97.5122 	EXP 	Device response: <KeyPress from None: t=97.01207239999712, value=left, duration=0.496092100001988>
+97.7126 	INFO 	Keyboard events cleared
+97.7123 	EXP 	text_screening: autoDraw = False
+97.7123 	EXP 	text_12: autoDraw = False
+97.7123 	EXP 	text_intro: autoDraw = True
+98.6755 	EXP 	Device response: <KeyPress from None: t=98.66616189999695, value=space, duration=None>
+98.8529 	DATA 	Keypress: space
+98.8585 	INFO 	Keyboard events cleared
+98.8581 	EXP 	text_intro: autoDraw = False
+98.8581 	EXP 	horse_left_2: image = 'task/stimuli/horses/purple.png'
+98.8581 	EXP 	horse_right_2: image = 'task/stimuli/horses/green.png'
+98.8581 	EXP 	shape1_img_intro: image = 'task/stimuli/shapes/pentagon.png'
+98.8581 	EXP 	shape2_img_intro: image = 'task/stimuli/shapes/circle.png'
+98.8581 	EXP 	shape3_img_intro: image = 'task/stimuli/shapes/triangle.png'
+98.8581 	EXP 	shape4_img_intro: image = 'task/stimuli/shapes/square.png'
+98.8581 	EXP 	text_intro_2: autoDraw = True
+98.8581 	EXP 	horse_left_2: autoDraw = True
+98.8581 	EXP 	horse_right_2: autoDraw = True
+98.8581 	EXP 	shape1_img_intro: autoDraw = True
+98.8581 	EXP 	shape2_img_intro: autoDraw = True
+98.8581 	EXP 	shape3_img_intro: autoDraw = True
+98.8581 	EXP 	shape4_img_intro: autoDraw = True
+99.5419 	EXP 	Device response: <KeyPress from None: t=99.53809059999912, value=space, duration=None>
+99.7057 	DATA 	Keypress: space
+99.7130 	INFO 	Keyboard events cleared
+99.7126 	EXP 	text_intro_2: autoDraw = False
+99.7126 	EXP 	horse_left_2: autoDraw = False
+99.7126 	EXP 	horse_right_2: autoDraw = False
+99.7126 	EXP 	shape1_img_intro: autoDraw = False
+99.7126 	EXP 	shape2_img_intro: autoDraw = False
+99.7126 	EXP 	shape3_img_intro: autoDraw = False
+99.7126 	EXP 	shape4_img_intro: autoDraw = False
+99.7126 	EXP 	horse_left_15: image = 'task/stimuli/horses/purple.png'
+99.7126 	EXP 	text_intro_14: height = np.float64(0.04)
+99.7126 	EXP 	text_intro_14: height = np.float64(0.04)
+99.7126 	EXP 	text_intro_14: height = np.float64(0.04)
+99.7126 	EXP 	text_intro_14: text = 'The square card is a strong indicator that the purple horse is going to win. The triangle card is also an indicator that the purple horse is going to win, but is not as strong of an indicator as the square card. Press the space key to continue.'
+99.7126 	EXP 	horse_right_16: image = 'task/stimuli/horses/green.png'
+99.7126 	EXP 	shape3_img_intro_new: image = 'task/stimuli/shapes/triangle.png'
+99.7126 	EXP 	shape4_img_intro_new: image = 'task/stimuli/shapes/square.png'
+99.7126 	EXP 	horse_left_15: autoDraw = True
+99.7126 	EXP 	text_intro_14: autoDraw = True
+99.7126 	EXP 	horse_right_16: autoDraw = True
+99.7126 	EXP 	shape3_img_intro_new: autoDraw = True
+99.7126 	EXP 	shape4_img_intro_new: autoDraw = True
+100.9255 	EXP 	Device response: <KeyPress from None: t=100.91730539999844, value=space, duration=None>
+101.0922 	DATA 	Keypress: space
+101.1017 	INFO 	Keyboard events cleared
+101.1013 	EXP 	horse_left_15: autoDraw = False
+101.1013 	EXP 	text_intro_14: autoDraw = False
+101.1013 	EXP 	horse_right_16: autoDraw = False
+101.1013 	EXP 	shape3_img_intro_new: autoDraw = False
+101.1013 	EXP 	shape4_img_intro_new: autoDraw = False
+101.1013 	EXP 	horse_right_15: image = 'task/stimuli/horses/green.png'
+101.1013 	EXP 	text_intro_15: height = np.float64(0.04)
+101.1013 	EXP 	text_intro_15: height = np.float64(0.04)
+101.1013 	EXP 	text_intro_15: height = np.float64(0.04)
+101.1013 	EXP 	text_intro_15: text = 'The pentagon card is a strong indicator that the green horse is going to win. The circle card is also an indicator that the green horse is going to win, but is not as strong of an indicator as the pentagon card. Press the space key to continue.'
+101.1013 	EXP 	horse_left_16: image = 'task/stimuli/horses/purple.png'
+101.1013 	EXP 	shape1_img_intro_new: image = 'task/stimuli/shapes/pentagon.png'
+101.1013 	EXP 	shape2_img_intro_new: image = 'task/stimuli/shapes/circle.png'
+101.1013 	EXP 	horse_right_15: autoDraw = True
+101.1013 	EXP 	text_intro_15: autoDraw = True
+101.1013 	EXP 	horse_left_16: autoDraw = True
+101.1013 	EXP 	shape1_img_intro_new: autoDraw = True
+101.1013 	EXP 	shape2_img_intro_new: autoDraw = True
+101.9255 	EXP 	Device response: <KeyPress from None: t=101.92444129999785, value=space, duration=None>
+102.0956 	DATA 	Keypress: space
+102.1017 	INFO 	Keyboard events cleared
+102.1014 	EXP 	horse_right_15: autoDraw = False
+102.1014 	EXP 	text_intro_15: autoDraw = False
+102.1014 	EXP 	horse_left_16: autoDraw = False
+102.1014 	EXP 	shape1_img_intro_new: autoDraw = False
+102.1014 	EXP 	shape2_img_intro_new: autoDraw = False
+102.1014 	EXP 	horse_left_10: image = 'task/stimuli/horses/purple.png'
+102.1014 	EXP 	horse_right_10: image = 'task/stimuli/horses/green.png'
+102.1014 	EXP 	shape1_img_demo: image = 'task/stimuli/shapes/circle.png'
+102.1014 	EXP 	shape2_img_demo: image = 'task/stimuli/shapes/triangle.png'
+102.1014 	EXP 	shape3_img_demo: image = 'task/stimuli/shapes/pentagon.png'
+102.1014 	EXP 	shape4_img_demo: image = 'task/stimuli/shapes/pentagon.png'
+102.1014 	EXP 	shape5_img_demo: image = 'task/stimuli/shapes/circle.png'
+102.1014 	EXP 	text_intro_5: autoDraw = True
+102.1014 	EXP 	horse_left_10: autoDraw = True
+102.1014 	EXP 	horse_right_10: autoDraw = True
+102.1014 	EXP 	shape1_img_demo: autoDraw = True
+102.1014 	EXP 	shape2_img_demo: autoDraw = True
+102.1014 	EXP 	shape3_img_demo: autoDraw = True
+102.1014 	EXP 	shape4_img_demo: autoDraw = True
+102.1014 	EXP 	shape5_img_demo: autoDraw = True
+102.1014 	EXP 	text_intro_7: autoDraw = True
+102.2085 	EXP 	Device response: <KeyPress from None: t=102.20590169999923, value=space, duration=None>
+102.2095 	DATA 	Keypress: space
+102.3229 	EXP 	Device response: <KeyPress from None: t=98.66616189999695, value=space, duration=3.649058300001343>
+103.2039 	EXP 	Device response: <KeyPress from None: t=103.19519059999948, value=left, duration=None>
+103.4149 	DATA 	Keypress: left
+103.4231 	INFO 	Keyboard events cleared
+103.4227 	EXP 	text_intro_5: autoDraw = False
+103.4227 	EXP 	horse_left_10: autoDraw = False
+103.4227 	EXP 	horse_right_10: autoDraw = False
+103.4227 	EXP 	shape1_img_demo: autoDraw = False
+103.4227 	EXP 	shape2_img_demo: autoDraw = False
+103.4227 	EXP 	shape3_img_demo: autoDraw = False
+103.4227 	EXP 	shape4_img_demo: autoDraw = False
+103.4227 	EXP 	shape5_img_demo: autoDraw = False
+103.4227 	EXP 	text_intro_7: autoDraw = False
+103.4227 	EXP 	horse_left_11: image = 'task/stimuli/horses/purple.png'
+103.4227 	EXP 	shape1_img_demo_2: image = 'task/stimuli/shapes/circle.png'
+103.4227 	EXP 	shape2_img_demo_2: image = 'task/stimuli/shapes/triangle.png'
+103.4227 	EXP 	shape3_img_demo_2: image = 'task/stimuli/shapes/pentagon.png'
+103.4227 	EXP 	shape4_img_demo_2: image = 'task/stimuli/shapes/pentagon.png'
+103.4227 	EXP 	shape5_img_demo_2: image = 'task/stimuli/shapes/circle.png'
+103.4227 	EXP 	horse_left_11: autoDraw = True
+103.4227 	EXP 	horse_right_11: autoDraw = True
+103.4227 	EXP 	shape1_img_demo_2: autoDraw = True
+103.4227 	EXP 	shape2_img_demo_2: autoDraw = True
+103.4227 	EXP 	shape3_img_demo_2: autoDraw = True
+103.4227 	EXP 	shape4_img_demo_2: autoDraw = True
+103.4227 	EXP 	shape5_img_demo_2: autoDraw = True
+103.4227 	EXP 	response_indicator_5: autoDraw = True
+103.4227 	EXP 	text_intro_6: autoDraw = True
+103.4227 	EXP 	text_intro_13: autoDraw = True
+104.3361 	DATA 	Keypress: space
+106.2461 	DATA 	Keypress: space
+107.2397 	DATA 	Keypress: space
+108.3183 	DATA 	Mouse: Left button down, pos=(400,318)
+108.4712 	DATA 	Mouse:  Left button up, pos=(400,318)
+109.3851 	DATA 	Keypress: left
+109.8420 	DATA 	Keypress: space
+110.1493 	EXP 	Device response: <KeyPress from None: t=110.14484599999923, value=space, duration=None>
+110.3470 	DATA 	Keypress: space
+110.3518 	INFO 	Keyboard events cleared
+110.3514 	EXP 	horse_left_11: autoDraw = False
+110.3514 	EXP 	horse_right_11: autoDraw = False
+110.3514 	EXP 	shape1_img_demo_2: autoDraw = False
+110.3514 	EXP 	shape2_img_demo_2: autoDraw = False
+110.3514 	EXP 	shape3_img_demo_2: autoDraw = False
+110.3514 	EXP 	shape4_img_demo_2: autoDraw = False
+110.3514 	EXP 	shape5_img_demo_2: autoDraw = False
+110.3514 	EXP 	response_indicator_5: autoDraw = False
+110.3514 	EXP 	text_intro_6: autoDraw = False
+110.3514 	EXP 	text_intro_13: autoDraw = False
+110.3514 	EXP 	horse_left_40: image = 'task/stimuli/horses/purple.png'
+110.3514 	EXP 	horse_right_40: image = 'task/stimuli/horses/green.png'
+110.3514 	EXP 	shape1_img_demo_10: image = 'task/stimuli/shapes/circle.png'
+110.3514 	EXP 	shape2_img_demo_10: image = 'task/stimuli/shapes/triangle.png'
+110.3514 	EXP 	shape3_img_demo_10: image = 'task/stimuli/shapes/pentagon.png'
+110.3514 	EXP 	shape4_img_demo_10: image = 'task/stimuli/shapes/pentagon.png'
+110.3514 	EXP 	shape5_img_demo_10: image = 'task/stimuli/shapes/circle.png'
+110.3514 	EXP 	text_intro_12: height = np.float64(0.04)
+110.3514 	EXP 	text_intro_12: height = np.float64(0.04)
+110.3514 	EXP 	text_intro_12: height = np.float64(0.04)
+110.3514 	EXP 	text_intro_12: text = 'For example, this set of cards provides a lot of evidence that the green horse will win. More often than not, the green horse will win when you see these cards.'
+110.3514 	EXP 	horse_left_40: autoDraw = True
+110.3514 	EXP 	horse_right_40: autoDraw = True
+110.3514 	EXP 	shape1_img_demo_10: autoDraw = True
+110.3514 	EXP 	shape2_img_demo_10: autoDraw = True
+110.3514 	EXP 	shape3_img_demo_10: autoDraw = True
+110.3514 	EXP 	shape4_img_demo_10: autoDraw = True
+110.3514 	EXP 	shape5_img_demo_10: autoDraw = True
+110.3514 	EXP 	text_intro_12: autoDraw = True
+110.3514 	EXP 	text_intro_24: autoDraw = True
+110.3514 	EXP 	response_indicator_19: autoDraw = True
+110.9542 	EXP 	Device response: <KeyPress from None: t=110.94328419999874, value=right, duration=None>
+110.9564 	DATA 	Keypress: right
+111.0373 	EXP 	Device response: <KeyPress from None: t=97.20938499999829, value=left, duration=13.825035000001662>
+111.1201 	EXP 	Device response: <KeyPress from None: t=111.10939739999958, value=right, duration=None>
+111.1223 	DATA 	Keypress: right
+111.2344 	EXP 	Device response: <KeyPress from None: t=97.43617559999984, value=left, duration=13.787772699997731>
+111.4209 	DATA 	Keypress: right
+111.6837 	EXP 	Device response: <KeyPress from None: t=111.68103239999982, value=left, duration=None>
+111.6860 	DATA 	Keypress: left
+111.7531 	EXP 	Device response: <KeyPress from None: t=103.19519059999948, value=left, duration=8.549215600000025>
+111.7666 	EXP 	Device response: <KeyPress from None: t=111.76340499999787, value=right, duration=None>
+111.7683 	DATA 	Keypress: right
+111.7792 	EXP 	Device response: <KeyPress from None: t=111.77437149999969, value=up, duration=None>
+111.7813 	DATA 	Keypress: up
+111.8497 	EXP 	Device response: <KeyPress from None: t=110.94328419999874, value=right, duration=0.8943784000002779>
+111.9317 	EXP 	Device response: <KeyPress from None: t=111.10939739999958, value=right, duration=0.8135910999990301>
+112.5742 	DATA 	Mouse: Left button down, pos=(461,159)
+112.6596 	DATA 	Mouse:  Left button up, pos=(461,159)
+112.7682 	DATA 	Mouse: Left button down, pos=(461,159)
+112.8508 	DATA 	Mouse:  Left button up, pos=(461,159)
+112.9629 	DATA 	Mouse: Left button down, pos=(461,159)
+113.0875 	DATA 	Mouse:  Left button up, pos=(461,159)
+127.6245 	DEBUG 	Saving data for test ExperimentHandler
+127.6259 	INFO 	saved data to C:\Users\qiuta\Documents\Kable Lab\ValueIB\psychopy\data\pilot_test_2026-03-08_07h33.43.383.psydat
+127.6334 	INFO 	saved data to 'C:\\Users\\qiuta\\Documents\\Kable Lab\\ValueIB\\psychopy\\data\\pilot_test_2026-03-08_07h33.43.383.csv'
