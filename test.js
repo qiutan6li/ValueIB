@@ -27,6 +27,8 @@ var risk_gamble = [];
 var risk_certain_left = [];
 var risk_opac = 0;
 var x_pos_risk_response = 0;
+var left_distr;
+var right_distr;
 // Run 'Before Experiment' code from assignment
 var _pj;
 
@@ -641,8 +643,8 @@ async function experimentInit() {
   const reverse_dict = Object
     .fromEntries(reverse_arr);
     
-  const left_distr = reverse_dict["left"];
-  const right_distr = reverse_dict["right"];
+  left_distr = reverse_dict["left"];
+  right_distr = reverse_dict["right"];
   
   psychoJS.experiment.addData("left_distr", left_distr);
   psychoJS.experiment.addData("right_distr", right_distr);
