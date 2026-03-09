@@ -3192,6 +3192,53 @@ function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
       testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snapshot));
     }
     
+    // Add a repeat-check at the end of the loop's own scheduler.
+    // If there are missed trials, it re-adds the trial routines to this same scheduler
+    // and re-queues itself -- no flowScheduler manipulation needed.
+    function scheduleRepeatIfNeeded() {
+      return async function() {
+        myCount = myCount + 1;
+        psychoJS.experiment.addData('repeatRows_at_check', repeatRows.slice());
+        if (repeatRows.length > 0 && myCount <= 3) {
+          repeatIndices = repeatRows.slice();
+          repeatRows = [];
+          
+          // Build a new TrialHandler for just the missed rows
+          psychoJS.experiment.removeLoop(testing_trials);
+          testing_trials = new TrialHandler({
+            psychoJS: psychoJS,
+            nReps: 1, method: TrialHandler.Method.RANDOM,
+            extraInfo: expInfo, originPath: undefined,
+            trialList: TrialHandler.importConditions(psychoJS.serverManager, ("task/trial-sequences/" + test_path), repeatIndices),
+            seed: undefined, name: 'testing_trials'
+          });
+          psychoJS.experiment.addLoop(testing_trials);
+          currentLoop = testing_trials;
+          
+          // Schedule the repeat trials into the same scheduler
+          for (const thisTesting_trial of testing_trials) {
+            const snap = testing_trials.getSnapshot();
+            testing_trialsLoopScheduler.add(importConditions(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trial_responseRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trial_responseRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trial_responseRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snap));
+          }
+          
+          // Re-queue this check so it runs again after the repeat trials
+          testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+        }
+        return Scheduler.Event.NEXT;
+      };
+    }
+    testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+    
     return Scheduler.Event.NEXT;
   }
 }
@@ -3205,22 +3252,6 @@ async function testing_trialsLoopEnd() {
     currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
   else
     currentLoop = psychoJS.experiment;  // so we use addData from the experiment
-
-  // --- Repeat missed (timed-out) trials ---
-  myCount = myCount + 1;
-  psychoJS.experiment.addData('repeatRows_at_end', repeatRows.slice());
-  if (repeatRows.length > 0 && myCount <= 3) {
-    repeatIndices = repeatRows.slice();
-    repeatRows = [];
-    // Insert repeat loop BEFORE the End routine by prepending to the scheduler queue
-    const repeatLoopScheduler = new Scheduler(psychoJS);
-    // unshift inserts in order: [begin, scheduler, loopEnd] will run as begin→scheduler→loopEnd
-    flowScheduler._taskList.unshift(
-      testing_trialsLoopBegin(repeatLoopScheduler),
-      repeatLoopScheduler,
-      testing_trialsLoopEnd
-    );
-  }
 
   return Scheduler.Event.NEXT;
 }
