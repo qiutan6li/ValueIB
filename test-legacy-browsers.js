@@ -3221,6 +3221,9 @@ function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
             testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snap));
             testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
             testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEnd(snap));
             testing_trialsLoopScheduler.add(testing_trial_responseRoutineBegin(snap));
             testing_trialsLoopScheduler.add(testing_trial_responseRoutineEachFrame());
             testing_trialsLoopScheduler.add(testing_trial_responseRoutineEnd(snap));
@@ -8402,7 +8405,7 @@ function pretesting_feedbackRoutineBegin(snapshot) {
     text_feedback_test_5.setText(msg);
     NumTrialRemaining_testfeedback_6.setText((("You are on " + num_completed.toString()) + " of 10 training trials"));
     medal_7.setOpacity(opac);
-    medal_7.setPos([x_pos_medal_test, (- 0.42)]);
+    medal_7.setPos([x_pos_medal_test, (- 0.36)]);
     response_indicator_23.setOpacity(opac);
     response_indicator_23.setPos([x_pos_response_test, (- 0.2)]);
     horse_left_47.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
@@ -9164,21 +9167,21 @@ function testing_trial_maskRoutineBegin(snapshot) {
     testing_trial_maskClock.reset(routineTimer.getTime());
     routineTimer.add(0.500000);
     testing_trial_maskMaxDurationReached = false;
-    shape1_img_test.setPos([place1[0], place1[1]]); shape1_img_test.setSize([size[0], size[1]]); shape1_img_test.setImage('task/stimuli/shapes/star.png');
-    shape2_img_test.setPos([place2[0], place2[1]]); shape2_img_test.setSize([size[0], size[1]]); shape2_img_test.setImage('task/stimuli/shapes/star.png');
-    shape3_img_test.setPos([place3[0], place3[1]]); shape3_img_test.setSize([size[0], size[1]]); shape3_img_test.setImage('task/stimuli/shapes/star.png');
-    shape4_img_test.setPos([place4[0], place4[1]]); shape4_img_test.setSize([size[0], size[1]]); shape4_img_test.setImage('task/stimuli/shapes/star.png');
-    shape5_img_test.setPos([place5[0], place5[1]]); shape5_img_test.setSize([size[0], size[1]]); shape5_img_test.setImage('task/stimuli/shapes/star.png');
-    horse_left_7.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right_7.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
-    NumTrialRemaining_test.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+    shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png');
+    shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png');
+    shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png');
+    shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png');
+    shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png');
+    horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
+    horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     key_resp_testing.keys = undefined; key_resp_testing.rt = undefined; _key_resp_testing_allKeys = [];
     testing_trial_maskMaxDuration = 0.5;
     testing_trial_maskComponents = [];
-    testing_trial_maskComponents.push(shape1_img_test); testing_trial_maskComponents.push(shape2_img_test);
-    testing_trial_maskComponents.push(shape3_img_test); testing_trial_maskComponents.push(shape4_img_test);
-    testing_trial_maskComponents.push(shape5_img_test); testing_trial_maskComponents.push(NumTrialRemaining_test);
-    testing_trial_maskComponents.push(horse_left_7); testing_trial_maskComponents.push(horse_right_7);
+    testing_trial_maskComponents.push(shape1_img_test_2); testing_trial_maskComponents.push(shape2_img_test_2);
+    testing_trial_maskComponents.push(shape3_img_test_2); testing_trial_maskComponents.push(shape4_img_test_2);
+    testing_trial_maskComponents.push(shape5_img_test_2); testing_trial_maskComponents.push(NumTrialRemaining_test_2);
+    testing_trial_maskComponents.push(horse_left_8); testing_trial_maskComponents.push(horse_right_8);
     testing_trial_maskComponents.push(key_resp_testing); testing_trial_maskComponents.push(text_intro1111);
     for (const thisComponent of testing_trial_maskComponents)
       if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
@@ -9191,8 +9194,8 @@ function testing_trial_maskRoutineEachFrame() {
     t = testing_trial_maskClock.getTime(); frameN = frameN + 1;
     if (t > testing_trial_maskMaxDuration) { testing_trial_maskMaxDurationReached = true; continueRoutine = false; }
     var maskFrameRemains = 0.0 + 0.5 - psychoJS.window.monitorFramePeriod * 0.75;
-    for (const img of [shape1_img_test, shape2_img_test, shape3_img_test, shape4_img_test, shape5_img_test,
-                       NumTrialRemaining_test, horse_left_7, horse_right_7, text_intro1111]) {
+    for (const img of [shape1_img_test_2, shape2_img_test_2, shape3_img_test_2, shape4_img_test_2, shape5_img_test_2,
+                       NumTrialRemaining_test_2, horse_left_8, horse_right_8, text_intro1111]) {
       if (t >= 0.0 && img.status === PsychoJS.Status.NOT_STARTED) {
         img.tStart = t; img.frameNStart = frameN; img.setAutoDraw(true);
       }
@@ -9284,6 +9287,8 @@ function testing_trial_responseRoutineBegin(snapshot) {
       testing_trial_responseClock.reset(routineTimer.getTime());
       routineTimer.add(0.100000);
       testing_trial_responseMaxDurationReached = false;
+      // Skip this routine entirely for elapsed trials (no response was made)
+      if (!key_resp_testing.keys) { continueRoutine = false; return Scheduler.Event.NEXT; }
       // update component parameters for each repeat
       shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png');
       shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png');
@@ -9654,6 +9659,8 @@ function testing_feedbackRoutineBegin(snapshot) {
       testing_feedbackMaxDurationReached = false;
       // update component parameters for each repeat
       // Run 'Begin Routine' code from code_test_feedback
+      yes_money_opac = 0;
+      no_money_opac = 0;
       if (key_resp_testing.keys) {
           num_completed = (num_completed + 1);
           testing_feedbackMaxDuration = null;
