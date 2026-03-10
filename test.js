@@ -9258,7 +9258,7 @@ function testing_trial_maskRoutineEnd(snapshot) {
 
 var testing_trial_responseMaxDurationReached;
 var testing_trial_responseMaxDuration;
-var testing_trial_responseComponents;
+var testing_trial_responseComponents = [];
 function testing_trial_responseRoutineBegin(snapshot) {
     return async function () {
       TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -9273,7 +9273,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
       routineTimer.add(0.100000);
       testing_trial_responseMaxDurationReached = false;
       // Skip this routine entirely for elapsed trials (no response was made)
-      if (!key_resp_testing.keys) { continueRoutine = false; return Scheduler.Event.NEXT; }
+      if (!key_resp_testing.keys) { continueRoutine = false; testing_trial_responseComponents = []; return Scheduler.Event.NEXT; }
       // update component parameters for each repeat
       shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png');
       shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png');
@@ -9580,7 +9580,7 @@ function testing_trial_responseRoutineEachFrame() {
       }
       
       continueRoutine = false;  // reverts to True if at least one component still running
-      for (const thisComponent of testing_trial_responseComponents)
+      for (const thisComponent of (testing_trial_responseComponents || []))
         if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
           continueRoutine = true;
           break;
@@ -9599,7 +9599,7 @@ function testing_trial_responseRoutineEachFrame() {
 function testing_trial_responseRoutineEnd(snapshot) {
     return async function () {
       //--- Ending Routine 'testing_trial_response' ---
-      for (const thisComponent of testing_trial_responseComponents) {
+      for (const thisComponent of (testing_trial_responseComponents || [])) {
         if (typeof thisComponent.setAutoDraw === 'function') {
           thisComponent.setAutoDraw(false);
         }
