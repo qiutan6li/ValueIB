@@ -9314,6 +9314,8 @@ function testing_trial_responseRoutineBegin(snapshot) {
 function testing_trial_responseRoutineEachFrame() {
     return async function () {
       //--- Loop for each frame of Routine 'testing_trial_response' ---
+      // If routine was skipped (elapsed), bail immediately - do not draw anything
+      if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
       // get current time
       t = testing_trial_responseClock.getTime();
       frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
