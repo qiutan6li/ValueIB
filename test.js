@@ -487,6 +487,7 @@ var transition_msgClock;
 var text_transition;
 var key_resp_18;
 var testing_trialClock;
+var testing_trial_maskClock;
 var shape1_img_test;
 var shape2_img_test;
 var shape3_img_test;
@@ -9141,7 +9142,6 @@ function testing_trialRoutineEnd(snapshot) {
   
   
 
-var testing_trial_maskClock_ref;
 function testing_trial_maskRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot);
