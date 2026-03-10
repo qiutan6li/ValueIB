@@ -409,6 +409,7 @@ var repeatRows;
 var repeatIndices;
 var myCount;
 var msg;
+var trialFlipped;
 var training_trialClock;
 var text_intro_42;
 var key_resp_train;
@@ -1986,7 +1987,7 @@ async function experimentInit() {
   text_tra = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_tra',
-    text: 'You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nPress space to continue.',
+    text: 'You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nIn the real task, one of the trials will be randomly picked, and your choice on that trial determines the bonus you will be paid. But right now in these final training trials, your choices do not affect your bonus.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
@@ -2363,7 +2364,7 @@ async function experimentInit() {
   text_transition = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_transition',
-    text: 'Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
+    text: 'Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
@@ -6868,7 +6869,7 @@ function training_trial_responseRoutineBegin(snapshot) {
     shape5_img_train_2.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
     NumTrialRemaining_train_2.setText((((("You are on " + (trials.thisN + 1).toString()) + " of ") + trials.trialList.length.toString()) + " training trials"));
     response_indicator.setOpacity(opac);
-    response_indicator.setPos([x_pos_response, (- 0.2)]);
+    response_indicator.setPos([x_pos_response, (- 0.1)]);
     psychoJS.experiment.addData('training_trial_response.started', globalClock.getTime());
     training_trial_responseMaxDuration = null
     // keep track of which components have finished
@@ -7247,7 +7248,7 @@ function training_feedback_2RoutineBegin(snapshot) {
     NumTrialRemaining_trainfeedback_2.setText((((("You are on " + (trials.thisN + 1).toString()) + " of ") + trials.trialList.length.toString()) + " training trials"));
     medal_3.setPos([x_pos_medal, (- 0.3)]);
     response_indicator_8.setOpacity(opac);
-    response_indicator_8.setPos([x_pos_response, (- 0.2)]);
+    response_indicator_8.setPos([x_pos_response, (- 0.1)]);
     psychoJS.experiment.addData('training_feedback_2.started', globalClock.getTime());
     training_feedback_2MaxDuration = null
     // keep track of which components have finished
@@ -8788,7 +8789,7 @@ function testing_trialRoutineBegin(snapshot) {
     // keep track of whether this Routine was forcibly ended
     routineForceEnded = false;
     testing_trialClock.reset(routineTimer.getTime());
-    routineTimer.add(3.000000);
+    routineTimer.add(2.000000);
     testing_trialMaxDurationReached = false;
     // update component parameters for each repeat
     shape1_img_test.setPos([place1[0], place1[1]]);
@@ -8824,7 +8825,8 @@ function testing_trialRoutineBegin(snapshot) {
     key_resp_testing.rt = undefined;
     _key_resp_testing_allKeys = [];
     psychoJS.experiment.addData('testing_trial.started', globalClock.getTime());
-    testing_trialMaxDuration = 3
+    testing_trialMaxDuration = 2
+    trialFlipped = false;
     // keep track of which components have finished
     testing_trialComponents = [];
     testing_trialComponents.push(shape1_img_test);
@@ -8873,7 +8875,7 @@ function testing_trialRoutineEachFrame() {
     if (shape1_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape1_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       shape1_img_test.tStop = t;  // not accounting for scr refresh
@@ -8898,7 +8900,7 @@ function testing_trialRoutineEachFrame() {
     if (shape2_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape2_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       shape2_img_test.tStop = t;  // not accounting for scr refresh
@@ -8923,7 +8925,7 @@ function testing_trialRoutineEachFrame() {
     if (shape3_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape3_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       shape3_img_test.tStop = t;  // not accounting for scr refresh
@@ -8948,7 +8950,7 @@ function testing_trialRoutineEachFrame() {
     if (shape4_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape4_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       shape4_img_test.tStop = t;  // not accounting for scr refresh
@@ -8973,7 +8975,7 @@ function testing_trialRoutineEachFrame() {
     if (shape5_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape5_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       shape5_img_test.tStop = t;  // not accounting for scr refresh
@@ -8981,6 +8983,16 @@ function testing_trialRoutineEachFrame() {
       // update status
       shape5_img_test.status = PsychoJS.Status.FINISHED;
       shape5_img_test.setAutoDraw(false);
+    }
+    
+    // Flip shapes to star.png at t >= 1.5
+    if (t >= 1.5 && !trialFlipped) {
+      trialFlipped = true;
+      shape1_img_test.setImage('task/stimuli/shapes/star.png');
+      shape2_img_test.setImage('task/stimuli/shapes/star.png');
+      shape3_img_test.setImage('task/stimuli/shapes/star.png');
+      shape4_img_test.setImage('task/stimuli/shapes/star.png');
+      shape5_img_test.setImage('task/stimuli/shapes/star.png');
     }
     
     
@@ -8998,7 +9010,7 @@ function testing_trialRoutineEachFrame() {
     if (NumTrialRemaining_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (NumTrialRemaining_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       NumTrialRemaining_test.tStop = t;  // not accounting for scr refresh
@@ -9023,7 +9035,7 @@ function testing_trialRoutineEachFrame() {
     if (horse_left_7.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_left_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       horse_left_7.tStop = t;  // not accounting for scr refresh
@@ -9048,7 +9060,7 @@ function testing_trialRoutineEachFrame() {
     if (horse_right_7.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_right_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       horse_right_7.tStop = t;  // not accounting for scr refresh
@@ -9070,14 +9082,14 @@ function testing_trialRoutineEachFrame() {
       psychoJS.window.callOnFlip(function() { key_resp_testing.start(); }); // start on screen flip
       psychoJS.window.callOnFlip(function() { key_resp_testing.clearEvents(); });
     }
-    frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (key_resp_testing.status === PsychoJS.Status.STARTED && t >= frameRemains) {
       // keep track of stop time/frame for later
       key_resp_testing.tStop = t;  // not accounting for scr refresh
       key_resp_testing.frameNStop = frameN;  // exact frame index
       // update status
       key_resp_testing.status = PsychoJS.Status.FINISHED;
-      frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+      frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
       if (key_resp_testing.status === PsychoJS.Status.STARTED && t >= frameRemains) {
         // keep track of stop time/frame for later
         key_resp_testing.tStop = t;  // not accounting for scr refresh
@@ -9126,7 +9138,7 @@ function testing_trialRoutineEachFrame() {
       if (text_intro1111.status === PsychoJS.Status.STARTED) {
       }
       
-      frameRemains = 0.0 + 3 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+      frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
       if (text_intro1111.status === PsychoJS.Status.STARTED && t >= frameRemains) {
         // keep track of stop time/frame for later
         text_intro1111.tStop = t;  // not accounting for scr refresh
@@ -9218,7 +9230,7 @@ function testing_trialRoutineEnd(snapshot) {
           routineTimer.reset();} else if (testing_trialMaxDurationReached) {
           testing_trialClock.add(testing_trialMaxDuration);
       } else {
-          testing_trialClock.add(3.000000);
+          testing_trialClock.add(2.000000);
       }
       // Routines running outside a loop should always advance the datafile row
       if (currentLoop === psychoJS.experiment) {
@@ -9637,6 +9649,7 @@ function testing_feedbackRoutineBegin(snapshot) {
       // Run 'Begin Routine' code from code_test_feedback
       if (key_resp_testing.keys) {
           num_completed = (num_completed + 1);
+          testing_feedbackMaxDuration = null;
           if (key_resp_testing.corr) {
               msg = "Correct";
               opac = 1;
@@ -9649,9 +9662,12 @@ function testing_feedbackRoutineBegin(snapshot) {
               counter = Math.max((counter - 1), 0);
               no_money_opac = 1;
           }
+          textintro1.setText('Press space to proceed to the next trial.');
       } else {
           msg = "Elapsed";
           opac = 0;
+          testing_feedbackMaxDuration = null;
+          textintro1.setText('Elapsed - press space to continue');
       }
       
       NumTrialRemaining_testfeedback.setText((((("You are on " + num_completed.toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
