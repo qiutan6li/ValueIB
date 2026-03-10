@@ -8842,6 +8842,12 @@ function testing_trialRoutineBegin(snapshot) {
     horse_right_7.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     psychoJS.experiment.addData('testing_trial.started', globalClock.getTime());
     testing_trialMaxDuration = 1.5;
+    // Reset _2 objects from previous mask to prevent bleed-through
+    for (const _obj of [shape1_img_test_2, shape2_img_test_2, shape3_img_test_2, shape4_img_test_2, shape5_img_test_2,
+                        horse_left_8, horse_right_8, NumTrialRemaining_test_2]) {
+      _obj.setAutoDraw(false);
+      _obj.status = PsychoJS.Status.NOT_STARTED;
+    }
     // keep track of which components have finished
     testing_trialComponents = [];
     testing_trialComponents.push(shape1_img_test);
