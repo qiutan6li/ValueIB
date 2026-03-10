@@ -8390,7 +8390,7 @@ function pretesting_feedbackRoutineBegin(snapshot) {
     text_feedback_test_5.setText(msg);
     NumTrialRemaining_testfeedback_6.setText((("You are on " + num_completed.toString()) + " of 10 training trials"));
     medal_7.setOpacity(opac);
-    medal_7.setPos([x_pos_medal_test, (- 0.3)]);
+    medal_7.setPos([x_pos_medal_test, (- 0.42)]);
     response_indicator_23.setOpacity(opac);
     response_indicator_23.setPos([x_pos_response_test, (- 0.2)]);
     horse_left_47.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
@@ -9217,8 +9217,10 @@ function testing_trial_maskRoutineEachFrame() {
 
 function testing_trial_maskRoutineEnd(snapshot) {
   return async function () {
-    for (const thisComponent of testing_trial_maskComponents)
+    for (const thisComponent of testing_trial_maskComponents) {
       if (typeof thisComponent.setAutoDraw === 'function') thisComponent.setAutoDraw(false);
+      if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    }
     // Set response indicator and opac
     if (key_resp_testing.keys === 'left') { x_pos_response_test = (- 0.6); opac = 1; }
     else if (key_resp_testing.keys === 'right') { x_pos_response_test = 0.6; opac = 1; }
