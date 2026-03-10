@@ -9287,8 +9287,6 @@ function testing_trial_responseRoutineBegin(snapshot) {
       testing_trial_responseClock.reset(routineTimer.getTime());
       routineTimer.add(0.100000);
       testing_trial_responseMaxDurationReached = false;
-      // Skip this routine entirely for elapsed trials (no response was made)
-      if (!key_resp_testing.keys) { continueRoutine = false; testing_trial_responseComponents = []; return Scheduler.Event.NEXT; }
       // update component parameters for each repeat
       shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png');
       shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png');
@@ -9330,8 +9328,6 @@ function testing_trial_responseRoutineBegin(snapshot) {
 function testing_trial_responseRoutineEachFrame() {
     return async function () {
       //--- Loop for each frame of Routine 'testing_trial_response' ---
-      // If routine was skipped (elapsed), bail immediately - do not draw anything
-      if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
       // get current time
       t = testing_trial_responseClock.getTime();
       frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
