@@ -3788,8 +3788,8 @@ function screen_outRoutineEnd(snapshot) {
     psychoJS.experiment.addData('screen_out.stopped', globalClock.getTime());
     // Run 'End Routine' code from code_12
     if (!passed_screening) {
-        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV');
-        psychoJS.quit();
+        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV', '');
+        psychoJS.quit({message: 'You do not meet the eligibility criteria. You will be redirected shortly.', isCompleted: true, showOK: false});
     }
     if (routineForceEnded) {
         routineTimer.reset();} else if (screen_outMaxDurationReached) {
