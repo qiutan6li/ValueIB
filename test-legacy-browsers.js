@@ -8897,12 +8897,10 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape1_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      shape1_img_test.tStop = t;  // not accounting for scr refresh
-      shape1_img_test.frameNStop = frameN;  // exact frame index
-      // update status
+      shape1_img_test.tStop = t;
+      shape1_img_test.frameNStop = frameN;
+      shape1_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
       shape1_img_test.status = PsychoJS.Status.FINISHED;
-      shape1_img_test.setAutoDraw(false);
     }
     
     
@@ -8922,12 +8920,10 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape2_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      shape2_img_test.tStop = t;  // not accounting for scr refresh
-      shape2_img_test.frameNStop = frameN;  // exact frame index
-      // update status
+      shape2_img_test.tStop = t;
+      shape2_img_test.frameNStop = frameN;
+      shape2_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
       shape2_img_test.status = PsychoJS.Status.FINISHED;
-      shape2_img_test.setAutoDraw(false);
     }
     
     
@@ -8947,12 +8943,10 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape3_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      shape3_img_test.tStop = t;  // not accounting for scr refresh
-      shape3_img_test.frameNStop = frameN;  // exact frame index
-      // update status
+      shape3_img_test.tStop = t;
+      shape3_img_test.frameNStop = frameN;
+      shape3_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
       shape3_img_test.status = PsychoJS.Status.FINISHED;
-      shape3_img_test.setAutoDraw(false);
     }
     
     
@@ -8972,12 +8966,10 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape4_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      shape4_img_test.tStop = t;  // not accounting for scr refresh
-      shape4_img_test.frameNStop = frameN;  // exact frame index
-      // update status
+      shape4_img_test.tStop = t;
+      shape4_img_test.frameNStop = frameN;
+      shape4_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
       shape4_img_test.status = PsychoJS.Status.FINISHED;
-      shape4_img_test.setAutoDraw(false);
     }
     
     
@@ -8997,12 +8989,10 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape5_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      shape5_img_test.tStop = t;  // not accounting for scr refresh
-      shape5_img_test.frameNStop = frameN;  // exact frame index
-      // update status
+      shape5_img_test.tStop = t;
+      shape5_img_test.frameNStop = frameN;
+      shape5_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
       shape5_img_test.status = PsychoJS.Status.FINISHED;
-      shape5_img_test.setAutoDraw(false);
     }
     
 
@@ -9023,12 +9013,9 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (NumTrialRemaining_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      NumTrialRemaining_test.tStop = t;  // not accounting for scr refresh
-      NumTrialRemaining_test.frameNStop = frameN;  // exact frame index
-      // update status
-      NumTrialRemaining_test.status = PsychoJS.Status.FINISHED;
-      NumTrialRemaining_test.setAutoDraw(false);
+      NumTrialRemaining_test.tStop = t;
+      NumTrialRemaining_test.frameNStop = frameN;
+      NumTrialRemaining_test.status = PsychoJS.Status.FINISHED; // keep drawing
     }
     
     
@@ -9048,12 +9035,9 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_left_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      horse_left_7.tStop = t;  // not accounting for scr refresh
-      horse_left_7.frameNStop = frameN;  // exact frame index
-      // update status
-      horse_left_7.status = PsychoJS.Status.FINISHED;
-      horse_left_7.setAutoDraw(false);
+      horse_left_7.tStop = t;
+      horse_left_7.frameNStop = frameN;
+      horse_left_7.status = PsychoJS.Status.FINISHED; // keep drawing
     }
     
     
@@ -9073,12 +9057,9 @@ function testing_trialRoutineEachFrame() {
     
     frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_right_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      // keep track of stop time/frame for later
-      horse_right_7.tStop = t;  // not accounting for scr refresh
-      horse_right_7.frameNStop = frameN;  // exact frame index
-      // update status
-      horse_right_7.status = PsychoJS.Status.FINISHED;
-      horse_right_7.setAutoDraw(false);
+      horse_right_7.tStop = t;
+      horse_right_7.frameNStop = frameN;
+      horse_right_7.status = PsychoJS.Status.FINISHED; // keep drawing
     }
     
     
@@ -9099,12 +9080,9 @@ function testing_trialRoutineEachFrame() {
       
       frameRemains = 0.0 + 1.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
       if (text_intro1111.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-        // keep track of stop time/frame for later
-        text_intro1111.tStop = t;  // not accounting for scr refresh
-        text_intro1111.frameNStop = frameN;  // exact frame index
-        // update status
-        text_intro1111.status = PsychoJS.Status.FINISHED;
-        text_intro1111.setAutoDraw(false);
+        text_intro1111.tStop = t;
+        text_intro1111.frameNStop = frameN;
+        text_intro1111.status = PsychoJS.Status.FINISHED; // keep drawing
       }
       
       // check for quit (typically the Esc key)
@@ -9138,12 +9116,8 @@ function testing_trialRoutineEachFrame() {
 function testing_trialRoutineEnd(snapshot) {
     return async function () {
       //--- Ending Routine 'testing_trial' ---
-      testing_trialComponents.forEach( function(thisComponent) {
-        if (typeof thisComponent.setAutoDraw === 'function') {
-          thisComponent.setAutoDraw(false);
-        }
-      });
-      psychoJS.experiment.addData('testing_trial.stopped', globalClock.getTime());
+      // Objects keep drawing continuously from EachFrame image swap — no hide/re-show needed
+            psychoJS.experiment.addData('testing_trial.stopped', globalClock.getTime());
       if (routineForceEnded) {
           routineTimer.reset();} else if (testing_trialMaxDurationReached) {
           testing_trialClock.add(testing_trialMaxDuration);
