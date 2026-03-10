@@ -9675,7 +9675,8 @@ function testing_feedbackRoutineBegin(snapshot) {
           textintro1.setText('Elapsed - press space to continue');
       }
       
-      NumTrialRemaining_testfeedback.setText((((("You are on " + num_completed.toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+      var _displayCompleted = key_resp_testing.keys ? num_completed : num_completed + 1;
+      NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
       response_indicator_4.setOpacity(opac);
       response_indicator_4.setPos([x_pos_response_test, (- 0.2)]);
       horse_left_9.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
