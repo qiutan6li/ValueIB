@@ -9288,15 +9288,17 @@ function testing_trial_responseRoutineBegin(snapshot) {
       routineTimer.add(0.100000);
       testing_trial_responseMaxDurationReached = false;
       // update component parameters for each repeat
-      shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png');
-      shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png');
-      shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png');
-      shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png');
-      shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png');
-      horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-      horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+      var _shapeOpac = key_resp_testing.keys ? 1 : 0;
+      shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png'); shape1_img_test_2.setOpacity(_shapeOpac);
+      shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png'); shape2_img_test_2.setOpacity(_shapeOpac);
+      shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png'); shape3_img_test_2.setOpacity(_shapeOpac);
+      shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png'); shape4_img_test_2.setOpacity(_shapeOpac);
+      shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png'); shape5_img_test_2.setOpacity(_shapeOpac);
+      horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png")); horse_left_8.setOpacity(1);
+      horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png")); horse_right_8.setOpacity(1);
       response_indicator_3.setOpacity(opac);
       response_indicator_3.setPos([x_pos_response_test, (- 0.2)]);
+      NumTrialRemaining_test_2.setOpacity(1);
       NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
       // Run 'Begin Routine' code from codetrainfeedback
       // opac and x_pos_response_test already set by testing_trial_maskRoutineEnd
