@@ -1,0 +1,2 @@
+﻿shape_1_assignment,shape_2_assignment,shape_3_assignment,shape_4_assignment,dist1_loc,dist2_loc,dist1_color,dist2_color,left_distr,right_distr,info_survey.block/question3,info_survey.block/question4,info_survey.block/question5,info_survey.block/question6,info_survey.block/question,participant,session,date,expName,psychopyVersion,OS,frameRate
+circle,pentagon,triangle,square,left,right,purple,green,1,2,"[""Item 1""]","[""Item 2""]","[""Item 6""]",345,"[""I agree to participate.""]",133930,001,2026-03-12_16h52.02.977,test,2025.2.4,Linux x86_64,59.99880002
