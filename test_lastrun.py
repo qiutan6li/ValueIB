@@ -539,7 +539,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_intro = visual.TextStim(win=win, name='text_intro',
         text='Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
         font='Open Sans',
-        pos=(0, 0), draggable=False, height=0.03, wrapWidth=1.6, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.04, wrapWidth=1.6, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-3.0);
