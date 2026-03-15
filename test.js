@@ -1622,7 +1622,7 @@ async function experimentInit() {
     text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -2034,7 +2034,7 @@ async function experimentInit() {
     text: 'Great work completing the training!\n\nIn the real experiment, you will make 600 predictions. We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won.\nIf you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.\n\nIn other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
     depth: 0.0 
@@ -2316,7 +2316,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.1], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -1.0 
@@ -2328,7 +2328,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined,
-    pos: [0, -0.1], draggable: false, height: 0.04, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, -0.25], draggable: false, height: 0.04, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]), opacity: undefined,
     depth: -9.0
@@ -2423,7 +2423,7 @@ async function experimentInit() {
     text: 'Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
     depth: 0.0 
@@ -9089,7 +9089,7 @@ function testing_trialRoutineBegin(snapshot) {
     // keep track of whether this Routine was forcibly ended
     routineForceEnded = false;
     testing_trialClock.reset(routineTimer.getTime());
-    routineTimer.add(1.500000);
+    routineTimer.add(2.000000);
     testing_trialMaxDurationReached = false;
     // update component parameters for each repeat
     shape1_img_test.setPos([place1[0], place1[1]]);
@@ -9396,7 +9396,7 @@ function testing_trialRoutineEnd(snapshot) {
           routineTimer.reset();} else if (testing_trialMaxDurationReached) {
           testing_trialClock.add(testing_trialMaxDuration);
       } else {
-          testing_trialClock.add(1.500000);
+          testing_trialClock.add(2.000000);
       }
       // Routines running outside a loop should always advance the datafile row
       if (currentLoop === psychoJS.experiment) {
