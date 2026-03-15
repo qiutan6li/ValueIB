@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python
+#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.2.4),
@@ -491,6 +491,16 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         colorSpace='rgb', lineColor='white', fillColor='white',
         opacity=1.0, depth=-6.0, interpolate=True)
     
+    # --- Initialize components for Routine "risk_to_main_bridge" ---
+    text_risk_bridge = visual.TextStim(win=win, name='text_risk_bridge',
+        text='Now we will move on to the main experiment.\n\nPress SPACE to continue.',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.05, wrapWidth=1.2, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=0.0);
+    key_resp_bridge = keyboard.Keyboard(deviceName='defaultKeyboard')
+    
     # --- Initialize components for Routine "screening" ---
     text_screening = visual.TextStim(win=win, name='text_screening',
         text='Calculating your results, please wait...',
@@ -529,7 +539,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_intro = visual.TextStim(win=win, name='text_intro',
         text='Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
         font='Open Sans',
-        pos=(0, 0), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.03, wrapWidth=1.6, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-3.0);
@@ -537,7 +547,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # Run 'Begin Experiment' code from toggle_mode
     # 0 for pilot, 1 for full experiment
     mode = 1
-    trial_length = 1.5
+    trial_length = 2.0
     
     if mode == 0:
         train_path = "mini/ew_mini.xlsx"
@@ -1107,7 +1117,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_intro_30 = visual.TextStim(win=win, name='text_intro_30',
         text='We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
         font='Open Sans',
-        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.03, wrapWidth=None, ori=0.0, 
         color=[1, 1, 1], colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -1342,11 +1352,21 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-8.0);
     
+    # --- Initialize components for Routine "bonus_practice_intro" ---
+    text_bonus_practice = visual.TextStim(win=win, name='text_bonus_practice',
+        text='You will now complete 25 practice trials so you can practice making choices with this payout structure in mind.\n\nAfter each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.\n\nPress space to begin.',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.04, wrapWidth=1.2, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=0.0);
+    key_resp_bonus_practice = keyboard.Keyboard(deviceName='defaultKeyboard')
+    
     # --- Initialize components for Routine "transition_msg1" ---
     text_tra = visual.TextStim(win=win, name='text_tra',
-        text='You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nPress space to continue.',
+        text='Great work completing the training!\n\nIn the real experiment, you will make 600 predictions. We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won.\nIf you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.\n\nIn other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
         font='Arial',
-        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.03, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -1562,6 +1582,13 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         flipHoriz=False, flipVert=False,
         texRes=128.0, interpolate=True, depth=-6.0)
     key_resp_19 = keyboard.Keyboard(deviceName='defaultKeyboard')
+    text_pretest_bonus = visual.TextStim(win=win, name='text_pretest_bonus',
+        text='',
+        font='Open Sans',
+        pos=(0, -0.25), draggable=False, height=0.04, wrapWidth=1.2, ori=0.0, 
+        color=[1, 1, 1], colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-9.0);
     textintro1_2 = visual.TextStim(win=win, name='textintro1_2',
         text='Press space to proceed to the next trial. ',
         font='Open Sans',
@@ -1572,9 +1599,9 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # --- Initialize components for Routine "transition_msg" ---
     text_transition = visual.TextStim(win=win, name='text_transition',
-        text='Training completed! \nWe are now moving to the testing phase. \nThere will be no feedback after each trial.\nYou have 3 seconds to respond on each trial.\nPress space to continue.',
+        text='Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
         font='Arial',
-        pos=(0, 0), draggable=False, height=0.04, wrapWidth=None, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.03, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -2566,6 +2593,124 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     else:
         routineTimer.addTime(-3.000000)
     thisExp.nextEntry()
+    
+    # --- Prepare to start Routine "risk_to_main_bridge" ---
+    # create an object to store info about Routine risk_to_main_bridge
+    risk_to_main_bridge = data.Routine(
+        name='risk_to_main_bridge',
+        components=[text_risk_bridge, key_resp_bridge],
+    )
+    risk_to_main_bridge.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # create starting attributes for key_resp_bridge
+    key_resp_bridge.keys = []
+    key_resp_bridge.rt = []
+    _key_resp_bridge_allKeys = []
+    # store start times for risk_to_main_bridge
+    risk_to_main_bridge.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    risk_to_main_bridge.tStart = globalClock.getTime(format='float')
+    risk_to_main_bridge.status = STARTED
+    thisExp.addData('risk_to_main_bridge.started', risk_to_main_bridge.tStart)
+    risk_to_main_bridge.maxDuration = None
+    # keep track of which components have finished
+    risk_to_main_bridgeComponents = risk_to_main_bridge.components
+    for thisComponent in risk_to_main_bridge.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "risk_to_main_bridge" ---
+    thisExp.currentRoutine = risk_to_main_bridge
+    risk_to_main_bridge.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1
+        # update/draw components on each frame
+        
+        # *text_risk_bridge* updates
+        if text_risk_bridge.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            text_risk_bridge.frameNStart = frameN
+            text_risk_bridge.tStart = t
+            text_risk_bridge.tStartRefresh = tThisFlipGlobal
+            win.timeOnFlip(text_risk_bridge, 'tStartRefresh')
+            thisExp.timestampOnFlip(win, 'text_risk_bridge.started')
+            text_risk_bridge.status = STARTED
+            text_risk_bridge.setAutoDraw(True)
+        if text_risk_bridge.status == STARTED:
+            pass
+        
+        # *key_resp_bridge* updates
+        waitOnFlip = False
+        if key_resp_bridge.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            key_resp_bridge.frameNStart = frameN
+            key_resp_bridge.tStart = t
+            key_resp_bridge.tStartRefresh = tThisFlipGlobal
+            win.timeOnFlip(key_resp_bridge, 'tStartRefresh')
+            thisExp.timestampOnFlip(win, 'key_resp_bridge.started')
+            key_resp_bridge.status = STARTED
+            waitOnFlip = True
+            win.callOnFlip(key_resp_bridge.clock.reset)
+            win.callOnFlip(key_resp_bridge.clearEvents, eventType='keyboard')
+        if key_resp_bridge.status == STARTED and not waitOnFlip:
+            theseKeys = key_resp_bridge.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+            _key_resp_bridge_allKeys.extend(theseKeys)
+            if len(_key_resp_bridge_allKeys):
+                key_resp_bridge.keys = _key_resp_bridge_allKeys[-1].name
+                key_resp_bridge.rt = _key_resp_bridge_allKeys[-1].rt
+                key_resp_bridge.duration = _key_resp_bridge_allKeys[-1].duration
+                continueRoutine = False
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, win=win,
+                timers=[routineTimer, globalClock],
+                currentRoutine=risk_to_main_bridge,
+            )
+            continue
+        if not continueRoutine:
+            risk_to_main_bridge.forceEnded = routineForceEnded = True
+        if risk_to_main_bridge.forceEnded or routineForceEnded:
+            break
+        continueRoutine = False
+        for thisComponent in risk_to_main_bridge.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break
+        if continueRoutine:
+            win.flip()
+    
+    # --- Ending Routine "risk_to_main_bridge" ---
+    for thisComponent in risk_to_main_bridge.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    risk_to_main_bridge.tStop = globalClock.getTime(format='float')
+    risk_to_main_bridge.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('risk_to_main_bridge.stopped', risk_to_main_bridge.tStop)
+    if key_resp_bridge.keys in ['', [], None]:
+        key_resp_bridge.keys = None
+    thisExp.addData('key_resp_bridge.keys', key_resp_bridge.keys)
+    if key_resp_bridge.keys != None:
+        thisExp.addData('key_resp_bridge.rt', key_resp_bridge.rt)
+        thisExp.addData('key_resp_bridge.duration', key_resp_bridge.duration)
+    thisExp.nextEntry()
+    routineTimer.reset()
     
     # --- Prepare to start Routine "Intro" ---
     # create an object to store info about Routine Intro
@@ -6756,6 +6901,124 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # the Routine "transition_msg1" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset()
     
+    # --- Prepare to start Routine "bonus_practice_intro" ---
+    # create an object to store info about Routine bonus_practice_intro
+    bonus_practice_intro = data.Routine(
+        name='bonus_practice_intro',
+        components=[text_bonus_practice, key_resp_bonus_practice],
+    )
+    bonus_practice_intro.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # create starting attributes for key_resp_bonus_practice
+    key_resp_bonus_practice.keys = []
+    key_resp_bonus_practice.rt = []
+    _key_resp_bonus_practice_allKeys = []
+    # store start times for bonus_practice_intro
+    bonus_practice_intro.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    bonus_practice_intro.tStart = globalClock.getTime(format='float')
+    bonus_practice_intro.status = STARTED
+    thisExp.addData('bonus_practice_intro.started', bonus_practice_intro.tStart)
+    bonus_practice_intro.maxDuration = None
+    # keep track of which components have finished
+    bonus_practice_introComponents = bonus_practice_intro.components
+    for thisComponent in bonus_practice_intro.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "bonus_practice_intro" ---
+    thisExp.currentRoutine = bonus_practice_intro
+    bonus_practice_intro.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1
+        # update/draw components on each frame
+        
+        # *text_bonus_practice* updates
+        if text_bonus_practice.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            text_bonus_practice.frameNStart = frameN
+            text_bonus_practice.tStart = t
+            text_bonus_practice.tStartRefresh = tThisFlipGlobal
+            win.timeOnFlip(text_bonus_practice, 'tStartRefresh')
+            thisExp.timestampOnFlip(win, 'text_bonus_practice.started')
+            text_bonus_practice.status = STARTED
+            text_bonus_practice.setAutoDraw(True)
+        if text_bonus_practice.status == STARTED:
+            pass
+        
+        # *key_resp_bonus_practice* updates
+        waitOnFlip = False
+        if key_resp_bonus_practice.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            key_resp_bonus_practice.frameNStart = frameN
+            key_resp_bonus_practice.tStart = t
+            key_resp_bonus_practice.tStartRefresh = tThisFlipGlobal
+            win.timeOnFlip(key_resp_bonus_practice, 'tStartRefresh')
+            thisExp.timestampOnFlip(win, 'key_resp_bonus_practice.started')
+            key_resp_bonus_practice.status = STARTED
+            waitOnFlip = True
+            win.callOnFlip(key_resp_bonus_practice.clock.reset)
+            win.callOnFlip(key_resp_bonus_practice.clearEvents, eventType='keyboard')
+        if key_resp_bonus_practice.status == STARTED and not waitOnFlip:
+            theseKeys = key_resp_bonus_practice.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+            _key_resp_bonus_practice_allKeys.extend(theseKeys)
+            if len(_key_resp_bonus_practice_allKeys):
+                key_resp_bonus_practice.keys = _key_resp_bonus_practice_allKeys[-1].name
+                key_resp_bonus_practice.rt = _key_resp_bonus_practice_allKeys[-1].rt
+                key_resp_bonus_practice.duration = _key_resp_bonus_practice_allKeys[-1].duration
+                continueRoutine = False
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, win=win,
+                timers=[routineTimer, globalClock],
+                currentRoutine=bonus_practice_intro,
+            )
+            continue
+        if not continueRoutine:
+            bonus_practice_intro.forceEnded = routineForceEnded = True
+        if bonus_practice_intro.forceEnded or routineForceEnded:
+            break
+        continueRoutine = False
+        for thisComponent in bonus_practice_intro.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break
+        if continueRoutine:
+            win.flip()
+    
+    # --- Ending Routine "bonus_practice_intro" ---
+    for thisComponent in bonus_practice_intro.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    bonus_practice_intro.tStop = globalClock.getTime(format='float')
+    bonus_practice_intro.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('bonus_practice_intro.stopped', bonus_practice_intro.tStop)
+    if key_resp_bonus_practice.keys in ['', [], None]:
+        key_resp_bonus_practice.keys = None
+    thisExp.addData('key_resp_bonus_practice.keys', key_resp_bonus_practice.keys)
+    if key_resp_bonus_practice.keys != None:
+        thisExp.addData('key_resp_bonus_practice.rt', key_resp_bonus_practice.rt)
+        thisExp.addData('key_resp_bonus_practice.duration', key_resp_bonus_practice.duration)
+    thisExp.nextEntry()
+    routineTimer.reset()
+    
     # set up handler to look after randomisation of conditions etc
     pretesting_trials = data.TrialHandler2(
         name='pretesting_trials',
@@ -6763,7 +7026,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         method='random', 
         extraInfo=expInfo, 
         originPath=-1, 
-        trialList=data.importConditions('task/trial-sequences/actual/pretesting_10.xlsx'), 
+        trialList=data.importConditions('task/trial-sequences/actual/pretesting_25.xlsx'), 
         seed=None, 
         isTrials=True, 
     )
@@ -6815,7 +7078,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         shape5_img_test_12.setPos((place5[0], place5[1]))
         shape5_img_test_12.setSize((size[0], size[1]))
         shape5_img_test_12.setImage('task/stimuli/shapes/' + shape_dict[shape5] + '.png')
-        NumTrialRemaining_test_12.setText('You are on ' + str(num_completed+1) + ' of 10 training trials')
+        NumTrialRemaining_test_12.setText('You are on ' + str(num_completed+1) + ' of 25 practice trials')
         # Run 'Begin Routine' code from code_16
         thisExp.addData('trial_index', trial_ind)
         thisExp.addData('type', '600_trials')
@@ -7174,7 +7437,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         horse_right_46.setImage('task/stimuli/horses/' + color_dict[right_distr] + '_payoff.png')
         response_indicator_21.setOpacity(opac)
         response_indicator_21.setPos((x_pos_response_test, -0.2))
-        NumTrialRemaining_test_13.setText('You are on ' + str(num_completed) + ' of 10 training trials')
+        NumTrialRemaining_test_13.setText('You are on ' + str(num_completed) + ' of 25 practice trials')
         # Run 'Begin Routine' code from codetrainfeedback_2
         if key_resp_pretesting.keys: 
             if key_resp_pretesting.corr: 
@@ -7615,7 +7878,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # create an object to store info about Routine pretesting_feedback
         pretesting_feedback = data.Routine(
             name='pretesting_feedback',
-            components=[text_feedback_test_5, NumTrialRemaining_testfeedback_6, medal_7, response_indicator_23, horse_left_47, horse_right_47, key_resp_19, textintro1_2],
+            components=[text_feedback_test_5, text_pretest_bonus, NumTrialRemaining_testfeedback_6, medal_7, response_indicator_23, horse_left_47, horse_right_47, key_resp_19, textintro1_2],
         )
         pretesting_feedback.status = NOT_STARTED
         continueRoutine = True
@@ -7637,8 +7900,24 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         else:
             msg = "Elapsed"  
             opac=0
+        # Compute hypothetical bonus for this pretesting trial
+        pretest_bonus_msg = ''
+        if key_resp_pretesting.keys:
+            key_pressed_side = key_resp_pretesting.keys  # 'left' or 'right'
+            chosen_distr_num = 1 if key_pressed_side == location_dict[1] else 2
+            chosen_color = color_dict[chosen_distr_num]
+            if chosen_color == 'green':
+                pretest_bonus = 5
+            elif chosen_color == 'purple' and key_resp_pretesting.corr == 1:
+                pretest_bonus = 10
+            else:
+                pretest_bonus = 0
+            pretest_bonus_msg = 'If this trial were selected, you would have received $' + str(pretest_bonus) + '.'
+            thisExp.addData('pretest_hypothetical_bonus', pretest_bonus)
+            thisExp.addData('pretest_chosen_color', chosen_color)
         text_feedback_test_5.setText(msg)
-        NumTrialRemaining_testfeedback_6.setText('You are on ' + str(num_completed) + ' of 10 training trials')
+        text_pretest_bonus.setText(pretest_bonus_msg)
+        NumTrialRemaining_testfeedback_6.setText('You are on ' + str(num_completed) + ' of 25 practice trials')
         medal_7.setOpacity(opac)
         medal_7.setPos((x_pos_medal_test, -0.3))
         response_indicator_23.setOpacity(opac)
@@ -7700,6 +7979,26 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             
             # if text_feedback_test_5 is active this frame...
             if text_feedback_test_5.status == STARTED:
+                # update params
+                pass
+            
+            # *text_pretest_bonus* updates
+            
+            # if text_pretest_bonus is starting this frame...
+            if text_pretest_bonus.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                text_pretest_bonus.frameNStart = frameN  # exact frame index
+                text_pretest_bonus.tStart = t  # local t and not account for scr refresh
+                text_pretest_bonus.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(text_pretest_bonus, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'text_pretest_bonus.started')
+                # update status
+                text_pretest_bonus.status = STARTED
+                text_pretest_bonus.setAutoDraw(True)
+            
+            # if text_pretest_bonus is active this frame...
+            if text_pretest_bonus.status == STARTED:
                 # update params
                 pass
             
@@ -8163,7 +8462,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         testing_trial.tStart = globalClock.getTime(format='float')
         testing_trial.status = STARTED
         thisExp.addData('testing_trial.started', testing_trial.tStart)
-        testing_trial.maxDuration = 3
+        testing_trial.maxDuration = 2
         # keep track of which components have finished
         testing_trialComponents = testing_trial.components
         for thisComponent in testing_trial.components:
@@ -8181,7 +8480,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # --- Run Routine "testing_trial" ---
         thisExp.currentRoutine = testing_trial
         testing_trial.forceEnded = routineForceEnded = not continueRoutine
-        while continueRoutine and routineTimer.getTime() < 3.0:
+        while continueRoutine and routineTimer.getTime() < 2.0:
             # if trial has changed, end Routine now
             if hasattr(thisTesting_trial, 'status') and thisTesting_trial.status == STOPPING:
                 continueRoutine = False
@@ -8219,7 +8518,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # if shape1_img_test is stopping this frame...
             if shape1_img_test.status == STARTED:
                 # is it time to stop? (based on global clock, using actual start)
-                if tThisFlipGlobal > shape1_img_test.tStartRefresh + 3-frameTolerance:
+                if tThisFlipGlobal > shape1_img_test.tStartRefresh + 2-frameTolerance:
                     # keep track of stop time/frame for later
                     shape1_img_test.tStop = t  # not accounting for scr refresh
                     shape1_img_test.tStopRefresh = tThisFlipGlobal  # on global time
@@ -8253,7 +8552,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # if shape2_img_test is stopping this frame...
             if shape2_img_test.status == STARTED:
                 # is it time to stop? (based on global clock, using actual start)
-                if tThisFlipGlobal > shape2_img_test.tStartRefresh + 3-frameTolerance:
+                if tThisFlipGlobal > shape2_img_test.tStartRefresh + 2-frameTolerance:
                     # keep track of stop time/frame for later
                     shape2_img_test.tStop = t  # not accounting for scr refresh
                     shape2_img_test.tStopRefresh = tThisFlipGlobal  # on global time
@@ -8287,7 +8586,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # if shape3_img_test is stopping this frame...
             if shape3_img_test.status == STARTED:
                 # is it time to stop? (based on global clock, using actual start)
-                if tThisFlipGlobal > shape3_img_test.tStartRefresh + 3-frameTolerance:
+                if tThisFlipGlobal > shape3_img_test.tStartRefresh + 2-frameTolerance:
                     # keep track of stop time/frame for later
                     shape3_img_test.tStop = t  # not accounting for scr refresh
                     shape3_img_test.tStopRefresh = tThisFlipGlobal  # on global time
@@ -8321,7 +8620,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # if shape4_img_test is stopping this frame...
             if shape4_img_test.status == STARTED:
                 # is it time to stop? (based on global clock, using actual start)
-                if tThisFlipGlobal > shape4_img_test.tStartRefresh + 3-frameTolerance:
+                if tThisFlipGlobal > shape4_img_test.tStartRefresh + 2-frameTolerance:
                     # keep track of stop time/frame for later
                     shape4_img_test.tStop = t  # not accounting for scr refresh
                     shape4_img_test.tStopRefresh = tThisFlipGlobal  # on global time
@@ -8355,7 +8654,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # if shape5_img_test is stopping this frame...
             if shape5_img_test.status == STARTED:
                 # is it time to stop? (based on global clock, using actual start)
-                if tThisFlipGlobal > shape5_img_test.tStartRefresh + 3-frameTolerance:
+                if tThisFlipGlobal > shape5_img_test.tStartRefresh + 2-frameTolerance:
                     # keep track of stop time/frame for later
                     shape5_img_test.tStop = t  # not accounting for scr refresh
                     shape5_img_test.tStopRefresh = tThisFlipGlobal  # on global time
