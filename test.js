@@ -3366,6 +3366,9 @@ function risk_taskRoutineBegin(snapshot) {
     // Run 'Begin Routine' code from code_10
     certain_left = (Math.random() < 0.5);
     psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
+    if (typeof risk_trials !== 'undefined') {
+        risk_trials.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+    }
     if (certain_left) {
         left_text = "$" + certain_amount.toString() + " for sure";
         right_text = "$" + gamble_amount.toString() + " with a 50% chance";
