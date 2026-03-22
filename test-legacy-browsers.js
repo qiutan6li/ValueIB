@@ -3062,10 +3062,16 @@ function risk_trialsLoopEndIteration(scheduler, snapshot) {
       if (snapshot.finished) {
         // Check for and save orphaned data
         if (psychoJS.experiment.isEntryEmpty()) {
+          if (typeof certain_left !== 'undefined') {
+            snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+          }
           psychoJS.experiment.nextEntry(snapshot);
         }
         scheduler.stop();
       } else {
+        if (typeof certain_left !== 'undefined') {
+          snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+        }
         psychoJS.experiment.nextEntry(snapshot);
       }
     return Scheduler.Event.NEXT;
