@@ -2281,6 +2281,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         risk_certain.append(certain_amount)
         risk_gamble.append(gamble_amount)
         risk_certain_left.append(1 if certain_left else 0)
+        thisExp.addData('certain_left', 1 if certain_left else 0)
         # the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
         routineTimer.reset()
         # mark thisRisk_trial as finished
