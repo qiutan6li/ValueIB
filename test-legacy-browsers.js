@@ -3635,6 +3635,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
+    psychoJS.experiment.addData('certain_left_all', JSON.stringify(risk_certain_left));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
@@ -3735,7 +3736,7 @@ function screeningRoutineEnd(snapshot) {
     }
     // Routines running outside a loop should always advance the datafile row
     if (currentLoop === psychoJS.experiment) {
-      psychoJS.experiment.nextEntry();
+      psychoJS.experiment.nextEntry(snapshot);
     }
     return Scheduler.Event.NEXT;
   }
