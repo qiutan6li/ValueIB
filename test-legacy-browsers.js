@@ -3634,7 +3634,7 @@ function screeningRoutineBegin(snapshot) {
         }
     }
     
-    psychoJS.experiment.addData('crra_alpha', risk_certain_left.join(','));
+    psychoJS.experiment.addData('crra_alpha', 3.1415926);
     psychoJS.experiment.addData('certain_left_all', risk_certain_left.join(','));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
