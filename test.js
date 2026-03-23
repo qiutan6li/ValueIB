@@ -3371,7 +3371,10 @@ function risk_taskRoutineBegin(snapshot) {
     _key_resp_17_allKeys = [];
     // Run 'Begin Routine' code from code_10
     certain_left = (Math.random() < 0.5);
-    key_resp_17.corr = certain_left ? 1 : 0;
+    psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
+    if (typeof risk_trials !== 'undefined') {
+        risk_trials.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+    }
     if (certain_left) {
         left_text = "$" + certain_amount.toString() + " for sure";
         right_text = "$" + gamble_amount.toString() + " with a 50% chance";
@@ -3585,6 +3588,10 @@ function risk_taskRoutineEnd(snapshot) {
     risk_certain.push(certain_amount);
     risk_gamble.push(gamble_amount);
     risk_certain_left.push(certain_left ? 1 : 0);
+    // Write certain_left directly to the current trial entry
+    if (currentLoop && currentLoop.addData) {
+        currentLoop.addData("certain_left", certain_left ? 1 : 0);
+    }
     psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
     // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
