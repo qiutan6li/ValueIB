@@ -3371,7 +3371,7 @@ function risk_taskRoutineBegin(snapshot) {
     key_resp_17.rt = undefined;
     _key_resp_17_allKeys = [];
     // Run 'Begin Routine' code from code_10
-    certain_left = (Math.random() < 0.5);
+    certain_left = (certain_left === 1);
     psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
     if (typeof risk_trials !== 'undefined') {
         risk_trials.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;

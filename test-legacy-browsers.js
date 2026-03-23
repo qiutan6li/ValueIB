@@ -3362,7 +3362,7 @@ function risk_taskRoutineBegin(snapshot) {
     key_resp_17.rt = undefined;
     _key_resp_17_allKeys = [];
     // Run 'Begin Routine' code from code_10
-    certain_left = (Math.random() < 0.5);
+    certain_left = (certain_left === 1);
     if (certain_left) {
         left_text = "$" + certain_amount.toString() + " for sure";
         right_text = "$" + gamble_amount.toString() + " with a 50% chance";
@@ -3635,7 +3635,6 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
-    psychoJS.experiment.addData('certain_left_all', risk_certain_left.join(''));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
