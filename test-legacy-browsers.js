@@ -3576,8 +3576,8 @@ function risk_taskRoutineEnd(snapshot) {
     risk_choices.push(chose_certain);
     risk_certain.push(certain_amount);
     risk_gamble.push(gamble_amount);
-    risk_certain_left.push(certain_left ? 1 : 0);
-    psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
+    risk_certain_left.push(Number(certain_left));
+    psychoJS.experiment.addData("certain_left", Number(certain_left));
     // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
     
@@ -3635,7 +3635,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
-    psychoJS.experiment.addData('certain_left_all', risk_certain_left.join(''));
+    psychoJS.experiment.addData('certain_left_all', risk_certain_left.join(','));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
