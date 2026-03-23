@@ -3062,17 +3062,11 @@ function risk_trialsLoopEndIteration(scheduler, snapshot) {
       if (snapshot.finished) {
         // Check for and save orphaned data
         if (psychoJS.experiment.isEntryEmpty()) {
-          if (typeof certain_left !== 'undefined') {
-            snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
-          }
-          psychoJS.experiment.nextEntry(snapshot);
+          psychoJS.experiment.nextEntry();
         }
         scheduler.stop();
       } else {
-        if (typeof certain_left !== 'undefined') {
-          snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
-        }
-        psychoJS.experiment.nextEntry(snapshot);
+        psychoJS.experiment.nextEntry();
       }
     return Scheduler.Event.NEXT;
     }
@@ -3577,10 +3571,6 @@ function risk_taskRoutineEnd(snapshot) {
     risk_certain.push(certain_amount);
     risk_gamble.push(gamble_amount);
     risk_certain_left.push(certain_left ? 1 : 0);
-    // Write certain_left directly to the current trial entry
-    if (currentLoop && currentLoop.addData) {
-        currentLoop.addData("certain_left", certain_left ? 1 : 0);
-    }
     psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
     // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
