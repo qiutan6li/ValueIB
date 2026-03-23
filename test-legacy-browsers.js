@@ -3062,11 +3062,17 @@ function risk_trialsLoopEndIteration(scheduler, snapshot) {
       if (snapshot.finished) {
         // Check for and save orphaned data
         if (psychoJS.experiment.isEntryEmpty()) {
-          psychoJS.experiment.nextEntry();
+          if (typeof certain_left !== 'undefined') {
+            snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+          }
+          psychoJS.experiment.nextEntry(snapshot);
         }
         scheduler.stop();
       } else {
-        psychoJS.experiment.nextEntry();
+        if (typeof certain_left !== 'undefined') {
+          snapshot.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
+        }
+        psychoJS.experiment.nextEntry(snapshot);
       }
     return Scheduler.Event.NEXT;
     }
@@ -3629,6 +3635,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
+    psychoJS.experiment.addData('certain_left_all', JSON.stringify(risk_certain_left));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
