@@ -21,6 +21,12 @@ let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
 // Run 'Before Experiment' code from code_10
+var risk_choices = [];
+var risk_certain = [];
+var risk_gamble = [];
+var risk_certain_left = [];
+var risk_opac = 0;
+var x_pos_risk_response = 0;
 var left_distr;
 var right_distr;
 // Run 'Before Experiment' code from assignment
@@ -114,8 +120,21 @@ flowScheduler.add(experimentInit);
 flowScheduler.add(info_surveyRoutineBegin());
 flowScheduler.add(info_surveyRoutineEachFrame());
 flowScheduler.add(info_surveyRoutineEnd());
+flowScheduler.add(risk_attitude_task_instructionRoutineBegin());
+flowScheduler.add(risk_attitude_task_instructionRoutineEachFrame());
+flowScheduler.add(risk_attitude_task_instructionRoutineEnd());
+const risk_trialsLoopScheduler = new Scheduler(psychoJS);
+flowScheduler.add(risk_trialsLoopBegin(risk_trialsLoopScheduler));
+flowScheduler.add(risk_trialsLoopScheduler);
+flowScheduler.add(risk_trialsLoopEnd);
 
 
+flowScheduler.add(screeningRoutineBegin());
+flowScheduler.add(screeningRoutineEachFrame());
+flowScheduler.add(screeningRoutineEnd());
+flowScheduler.add(screen_outRoutineBegin());
+flowScheduler.add(screen_outRoutineEachFrame());
+flowScheduler.add(screen_outRoutineEnd());
 flowScheduler.add(risk_to_main_bridgeRoutineBegin());
 flowScheduler.add(risk_to_main_bridgeRoutineEachFrame());
 flowScheduler.add(risk_to_main_bridgeRoutineEnd());
@@ -262,6 +281,10 @@ async function updateInfo() {
 }
 
 
+var risk_attitude_task_instructionClock;
+var text_2;
+var key_resp_4;
+var risk_taskClock;
 var key_resp_17;
 var Header;
 var Left_Option;
@@ -271,6 +294,9 @@ var Response_Indicator;
 var risk_to_main_bridgeClock;
 var text_risk_bridge;
 var key_resp_bridge;
+var screeningClock;
+var text_screening;
+var screen_outClock;
 var text_12;
 var IntroClock;
 var text_intro;
@@ -509,6 +535,89 @@ var key_resp_intro_10;
 var globalClock;
 var routineTimer;
 async function experimentInit() {
+  // Initialize components for Routine "risk_attitude_task_instruction"
+  risk_attitude_task_instructionClock = new util.Clock();
+  text_2 = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_2',
+    text: 'You will complete a task that involves making 60 decisions about money.\n\n\nEach question will ask you to decide which of two options you would prefer to receive. One option will be an amount of money that you would definitely receive, and the other will be an amount of money that you would have a 50% chance to receive.\n\nFor example, you might be asked:\n\nI would rather have:\n\n$21 for sure                                               $29 with a 50% chance     \n \nPress the left or right arrow key to select the option you prefer. The amounts will be different for each question, and the 50/50 gamble and certain amount may switch sides, so look at each option carefully.\n \nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nAlthough you will not actually be receiving any of these amounts, please look at each option carefully and choose as if one of the choices would be randomly selected and paid out.\n\nPress SPACE BAR to continue',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: 0.0 
+  });
+  
+  key_resp_4 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+  
+  // Initialize components for Routine "risk_task"
+  risk_taskClock = new util.Clock();
+  key_resp_17 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+  
+  Header = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Header',
+    text: 'I would rather have:',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, 0.25], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -2.0 
+  });
+  
+  Left_Option = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Left_Option',
+    text: '',
+    font: 'Arial',
+    units: undefined, 
+    pos: [(- 0.35), 0], draggable: false, height: 0.06,  wrapWidth: 0.4, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -3.0 
+  });
+  
+  text_4 = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_4',
+    text: '',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0.35, 0], draggable: false, height: 0.06,  wrapWidth: 0.4, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -4.0 
+  });
+  
+  Instructions = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'Instructions',
+    text: 'Press the LEFT arrow key to choose the left option, or the RIGHT arrow key to choose the right option.',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, (- 0.3)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -5.0 
+  });
+  
+  Response_Indicator = new visual.ShapeStim ({
+    win: psychoJS.window, name: 'Response_Indicator', 
+    vertices: [[-[0.05, 0.05][0]/2.0, -[0.05, 0.05][1]/2.0], [+[0.05, 0.05][0]/2.0, -[0.05, 0.05][1]/2.0], [0, [0.05, 0.05][1]/2.0]],
+    ori: 0.0, 
+    pos: [0, 0], 
+    draggable: false, 
+    anchor: 'center', 
+    lineWidth: 1.0, 
+    lineColor: new util.Color('white'), 
+    fillColor: new util.Color('white'), 
+    colorSpace: 'rgb', 
+    opacity: 1.0, 
+    depth: -6, 
+    interpolate: true, 
+  });
   
   // Initialize components for Routine "risk_to_main_bridge"
   risk_to_main_bridgeClock = new util.Clock();
@@ -525,6 +634,33 @@ async function experimentInit() {
   });
   key_resp_bridge = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
 
+  // Initialize components for Routine "screening"
+  screeningClock = new util.Clock();
+  text_screening = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_screening',
+    text: 'Calculating your results, please wait...',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, 0], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -1.0 
+  });
+  
+  // Initialize components for Routine "screen_out"
+  screen_outClock = new util.Clock();
+  text_12 = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_12',
+    text: 'Thank you for your time. You will now be redirected.',
+    font: 'Arial',
+    units: undefined, 
+    pos: [0, 0], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -1.0 
+  });
   
   // Initialize components for Routine "Intro"
   IntroClock = new util.Clock();
@@ -2733,6 +2869,1002 @@ function info_surveyRoutineEnd(snapshot) {
 
 
 var routineForceEnded;
+var risk_attitude_task_instructionMaxDurationReached;
+var _key_resp_4_allKeys;
+var risk_attitude_task_instructionMaxDuration;
+var risk_attitude_task_instructionComponents;
+function risk_attitude_task_instructionRoutineBegin(snapshot) {
+  return async function () {
+    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
+    
+    //--- Prepare to start Routine 'risk_attitude_task_instruction' ---
+    t = 0;
+    frameN = -1;
+    continueRoutine = true; // until we're told otherwise
+    // keep track of whether this Routine was forcibly ended
+    routineForceEnded = false;
+    risk_attitude_task_instructionClock.reset();
+    routineTimer.reset();
+    risk_attitude_task_instructionMaxDurationReached = false;
+    // update component parameters for each repeat
+    key_resp_4.keys = undefined;
+    key_resp_4.rt = undefined;
+    _key_resp_4_allKeys = [];
+    psychoJS.experiment.addData('risk_attitude_task_instruction.started', globalClock.getTime());
+    risk_attitude_task_instructionMaxDuration = null
+    // keep track of which components have finished
+    risk_attitude_task_instructionComponents = [];
+    risk_attitude_task_instructionComponents.push(text_2);
+    risk_attitude_task_instructionComponents.push(key_resp_4);
+    
+    for (const thisComponent of risk_attitude_task_instructionComponents)
+      if ('status' in thisComponent)
+        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+function risk_attitude_task_instructionRoutineEachFrame() {
+  return async function () {
+    //--- Loop for each frame of Routine 'risk_attitude_task_instruction' ---
+    // get current time
+    t = risk_attitude_task_instructionClock.getTime();
+    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
+    // update/draw components on each frame
+    
+    // *text_2* updates
+    if (t >= 0.0 && text_2.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_2.tStart = t;  // (not accounting for frame time here)
+      text_2.frameNStart = frameN;  // exact frame index
+      
+      text_2.setAutoDraw(true);
+    }
+    
+    
+    // if text_2 is active this frame...
+    if (text_2.status === PsychoJS.Status.STARTED) {
+    }
+    
+    
+    // *key_resp_4* updates
+    if (t >= 0.0 && key_resp_4.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      key_resp_4.tStart = t;  // (not accounting for frame time here)
+      key_resp_4.frameNStart = frameN;  // exact frame index
+      
+      // keyboard checking is just starting
+      psychoJS.window.callOnFlip(function() { key_resp_4.clock.reset(); });  // t=0 on next screen flip
+      psychoJS.window.callOnFlip(function() { key_resp_4.start(); }); // start on screen flip
+      psychoJS.window.callOnFlip(function() { key_resp_4.clearEvents(); });
+    }
+    
+    // if key_resp_4 is active this frame...
+    if (key_resp_4.status === PsychoJS.Status.STARTED) {
+      let theseKeys = key_resp_4.getKeys({
+        keyList: typeof 'space' === 'string' ? ['space'] : 'space', 
+        waitRelease: false
+      });
+      _key_resp_4_allKeys = _key_resp_4_allKeys.concat(theseKeys);
+      if (_key_resp_4_allKeys.length > 0) {
+        key_resp_4.keys = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].name;  // just the last key pressed
+        key_resp_4.rt = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].rt;
+        key_resp_4.duration = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].duration;
+        // a response ends the routine
+        continueRoutine = false;
+      }
+    }
+    
+    // check for quit (typically the Esc key)
+    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
+      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+    }
+    
+    // check if the Routine should terminate
+    if (!continueRoutine) {  // a component has requested a forced-end of Routine
+      routineForceEnded = true;
+      return Scheduler.Event.NEXT;
+    }
+    
+    continueRoutine = false;  // reverts to True if at least one component still running
+    for (const thisComponent of risk_attitude_task_instructionComponents)
+      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
+        continueRoutine = true;
+        break;
+      }
+    
+    // refresh the screen if continuing
+    if (continueRoutine) {
+      return Scheduler.Event.FLIP_REPEAT;
+    } else {
+      return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+function risk_attitude_task_instructionRoutineEnd(snapshot) {
+  return async function () {
+    //--- Ending Routine 'risk_attitude_task_instruction' ---
+    for (const thisComponent of risk_attitude_task_instructionComponents) {
+      if (typeof thisComponent.setAutoDraw === 'function') {
+        thisComponent.setAutoDraw(false);
+      }
+    }
+    psychoJS.experiment.addData('risk_attitude_task_instruction.stopped', globalClock.getTime());
+    // update the trial handler
+    if (currentLoop instanceof MultiStairHandler) {
+      currentLoop.addResponse(key_resp_4.corr, level);
+    }
+    psychoJS.experiment.addData('key_resp_4.keys', key_resp_4.keys);
+    if (typeof key_resp_4.keys !== 'undefined') {  // we had a response
+        psychoJS.experiment.addData('key_resp_4.rt', key_resp_4.rt);
+        psychoJS.experiment.addData('key_resp_4.duration', key_resp_4.duration);
+        routineTimer.reset();
+        }
+    
+    key_resp_4.stop();
+    // the Routine "risk_attitude_task_instruction" was not non-slip safe, so reset the non-slip timer
+    routineTimer.reset();
+    
+    // Routines running outside a loop should always advance the datafile row
+    if (currentLoop === psychoJS.experiment) {
+      psychoJS.experiment.nextEntry(snapshot);
+    }
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+var risk_trials;
+function risk_trialsLoopBegin(risk_trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    risk_trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: 'risk_conditions.xlsx',
+      seed: undefined, name: 'risk_trials'
+    });
+    psychoJS.experiment.addLoop(risk_trials); // add the loop to the experiment
+    currentLoop = risk_trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisRisk_trial of risk_trials) {
+      snapshot = risk_trials.getSnapshot();
+      risk_trialsLoopScheduler.add(importConditions(snapshot));
+      risk_trialsLoopScheduler.add(risk_taskRoutineBegin(snapshot));
+      risk_trialsLoopScheduler.add(risk_taskRoutineEachFrame());
+      risk_trialsLoopScheduler.add(risk_taskRoutineEnd(snapshot));
+      risk_trialsLoopScheduler.add(risk_trialsLoopEndIteration(risk_trialsLoopScheduler, snapshot));
+    }
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function risk_trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(risk_trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+  return Scheduler.Event.NEXT;
+}
+
+
+function risk_trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var trials;
+function trialsLoopBegin(trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: ("task/trial-sequences/" + train_path),
+      seed: undefined, name: 'trials'
+    });
+    psychoJS.experiment.addLoop(trials); // add the loop to the experiment
+    currentLoop = trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisTrial of trials) {
+      snapshot = trials.getSnapshot();
+      trialsLoopScheduler.add(importConditions(snapshot));
+      trialsLoopScheduler.add(training_trialRoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_trialRoutineEachFrame());
+      trialsLoopScheduler.add(training_trialRoutineEnd(snapshot));
+      trialsLoopScheduler.add(training_trial_responseRoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_trial_responseRoutineEachFrame());
+      trialsLoopScheduler.add(training_trial_responseRoutineEnd(snapshot));
+      trialsLoopScheduler.add(training_feedback_2RoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_feedback_2RoutineEachFrame());
+      trialsLoopScheduler.add(training_feedback_2RoutineEnd(snapshot));
+      trialsLoopScheduler.add(trialsLoopEndIteration(trialsLoopScheduler, snapshot));
+    }
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+  return Scheduler.Event.NEXT;
+}
+
+
+function trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var pretesting_trials;
+function pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    pretesting_trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: 'task/trial-sequences/actual/pretesting_25.xlsx',
+      seed: undefined, name: 'pretesting_trials'
+    });
+    psychoJS.experiment.addLoop(pretesting_trials); // add the loop to the experiment
+    currentLoop = pretesting_trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisPretesting_trial of pretesting_trials) {
+      snapshot = pretesting_trials.getSnapshot();
+      pretesting_trialsLoopScheduler.add(importConditions(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialsLoopEndIteration(pretesting_trialsLoopScheduler, snapshot));
+    }
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function pretesting_trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(pretesting_trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+  return Scheduler.Event.NEXT;
+}
+
+
+function pretesting_trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var testing_trials;
+function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    testing_trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: TrialHandler.importConditions(psychoJS.serverManager, ("task/trial-sequences/" + test_path), repeatIndices),
+      seed: undefined, name: 'testing_trials'
+    });
+    psychoJS.experiment.addLoop(testing_trials); // add the loop to the experiment
+    currentLoop = testing_trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisTesting_trial of testing_trials) {
+      snapshot = testing_trials.getSnapshot();
+      testing_trialsLoopScheduler.add(importConditions(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snapshot));
+    }
+    
+    // Add a repeat-check at the end of the loop's own scheduler.
+    // If there are missed trials, it re-adds the trial routines to this same scheduler
+    // and re-queues itself -- no flowScheduler manipulation needed.
+    function scheduleRepeatIfNeeded() {
+      return async function() {
+        myCount = myCount + 1;
+        psychoJS.experiment.addData('repeatRows_at_check', repeatRows.slice());
+        if (repeatRows.length > 0 && myCount <= 3) {
+          repeatIndices = repeatRows.slice();
+          repeatRows = [];
+          
+          // Build a new TrialHandler for just the missed rows
+          psychoJS.experiment.removeLoop(testing_trials);
+          testing_trials = new TrialHandler({
+            psychoJS: psychoJS,
+            nReps: 1, method: TrialHandler.Method.RANDOM,
+            extraInfo: expInfo, originPath: undefined,
+            trialList: TrialHandler.importConditions(psychoJS.serverManager, ("task/trial-sequences/" + test_path), repeatIndices),
+            seed: undefined, name: 'testing_trials'
+          });
+          psychoJS.experiment.addLoop(testing_trials);
+          currentLoop = testing_trials;
+          
+          // Schedule the repeat trials into the same scheduler
+          for (const thisTesting_trial of testing_trials) {
+            const snap = testing_trials.getSnapshot();
+            testing_trialsLoopScheduler.add(importConditions(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snap));
+          }
+          
+          // Re-queue this check so it runs again after the repeat trials
+          testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+        }
+        return Scheduler.Event.NEXT;
+      };
+    }
+    testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function testing_trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(testing_trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+
+  return Scheduler.Event.NEXT;
+}
+
+
+function testing_trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var risk_taskMaxDurationReached;
+var _key_resp_17_allKeys;
+var certain_left;
+var left_text;
+var right_text;
+var response_made;
+var response_time;
+var x_pos_risk_response;
+var risk_opac;
+var risk_taskMaxDuration;
+var risk_taskComponents;
+function risk_taskRoutineBegin(snapshot) {
+  return async function () {
+    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
+    
+    //--- Prepare to start Routine 'risk_task' ---
+    t = 0;
+    frameN = -1;
+    continueRoutine = true; // until we're told otherwise
+    // keep track of whether this Routine was forcibly ended
+    routineForceEnded = false;
+    risk_taskClock.reset();
+    routineTimer.reset();
+    risk_taskMaxDurationReached = false;
+    // update component parameters for each repeat
+    key_resp_17.keys = undefined;
+    key_resp_17.rt = undefined;
+    _key_resp_17_allKeys = [];
+    // Run 'Begin Routine' code from code_10
+    certain_left = (Math.random() < 0.5);
+    if (certain_left) {
+        left_text = "$" + certain_amount.toString() + " for sure";
+        right_text = "$" + gamble_amount.toString() + " with a 50% chance";
+    } else {
+        left_text = "$" + gamble_amount.toString() + " with a 50% chance";
+        right_text = "$" + certain_amount.toString() + " for sure";
+    }
+    
+    response_made = false;
+    response_time = null;
+    x_pos_risk_response = 0;
+    risk_opac = 0;
+    Left_Option.setText(left_text);
+    text_4.setText(right_text);
+    psychoJS.experiment.addData('risk_task.started', globalClock.getTime());
+    risk_taskMaxDuration = null
+    // keep track of which components have finished
+    risk_taskComponents = [];
+    risk_taskComponents.push(key_resp_17);
+    risk_taskComponents.push(Header);
+    risk_taskComponents.push(Left_Option);
+    risk_taskComponents.push(text_4);
+    risk_taskComponents.push(Instructions);
+    risk_taskComponents.push(Response_Indicator);
+    
+    for (const thisComponent of risk_taskComponents)
+      if ('status' in thisComponent)
+        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+function risk_taskRoutineEachFrame() {
+  return async function () {
+    //--- Loop for each frame of Routine 'risk_task' ---
+    // get current time
+    t = risk_taskClock.getTime();
+    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
+    // update/draw components on each frame
+    
+    // *key_resp_17* updates
+    if (t >= 0.0 && key_resp_17.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      key_resp_17.tStart = t;  // (not accounting for frame time here)
+      key_resp_17.frameNStart = frameN;  // exact frame index
+      
+      // keyboard checking is just starting
+      psychoJS.window.callOnFlip(function() { key_resp_17.clock.reset(); });  // t=0 on next screen flip
+      psychoJS.window.callOnFlip(function() { key_resp_17.start(); }); // start on screen flip
+      psychoJS.window.callOnFlip(function() { key_resp_17.clearEvents(); });
+    }
+    
+    // if key_resp_17 is active this frame...
+    if (key_resp_17.status === PsychoJS.Status.STARTED) {
+      let theseKeys = key_resp_17.getKeys({
+        keyList: typeof ['left','right'] === 'string' ? [['left','right']] : ['left','right'], 
+        waitRelease: false
+      });
+      _key_resp_17_allKeys = _key_resp_17_allKeys.concat(theseKeys);
+      if (_key_resp_17_allKeys.length > 0) {
+        key_resp_17.keys = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].name;  // just the last key pressed
+        key_resp_17.rt = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].rt;
+        key_resp_17.duration = _key_resp_17_allKeys[_key_resp_17_allKeys.length - 1].duration;
+      }
+    }
+    
+    // Run 'Each Frame' code from code_10
+    if (key_resp_17.keys && !response_made) {
+        response_made = true;
+        response_time = t;
+        x_pos_risk_response = (key_resp_17.keys === 'left') ? -0.35 : 0.35;
+        risk_opac = 1;
+    }
+    if (response_made && t >= response_time + 1.0) {
+        continueRoutine = false;
+    }
+    
+    // *Header* updates
+    if (t >= 0.0 && Header.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Header.tStart = t;  // (not accounting for frame time here)
+      Header.frameNStart = frameN;  // exact frame index
+      
+      Header.setAutoDraw(true);
+    }
+    
+    
+    // if Header is active this frame...
+    if (Header.status === PsychoJS.Status.STARTED) {
+    }
+    
+    
+    // *Left_Option* updates
+    if (t >= 0.0 && Left_Option.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Left_Option.tStart = t;  // (not accounting for frame time here)
+      Left_Option.frameNStart = frameN;  // exact frame index
+      
+      Left_Option.setAutoDraw(true);
+    }
+    
+    
+    // if Left_Option is active this frame...
+    if (Left_Option.status === PsychoJS.Status.STARTED) {
+    }
+    
+    
+    // *text_4* updates
+    if (t >= 0.0 && text_4.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_4.tStart = t;  // (not accounting for frame time here)
+      text_4.frameNStart = frameN;  // exact frame index
+      
+      text_4.setAutoDraw(true);
+    }
+    
+    
+    // if text_4 is active this frame...
+    if (text_4.status === PsychoJS.Status.STARTED) {
+    }
+    
+    
+    // *Instructions* updates
+    if (t >= 0.0 && Instructions.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      Instructions.tStart = t;  // (not accounting for frame time here)
+      Instructions.frameNStart = frameN;  // exact frame index
+      
+      Instructions.setAutoDraw(true);
+    }
+    
+    
+    // if Instructions is active this frame...
+    if (Instructions.status === PsychoJS.Status.STARTED) {
+    }
+    
+    
+    // *Response_Indicator* updates
+    if (t >= 0.0 && Response_Indicator.status === PsychoJS.Status.NOT_STARTED) {
+      // update params
+      Response_Indicator.setOpacity(risk_opac, false);
+      Response_Indicator.setPos([x_pos_risk_response, (- 0.15)], false);
+      // keep track of start time/frame for later
+      Response_Indicator.tStart = t;  // (not accounting for frame time here)
+      Response_Indicator.frameNStart = frameN;  // exact frame index
+      
+      Response_Indicator.setAutoDraw(true);
+    }
+    
+    
+    // if Response_Indicator is active this frame...
+    if (Response_Indicator.status === PsychoJS.Status.STARTED) {
+      // update params
+      Response_Indicator.setOpacity(risk_opac, false);
+      Response_Indicator.setPos([x_pos_risk_response, (- 0.15)], false);
+    }
+    
+    // check for quit (typically the Esc key)
+    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
+      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+    }
+    
+    // check if the Routine should terminate
+    if (!continueRoutine) {  // a component has requested a forced-end of Routine
+      routineForceEnded = true;
+      return Scheduler.Event.NEXT;
+    }
+    
+    continueRoutine = false;  // reverts to True if at least one component still running
+    for (const thisComponent of risk_taskComponents)
+      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
+        continueRoutine = true;
+        break;
+      }
+    
+    // refresh the screen if continuing
+    if (continueRoutine) {
+      return Scheduler.Event.FLIP_REPEAT;
+    } else {
+      return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var chose_certain;
+function risk_taskRoutineEnd(snapshot) {
+  return async function () {
+    //--- Ending Routine 'risk_task' ---
+    for (const thisComponent of risk_taskComponents) {
+      if (typeof thisComponent.setAutoDraw === 'function') {
+        thisComponent.setAutoDraw(false);
+      }
+    }
+    psychoJS.experiment.addData('risk_task.stopped', globalClock.getTime());
+    // update the trial handler
+    if (currentLoop instanceof MultiStairHandler) {
+      currentLoop.addResponse(key_resp_17.corr, level);
+    }
+    psychoJS.experiment.addData('key_resp_17.keys', key_resp_17.keys);
+    if (typeof key_resp_17.keys !== 'undefined') {  // we had a response
+        psychoJS.experiment.addData('key_resp_17.rt', key_resp_17.rt);
+        psychoJS.experiment.addData('key_resp_17.duration', key_resp_17.duration);
+        }
+    
+    key_resp_17.stop();
+    // Run 'End Routine' code from code_10
+    chose_certain = ((key_resp_17.keys === "left") === certain_left) ? 1 : 0;
+    risk_choices.push(chose_certain);
+    risk_certain.push(certain_amount);
+    risk_gamble.push(gamble_amount);
+    risk_certain_left.push(certain_left ? 1 : 0);
+    // the Routine "risk_task" was not non-slip safe, so reset the non-slip timer
+    routineTimer.reset();
+    
+    // Routines running outside a loop should always advance the datafile row
+    if (currentLoop === psychoJS.experiment) {
+      psychoJS.experiment.nextEntry(snapshot);
+    }
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+var screeningMaxDurationReached;
+var passed_screening;
+var screeningMaxDuration;
+var screeningComponents;
+function screeningRoutineBegin(snapshot) {
+  return async function () {
+    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
+    
+    //--- Prepare to start Routine 'screening' ---
+    t = 0;
+    frameN = -1;
+    continueRoutine = true; // until we're told otherwise
+    // keep track of whether this Routine was forcibly ended
+    routineForceEnded = false;
+    screeningClock.reset(routineTimer.getTime());
+    routineTimer.add(0.500000);
+    screeningMaxDurationReached = false;
+    // update component parameters for each repeat
+    // Run 'Begin Routine' code from code_11
+    let best_alpha = 0;
+    let best_ll = -999999;
+    
+    for (let a_int = 1; a_int <= 300; a_int++) {
+        let alpha = a_int / 100.0;
+        let ll = 0;
+        for (let i = 0; i < risk_choices.length; i++) {
+            let v_certain = Math.pow(risk_certain[i], alpha);
+            let v_gamble = 0.5 * Math.pow(risk_gamble[i], alpha);
+            let diff = v_certain - v_gamble;
+            diff = Math.max(-500, Math.min(500, diff));
+            let p_certain = 1.0 / (1.0 + Math.exp(-0.05 * diff));
+            p_certain = Math.max(0.001, Math.min(0.999, p_certain));
+            if (risk_choices[i] === 1) {
+                ll += Math.log(p_certain);
+            } else {
+                ll += Math.log(1.0 - p_certain);
+            }
+        }
+        if (ll > best_ll) {
+            best_ll = ll;
+            best_alpha = alpha;
+        }
+    }
+    
+    psychoJS.experiment.addData('crra_alpha', best_alpha);
+    passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
+    psychoJS.experiment.addData('passed_screening', passed_screening);
+    psychoJS.experiment.addData('screening.started', globalClock.getTime());
+    screeningMaxDuration = 0.5
+    // keep track of which components have finished
+    screeningComponents = [];
+    screeningComponents.push(text_screening);
+    
+    for (const thisComponent of screeningComponents)
+      if ('status' in thisComponent)
+        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+var frameRemains;
+function screeningRoutineEachFrame() {
+  return async function () {
+    //--- Loop for each frame of Routine 'screening' ---
+    // get current time
+    t = screeningClock.getTime();
+    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
+    // update/draw components on each frame
+    // is it time to end the Routine? (based on local clock)
+    if (t > screeningMaxDuration) {
+        screeningMaxDurationReached = true
+        continueRoutine = false
+    }
+    
+    // *text_screening* updates
+    if (t >= 0.0 && text_screening.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_screening.tStart = t;  // (not accounting for frame time here)
+      text_screening.frameNStart = frameN;  // exact frame index
+      
+      text_screening.setAutoDraw(true);
+    }
+    
+    
+    // if text_screening is active this frame...
+    if (text_screening.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 0.5 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (text_screening.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      text_screening.tStop = t;  // not accounting for scr refresh
+      text_screening.frameNStop = frameN;  // exact frame index
+      // update status
+      text_screening.status = PsychoJS.Status.FINISHED;
+      text_screening.setAutoDraw(false);
+    }
+    
+    // check for quit (typically the Esc key)
+    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
+      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+    }
+    
+    // check if the Routine should terminate
+    if (!continueRoutine) {  // a component has requested a forced-end of Routine
+      routineForceEnded = true;
+      return Scheduler.Event.NEXT;
+    }
+    
+    continueRoutine = false;  // reverts to True if at least one component still running
+    for (const thisComponent of screeningComponents)
+      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
+        continueRoutine = true;
+        break;
+      }
+    
+    // refresh the screen if continuing
+    if (continueRoutine && routineTimer.getTime() > 0) {
+      return Scheduler.Event.FLIP_REPEAT;
+    } else {
+      return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+function screeningRoutineEnd(snapshot) {
+  return async function () {
+    //--- Ending Routine 'screening' ---
+    for (const thisComponent of screeningComponents) {
+      if (typeof thisComponent.setAutoDraw === 'function') {
+        thisComponent.setAutoDraw(false);
+      }
+    }
+    psychoJS.experiment.addData('screening.stopped', globalClock.getTime());
+    if (routineForceEnded) {
+        routineTimer.reset();} else if (screeningMaxDurationReached) {
+        screeningClock.add(screeningMaxDuration);
+    } else {
+        screeningClock.add(0.500000);
+    }
+    // Routines running outside a loop should always advance the datafile row
+    if (currentLoop === psychoJS.experiment) {
+      psychoJS.experiment.nextEntry(snapshot);
+    }
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+var screen_outMaxDurationReached;
+var screen_outMaxDuration;
+var screen_outComponents;
+function screen_outRoutineBegin(snapshot) {
+  return async function () {
+    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
+    
+    //--- Prepare to start Routine 'screen_out' ---
+    t = 0;
+    frameN = -1;
+    continueRoutine = true; // until we're told otherwise
+    // keep track of whether this Routine was forcibly ended
+    routineForceEnded = false;
+    screen_outClock.reset(routineTimer.getTime());
+    routineTimer.add(3.000000);
+    screen_outMaxDurationReached = false;
+    // update component parameters for each repeat
+    // Run 'Begin Routine' code from code_12
+    if (passed_screening) {
+        continueRoutine = false;
+    }
+    
+    psychoJS.experiment.addData('screen_out.started', globalClock.getTime());
+    screen_outMaxDuration = null
+    // keep track of which components have finished
+    screen_outComponents = [];
+    screen_outComponents.push(text_12);
+    
+    for (const thisComponent of screen_outComponents)
+      if ('status' in thisComponent)
+        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+function screen_outRoutineEachFrame() {
+  return async function () {
+    //--- Loop for each frame of Routine 'screen_out' ---
+    // get current time
+    t = screen_outClock.getTime();
+    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
+    // update/draw components on each frame
+    
+    // *text_12* updates
+    if (t >= 0.0 && text_12.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_12.tStart = t;  // (not accounting for frame time here)
+      text_12.frameNStart = frameN;  // exact frame index
+      
+      text_12.setAutoDraw(true);
+    }
+    
+    
+    // if text_12 is active this frame...
+    if (text_12.status === PsychoJS.Status.STARTED) {
+    }
+    
+    frameRemains = 0.0 + 3.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    if (text_12.status === PsychoJS.Status.STARTED && t >= frameRemains) {
+      // keep track of stop time/frame for later
+      text_12.tStop = t;  // not accounting for scr refresh
+      text_12.frameNStop = frameN;  // exact frame index
+      // update status
+      text_12.status = PsychoJS.Status.FINISHED;
+      text_12.setAutoDraw(false);
+    }
+    
+    // check for quit (typically the Esc key)
+    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
+      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+    }
+    
+    // check if the Routine should terminate
+    if (!continueRoutine) {  // a component has requested a forced-end of Routine
+      routineForceEnded = true;
+      return Scheduler.Event.NEXT;
+    }
+    
+    continueRoutine = false;  // reverts to True if at least one component still running
+    for (const thisComponent of screen_outComponents)
+      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
+        continueRoutine = true;
+        break;
+      }
+    
+    // refresh the screen if continuing
+    if (continueRoutine && routineTimer.getTime() > 0) {
+      return Scheduler.Event.FLIP_REPEAT;
+    } else {
+      return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+function screen_outRoutineEnd(snapshot) {
+  return async function () {
+    //--- Ending Routine 'screen_out' ---
+    for (const thisComponent of screen_outComponents) {
+      if (typeof thisComponent.setAutoDraw === 'function') {
+        thisComponent.setAutoDraw(false);
+      }
+    }
+    psychoJS.experiment.addData('screen_out.stopped', globalClock.getTime());
+    // Run 'End Routine' code from code_12
+    if (!passed_screening) {
+        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV', '');
+        psychoJS.quit({message: 'You do not meet the eligibility criteria. You will be redirected shortly.', isCompleted: true, showOK: false});
+    }
+    if (routineForceEnded) {
+        routineTimer.reset();} else if (screen_outMaxDurationReached) {
+        screen_outClock.add(screen_outMaxDuration);
+    } else {
+        screen_outClock.add(3.000000);
+    }
+    // Routines running outside a loop should always advance the datafile row
+    if (currentLoop === psychoJS.experiment) {
+      psychoJS.experiment.nextEntry(snapshot);
+    }
+    return Scheduler.Event.NEXT;
+  }
+}
+
 
 var risk_to_main_bridgeMaxDurationReached;
 var _key_resp_bridge_allKeys;
