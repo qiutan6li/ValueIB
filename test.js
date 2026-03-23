@@ -687,6 +687,7 @@ async function experimentInit() {
   
   psychoJS.experiment.addData("left_distr", left_distr);
   psychoJS.experiment.addData("right_distr", right_distr);
+  psychoJS.experiment.addData("certain_left_all", "");
   
   text_intro = new visual.TextStim({
     win: psychoJS.window,
