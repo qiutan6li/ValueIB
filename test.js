@@ -1,4 +1,4 @@
-﻿/************* 
+/************* 
  * Test *
  *************/
 
@@ -3634,7 +3634,7 @@ function screeningRoutineBegin(snapshot) {
         }
     }
     
-    psychoJS.experiment.addData('crra_alpha', best_alpha);
+    psychoJS.experiment.addData('crra_alpha', frameN);
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
