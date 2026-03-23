@@ -679,7 +679,6 @@ async function experimentInit() {
   
   psychoJS.experiment.addData("left_distr", left_distr);
   psychoJS.experiment.addData("right_distr", right_distr);
-  psychoJS.experiment.addData("certain_left_all", "");
   
   text_intro = new visual.TextStim({
     win: psychoJS.window,
@@ -3636,7 +3635,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
-    psychoJS.experiment.addData('certain_left_all', JSON.stringify(risk_certain_left));
+    psychoJS.experiment.addData('certain_left_all', risk_certain_left.join(''));
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
