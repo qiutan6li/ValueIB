@@ -687,7 +687,6 @@ async function experimentInit() {
   
   psychoJS.experiment.addData("left_distr", left_distr);
   psychoJS.experiment.addData("right_distr", right_distr);
-  psychoJS.experiment.addData("certain_left", "");
   
   text_intro = new visual.TextStim({
     win: psychoJS.window,
@@ -3372,10 +3371,7 @@ function risk_taskRoutineBegin(snapshot) {
     _key_resp_17_allKeys = [];
     // Run 'Begin Routine' code from code_10
     certain_left = (Math.random() < 0.5);
-    psychoJS.experiment.addData("certain_left", certain_left ? 1 : 0);
-    if (typeof risk_trials !== 'undefined') {
-        risk_trials.getCurrentTrial()["certain_left"] = certain_left ? 1 : 0;
-    }
+    key_resp_17.corr = certain_left ? 1 : 0;
     if (certain_left) {
         left_text = "$" + certain_amount.toString() + " for sure";
         right_text = "$" + gamble_amount.toString() + " with a 50% chance";
