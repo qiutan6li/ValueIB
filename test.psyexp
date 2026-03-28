@@ -756,6 +756,175 @@
         <Param val="" valType="list" updates="constant" name="vertices"/>
       </PolygonComponent>
     </Routine>
+    <Routine name="transition_msg2">
+      <RoutineSettingsComponent name="transition_msg2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="transition_msg2" valType="code" updates="None" name="name"/>
+        <Param val="False" valType="bool" updates="None" name="newTextAfterReset"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="skipIf"/>
+        <Param val="window units" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="useWindowColor"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_trans2_top" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_trans2_top" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.33)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_trans2_bold1" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="bold"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_trans2_bold1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.17)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="If you do not respond in time, the trial will be marked as Elapsed." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_trans2_mid" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_trans2_mid" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.04)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Press space to continue to the next trial. Elapsed trials will be repeated at the end." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_trans2_bold2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="bold"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_trans2_bold2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.12)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Please look at each option carefully and choose as if every trial could be the one that counts." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_trans2_bottom" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_trans2_bottom" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.27)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Press space to continue." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_trans2" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_trans2" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="None" name="registerOn"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="None" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
     <Routine name="testing_trial">
       <RoutineSettingsComponent name="testing_trial" plugin="None">
         <Param val="none" valType="str" updates="None" name="backgroundFit"/>
@@ -9553,7 +9722,7 @@
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
         <Param val="" valType="code" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. &amp;#10;&amp;#10;As shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. &amp;#10;&amp;#10;Press space to start the training trials." valType="str" updates="constant" name="text"/>
+        <Param val="We will now complete 100 training trials as Part 1 of the two-part training. In these trials, you have unlimited time to view the cards and you get feedback after each trial. &amp;#10;&amp;#10;As shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. &amp;#10;&amp;#10;Press space to start the training trials." valType="str" updates="constant" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
         <Param val="" valType="num" updates="constant" name="wrapWidth"/>
@@ -15012,32 +15181,84 @@
         <Param val="" valType="code" updates="constant" name="stopVal"/>
         <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
       </RoutineSettingsComponent>
-      <TextComponent name="text_transition" plugin="None">
+      <TextComponent name="text_transition_top" plugin="None">
         <Param val="white" valType="color" updates="constant" name="color"/>
         <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
         <Param val="1" valType="num" updates="constant" name="contrast"/>
         <Param val="False" valType="bool" updates="None" name="disabled"/>
-        <Param val="False" valType="code" updates="constant" name="draggable"/>
         <Param val="" valType="code" updates="None" name="durationEstim"/>
-        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
         <Param val="Arial" valType="str" updates="constant" name="font"/>
         <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
         <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
-        <Param val="text_transition" valType="code" updates="None" name="name"/>
-        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="text_transition_top" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
-        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
-        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="(0, 0.28)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
-        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
-        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="Training completed! &amp;#10;&amp;#10;We are now moving to the testing phase. There will be no feedback after each trial.&amp;#10;&amp;#10;From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.&amp;#10;&amp;#10;On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.&amp;#10;&amp;#10;Please look at each option carefully and choose as if every trial could be the one that counts.&amp;#10;&amp;#10;Press space to continue." valType="str" updates="constant" name="text"/>
+        <Param val="Training completed!&amp;#10;&amp;#10;We are now moving to the testing phase." valType="str" updates="constant" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
-        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_transition_bold" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="bold"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_transition_bold" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.12)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="There will be no feedback after each trial." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_transition_bottom" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_transition_bottom" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.18)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.&amp;#10;&amp;#10;Press space to continue." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
       </TextComponent>
       <KeyboardComponent name="key_resp_18" plugin="None">
         <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
@@ -15302,7 +15523,7 @@
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
         <Param val="" valType="num" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="You will now complete 25 practice trials so you can practice making choices with this payout structure in mind.&amp;#10;&amp;#10;After each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.&amp;#10;&amp;#10;Press space to begin." valType="str" updates="constant" name="text"/>
+        <Param val="You will now complete 25 training trials for Part 2, so you can practice making choices with this payout structure in mind.&amp;#10;&amp;#10;After each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.&amp;#10;&amp;#10;Press space to begin." valType="str" updates="constant" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
         <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
@@ -15345,32 +15566,84 @@
         <Param val="" valType="code" updates="constant" name="stopVal"/>
         <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
       </RoutineSettingsComponent>
-      <TextComponent name="text_tra" plugin="None">
+      <TextComponent name="text_tra_top" plugin="None">
         <Param val="white" valType="color" updates="constant" name="color"/>
         <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
         <Param val="1" valType="num" updates="constant" name="contrast"/>
         <Param val="False" valType="bool" updates="None" name="disabled"/>
-        <Param val="False" valType="code" updates="constant" name="draggable"/>
         <Param val="" valType="code" updates="None" name="durationEstim"/>
-        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
         <Param val="Arial" valType="str" updates="constant" name="font"/>
         <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
         <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
-        <Param val="text_tra" valType="code" updates="None" name="name"/>
-        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="text_tra_top" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
-        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
-        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="(0, 0.32)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
-        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
         <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
-        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
         <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
-        <Param val="Great work completing the training!&amp;#10;&amp;#10;In the real experiment, you will make 600 predictions. We will randomly select one of these predictions and give you a bonus payment based on the choice you made.&amp;#10;&amp;#10;If you selected the green horse, you will receive $5 regardless of which horse actually won.&amp;#10;If you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.&amp;#10;&amp;#10;In other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.&amp;#10;&amp;#10;Press space to continue." valType="str" updates="constant" name="text"/>
+        <Param val="Great job completing Part 1 of the two-part training!&amp;#10;&amp;#10;In the real experiment, you will make 600 predictions." valType="str" updates="constant" name="text"/>
         <Param val="from exp settings" valType="str" updates="None" name="units"/>
         <Param val="" valType="code" updates="None" name="validator"/>
-        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_tra_bold" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="bold"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_tra_bold" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.02)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="We will randomly select one of these predictions and give you a bonus payment based on the choice you made.&amp;#10;&amp;#10;If you selected the green horse, you will receive $5 regardless of which horse actually won. If you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_tra_bottom" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="code" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_tra_bottom" valType="code" updates="None" name="name"/>
+        <Param val="" valType="code" updates="None" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.32)" valType="list" updates="constant" name="pos"/>
+        <Param val="" valType="code" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="num" updates="constant" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="num" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="In other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.&amp;#10;&amp;#10;Press space to continue." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1.2" valType="num" updates="constant" name="wrapWidth"/>
       </TextComponent>
       <KeyboardComponent name="key" plugin="None">
         <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
@@ -16363,6 +16636,7 @@
     <Routine name="pretesting_feedback"/>
     <LoopTerminator name="pretesting_trials"/>
     <Routine name="transition_msg"/>
+    <Routine name="transition_msg2"/>
     <LoopInitiator loopType="TrialHandler" name="testing_trials">
       <Param name="Selected rows" updates="None" val="$repeatIndices" valType="str"/>
       <Param name="conditions" updates="None" val="[{'shape1': 'shape_3', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 1}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 1, 'pred_distr': 2, 'trial_ind': 2}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 1, 'pred_distr': 2, 'trial_ind': 3}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 1, 'pred_distr': 2, 'trial_ind': 4}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 5}, {'shape1': 'shape_2', 'shape2': 'shape_4', 'shape3': 'shape_1', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 6}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_1', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 7}, {'shape1': 'shape_1', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 8}, {'shape1': 'shape_3', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 9}, {'shape1': 'shape_4', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 10}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 11}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 12}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 13}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 14}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 15}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 16}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 17}, {'shape1': 'shape_2', 'shape2': 'shape_4', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 18}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 19}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 20}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 21}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 22}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 23}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 24}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 25}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 26}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 27}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 28}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 29}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 30}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 31}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 32}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 33}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 34}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 35}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 36}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 37}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 2, 'trial_ind': 38}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 2, 'trial_ind': 39}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 40}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 41}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 42}, {'shape1': 'shape_4', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 43}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 44}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 45}, {'shape1': 'shape_2', 'shape2': 'shape_4', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 46}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 47}, {'shape1': 'shape_4', 'shape2': 'shape_4', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 48}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 49}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 50}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 51}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 52}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 53}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 54}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 55}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 56}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 57}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 58}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 59}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 60}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 61}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 62}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 63}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 64}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 65}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 66}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 67}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 68}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 69}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 70}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 71}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 72}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 73}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 74}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 75}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 76}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 77}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 78}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 79}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 80}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 81}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 82}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 83}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 84}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 85}, {'shape1': 'shape_3', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 86}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 87}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 88}, {'shape1': 'shape_3', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 89}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 90}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 91}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 92}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 93}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 94}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 95}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 96}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 97}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 98}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 99}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 100}, {'shape1': 'shape_4', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 101}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 102}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 103}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 104}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 105}, {'shape1': 'shape_4', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 1, 'pred_distr': 1, 'trial_ind': 106}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 107}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 108}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 109}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 110}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 111}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 112}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 113}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 114}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 115}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 116}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 117}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 118}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 119}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 120}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 121}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 122}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 123}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 124}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 125}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 126}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 127}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 128}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 129}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 130}, {'shape1': 'shape_3', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 131}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 132}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 133}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 134}, {'shape1': 'shape_3', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 135}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 136}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 137}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 138}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 139}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 140}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 141}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 142}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 143}, {'shape1': 'shape_4', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 144}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 145}, {'shape1': 'shape_4', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 146}, {'shape1': 'shape_3', 'shape2': 'shape_4', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 147}, {'shape1': 'shape_4', 'shape2': 'shape_4', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 148}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_4', 'shape4': 'shape_4', 'distr': 1, 'pred_distr': 1, 'trial_ind': 149}, {'shape1': 'shape_4', 'shape2': 'shape_4', 'shape3': 'shape_4', 'shape4': 'shape_3', 'distr': 1, 'pred_distr': 1, 'trial_ind': 150}, {'shape1': 'shape_1', 'shape2': 'shape_1', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 151}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 152}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 153}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 154}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 155}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 156}, {'shape1': 'shape_1', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 157}, {'shape1': 'shape_1', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 158}, {'shape1': 'shape_1', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 159}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 160}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 161}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 162}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 163}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 164}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 165}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 166}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 167}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 168}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 169}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 170}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 171}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 172}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 173}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 174}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 175}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 176}, {'shape1': 'shape_3', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 177}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 178}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 179}, {'shape1': 'shape_3', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 180}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 181}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 182}, {'shape1': 'shape_3', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 183}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 184}, {'shape1': 'shape_1', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 185}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 186}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 187}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 188}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 189}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 190}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 191}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 192}, {'shape1': 'shape_1', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 2, 'pred_distr': 2, 'trial_ind': 193}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 194}, {'shape1': 'shape_1', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 195}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 196}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 197}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_1', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 198}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 2, 'trial_ind': 199}, {'shape1': 'shape_2', 'shape2': 'shape_1', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 200}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_1', 'shape4': 'shape_4', 'distr': 2, 'pred_distr': 1, 'trial_ind': 201}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_1', 'distr': 2, 'pred_distr': 1, 'trial_ind': 202}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 203}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 204}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 205}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 206}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 207}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 208}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 209}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 210}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 211}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 212}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 213}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 214}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 215}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 216}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 217}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 218}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 219}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 220}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 221}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 222}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 223}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 224}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 225}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 226}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 227}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 228}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 229}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 230}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 231}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 232}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 233}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 234}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 235}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 236}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 237}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 238}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 239}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 240}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 241}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 242}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 243}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 244}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 245}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 246}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 247}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 248}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 249}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 250}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 251}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 252}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 253}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 254}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 255}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 256}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 257}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 258}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 259}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 260}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 261}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 262}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 263}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 2, 'pred_distr': 2, 'trial_ind': 264}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_2', 'shape4': 'shape_4', 'distr': 2, 'pred_distr': 2, 'trial_ind': 265}, {'shape1': 'shape_2', 'shape2': 'shape_4', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 266}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 267}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 268}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 269}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 270}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 271}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 272}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 273}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 274}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 275}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 276}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 277}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 278}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 279}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 280}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 281}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 282}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 283}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 284}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 285}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 2, 'trial_ind': 286}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 2, 'trial_ind': 287}, {'shape1': 'shape_2', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 288}, {'shape1': 'shape_2', 'shape2': 'shape_4', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 289}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 290}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 291}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_4', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 292}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 293}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 294}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_2', 'distr': 2, 'pred_distr': 1, 'trial_ind': 295}, {'shape1': 'shape_2', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 296}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_2', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 297}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 298}, {'shape1': 'shape_3', 'shape2': 'shape_2', 'shape3': 'shape_3', 'shape4': 'shape_4', 'distr': 2, 'pred_distr': 1, 'trial_ind': 299}, {'shape1': 'shape_3', 'shape2': 'shape_3', 'shape3': 'shape_3', 'shape4': 'shape_3', 'distr': 2, 'pred_distr': 1, 'trial_ind': 300}]" valType="str"/>

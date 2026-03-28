@@ -1,4 +1,4 @@
-﻿/************* 
+/************* 
  * Test *
  *************/
 
@@ -196,6 +196,9 @@ flowScheduler.add(pretesting_trialsLoopEnd);
 flowScheduler.add(transition_msgRoutineBegin());
 flowScheduler.add(transition_msgRoutineEachFrame());
 flowScheduler.add(transition_msgRoutineEnd());
+flowScheduler.add(transition_msg2RoutineBegin());
+flowScheduler.add(transition_msg2RoutineEachFrame());
+flowScheduler.add(transition_msg2RoutineEnd());
 const testing_trialsLoopScheduler = new Scheduler(psychoJS);
 flowScheduler.add(testing_trialsLoopBegin(testing_trialsLoopScheduler));
 flowScheduler.add(testing_trialsLoopScheduler);
@@ -456,6 +459,9 @@ var text_intro_44;
 var bonus_practice_introClock;
 var text_bonus_practice;
 var key_resp_bonus_practice;
+var text_tra_top;
+var text_tra_bold;
+var text_tra_bottom;
 var transition_msg1Clock;
 var text_tra;
 var key;
@@ -496,8 +502,17 @@ var horse_left_47;
 var horse_right_47;
 var key_resp_19;
 var textintro1_2;
+var transition_msg2Clock;
+var text_trans2_top;
+var text_trans2_bold1;
+var text_trans2_mid;
+var text_trans2_bold2;
+var text_trans2_bottom;
+var key_resp_trans2;
 var transition_msgClock;
-var text_transition;
+var text_transition_top;
+var text_transition_bold;
+var text_transition_bottom;
 var key_resp_18;
 var testing_trialClock;
 var testing_trial_maskClock;
@@ -1619,7 +1634,7 @@ async function experimentInit() {
   text_intro_30 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_intro_30',
-    text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
+    text: 'We will now complete 100 training trials as Part 1 of the two-part training. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
@@ -2016,7 +2031,7 @@ async function experimentInit() {
   text_bonus_practice = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_bonus_practice',
-    text: 'You will now complete 25 practice trials so you can practice making choices with this payout structure in mind.\n\nAfter each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.\n\nPress space to begin.',
+    text: 'You will now complete 25 training trials for Part 2, so you can practice making choices with this payout structure in mind.\n\nAfter each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.\n\nPress space to begin.',
     font: 'Arial',
     units: undefined,
     pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.2, ori: 0.0,
@@ -2028,17 +2043,41 @@ async function experimentInit() {
 
   // Initialize components for Routine "transition_msg1"
   transition_msg1Clock = new util.Clock();
-  text_tra = new visual.TextStim({
+  text_tra_top = new visual.TextStim({
     win: psychoJS.window,
-    name: 'text_tra',
-    text: 'Great work completing the training!\n\nIn the real experiment, you will make 600 predictions. We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won.\nIf you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.\n\nIn other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
+    name: 'text_tra_top',
+    text: 'Great job completing Part 1 of the two-part training!\n\nIn the real experiment, you will make 600 predictions.',
     font: 'Arial',
-    units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
+    units: undefined,
+    pos: [0, 0.32], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
-    color: new util.Color('white'),  opacity: undefined,
-    depth: 0.0 
+    color: new util.Color('white'), opacity: undefined,
+    depth: 0.0
   });
+  text_tra_bold = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_tra_bold',
+    text: 'We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won. If you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, 0.02], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    bold: true,
+    languageStyle: 'LTR',
+    color: new util.Color('white'), opacity: undefined,
+    depth: -0.1
+  });
+  text_tra_bottom = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_tra_bottom',
+    text: 'In other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, -0.32], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'), opacity: undefined,
+    depth: -0.2
+  });
+
   
   key = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
@@ -2417,20 +2456,84 @@ async function experimentInit() {
   
   // Initialize components for Routine "transition_msg"
   transition_msgClock = new util.Clock();
-  text_transition = new visual.TextStim({
+  text_transition_top = new visual.TextStim({
     win: psychoJS.window,
-    name: 'text_transition',
-    text: 'Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
+    name: 'text_transition_top',
+    text: 'Training completed!\n\nWe are now moving to the testing phase.',
     font: 'Arial',
-    units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
+    units: undefined,
+    pos: [0, 0.28], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
-    color: new util.Color('white'),  opacity: undefined,
-    depth: 0.0 
+    color: new util.Color('white'), opacity: undefined,
+    depth: 0.0
+  });
+  text_transition_bold = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_transition_bold',
+    text: 'There will be no feedback after each trial.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, 0.12], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    bold: true,
+    languageStyle: 'LTR',
+    color: new util.Color('white'), opacity: undefined,
+    depth: -0.1
+  });
+  text_transition_bottom = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_transition_bottom',
+    text: 'From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nPress space to continue.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, -0.18], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'), opacity: undefined,
+    depth: -0.2
   });
   
   key_resp_18 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
+  // Initialize components for Routine "transition_msg2"
+  transition_msg2Clock = new util.Clock();
+  text_trans2_top = new visual.TextStim({
+    win: psychoJS.window, name: 'text_trans2_top',
+    text: 'On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond.',
+    font: 'Arial', units: undefined,
+    pos: [0, 0.33], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: 0.0
+  });
+  text_trans2_bold1 = new visual.TextStim({
+    win: psychoJS.window, name: 'text_trans2_bold1',
+    text: 'If you do not respond in time, the trial will be marked as Elapsed.',
+    font: 'Arial', units: undefined,
+    pos: [0, 0.17], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    bold: true,
+    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.1
+  });
+  text_trans2_mid = new visual.TextStim({
+    win: psychoJS.window, name: 'text_trans2_mid',
+    text: 'Press space to continue to the next trial. Elapsed trials will be repeated at the end.',
+    font: 'Arial', units: undefined,
+    pos: [0, 0.04], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.2
+  });
+  text_trans2_bold2 = new visual.TextStim({
+    win: psychoJS.window, name: 'text_trans2_bold2',
+    text: 'Please look at each option carefully and choose as if every trial could be the one that counts.',
+    font: 'Arial', units: undefined,
+    pos: [0, -0.12], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    bold: true,
+    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.3
+  });
+  text_trans2_bottom = new visual.TextStim({
+    win: psychoJS.window, name: 'text_trans2_bottom',
+    text: 'Press space to continue.',
+    font: 'Arial', units: undefined,
+    pos: [0, -0.27], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.4
+  });
+  key_resp_trans2 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+
   // Initialize components for Routine "testing_trial"
   testing_trialClock = new util.Clock();
   testing_trial_maskClock = new util.Clock();
@@ -3217,6 +3320,83 @@ function pretesting_trialsLoopEndIteration(scheduler, snapshot) {
   };
 }
 
+
+
+var transition_msg2MaxDurationReached;
+var _key_resp_trans2_allKeys;
+var transition_msg2MaxDuration;
+var transition_msg2Components;
+function transition_msg2RoutineBegin(snapshot) {
+  return async function () {
+    TrialHandler.fromSnapshot(snapshot);
+    t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
+    transition_msg2Clock.reset(); routineTimer.reset();
+    transition_msg2MaxDurationReached = false;
+    key_resp_trans2.keys = undefined; key_resp_trans2.rt = undefined; _key_resp_trans2_allKeys = [];
+    psychoJS.experiment.addData('transition_msg2.started', globalClock.getTime());
+    transition_msg2MaxDuration = null;
+    transition_msg2Components = [];
+    transition_msg2Components.push(text_trans2_top);
+    transition_msg2Components.push(text_trans2_bold1);
+    transition_msg2Components.push(text_trans2_mid);
+    transition_msg2Components.push(text_trans2_bold2);
+    transition_msg2Components.push(text_trans2_bottom);
+    transition_msg2Components.push(key_resp_trans2);
+    for (const thisComponent of transition_msg2Components)
+      if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
+    return Scheduler.Event.NEXT;
+  }
+}
+
+function transition_msg2RoutineEachFrame() {
+  return async function () {
+    t = transition_msg2Clock.getTime(); frameN = frameN + 1;
+    for (const stim of [text_trans2_top, text_trans2_bold1, text_trans2_mid, text_trans2_bold2, text_trans2_bottom]) {
+      if (t >= 0.0 && stim.status === PsychoJS.Status.NOT_STARTED) {
+        stim.tStart = t; stim.frameNStart = frameN; stim.setAutoDraw(true);
+      }
+    }
+    if (t >= 0.0 && key_resp_trans2.status === PsychoJS.Status.NOT_STARTED) {
+      key_resp_trans2.tStart = t; key_resp_trans2.frameNStart = frameN;
+      psychoJS.window.callOnFlip(function() { key_resp_trans2.clock.reset(); });
+      psychoJS.window.callOnFlip(function() { key_resp_trans2.start(); });
+      psychoJS.window.callOnFlip(function() { key_resp_trans2.clearEvents(); });
+    }
+    if (key_resp_trans2.status === PsychoJS.Status.STARTED) {
+      let theseKeys = key_resp_trans2.getKeys({keyList: ['space'], waitRelease: false});
+      _key_resp_trans2_allKeys = _key_resp_trans2_allKeys.concat(theseKeys);
+      if (_key_resp_trans2_allKeys.length > 0) {
+        key_resp_trans2.keys = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].name;
+        key_resp_trans2.rt  = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].rt;
+        key_resp_trans2.duration = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].duration;
+        continueRoutine = false;
+      }
+    }
+    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0)
+      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+    if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
+    continueRoutine = false;
+    for (const thisComponent of transition_msg2Components)
+      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) { continueRoutine = true; break; }
+    return continueRoutine ? Scheduler.Event.FLIP_REPEAT : Scheduler.Event.NEXT;
+  };
+}
+
+function transition_msg2RoutineEnd(snapshot) {
+  return async function () {
+    for (const thisComponent of transition_msg2Components)
+      if (typeof thisComponent.setAutoDraw === 'function') thisComponent.setAutoDraw(false);
+    psychoJS.experiment.addData('transition_msg2.stopped', globalClock.getTime());
+    psychoJS.experiment.addData('key_resp_trans2.keys', key_resp_trans2.keys);
+    if (typeof key_resp_trans2.keys !== 'undefined') {
+      psychoJS.experiment.addData('key_resp_trans2.rt', key_resp_trans2.rt);
+      routineTimer.reset();
+    }
+    key_resp_trans2.stop(); routineTimer.reset();
+    if (currentLoop === psychoJS.experiment) psychoJS.experiment.nextEntry(snapshot);
+    return Scheduler.Event.NEXT;
+  }
+}
 
 var testing_trials;
 function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
@@ -7769,7 +7949,9 @@ function transition_msg1RoutineBegin(snapshot) {
     transition_msg1MaxDuration = null
     // keep track of which components have finished
     transition_msg1Components = [];
-    transition_msg1Components.push(text_tra);
+    transition_msg1Components.push(text_tra_top);
+    transition_msg1Components.push(text_tra_bold);
+    transition_msg1Components.push(text_tra_bottom);
     transition_msg1Components.push(key);
     
     for (const thisComponent of transition_msg1Components)
@@ -7788,19 +7970,29 @@ function transition_msg1RoutineEachFrame() {
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
     
-    // *text_tra* updates
-    if (t >= 0.0 && text_tra.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      text_tra.tStart = t;  // (not accounting for frame time here)
-      text_tra.frameNStart = frameN;  // exact frame index
-      
-      text_tra.setAutoDraw(true);
+    // *text_tra_top* updates
+    if (t >= 0.0 && text_tra_top.status === PsychoJS.Status.NOT_STARTED) {
+      text_tra_top.tStart = t;
+      text_tra_top.frameNStart = frameN;
+      text_tra_top.setAutoDraw(true);
     }
+    if (text_tra_top.status === PsychoJS.Status.STARTED) {}
     
-    
-    // if text_tra is active this frame...
-    if (text_tra.status === PsychoJS.Status.STARTED) {
+    // *text_tra_bold* updates
+    if (t >= 0.0 && text_tra_bold.status === PsychoJS.Status.NOT_STARTED) {
+      text_tra_bold.tStart = t;
+      text_tra_bold.frameNStart = frameN;
+      text_tra_bold.setAutoDraw(true);
     }
+    if (text_tra_bold.status === PsychoJS.Status.STARTED) {}
+    
+    // *text_tra_bottom* updates
+    if (t >= 0.0 && text_tra_bottom.status === PsychoJS.Status.NOT_STARTED) {
+      text_tra_bottom.tStart = t;
+      text_tra_bottom.frameNStart = frameN;
+      text_tra_bottom.setAutoDraw(true);
+    }
+    if (text_tra_bottom.status === PsychoJS.Status.STARTED) {}
     
     
     // *key* updates
@@ -8948,7 +9140,9 @@ function transition_msgRoutineBegin(snapshot) {
     transition_msgMaxDuration = null
     // keep track of which components have finished
     transition_msgComponents = [];
-    transition_msgComponents.push(text_transition);
+    transition_msgComponents.push(text_transition_top);
+    transition_msgComponents.push(text_transition_bold);
+    transition_msgComponents.push(text_transition_bottom);
     transition_msgComponents.push(key_resp_18);
     
     for (const thisComponent of transition_msgComponents)
@@ -8967,19 +9161,29 @@ function transition_msgRoutineEachFrame() {
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
     
-    // *text_transition* updates
-    if (t >= 0.0 && text_transition.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      text_transition.tStart = t;  // (not accounting for frame time here)
-      text_transition.frameNStart = frameN;  // exact frame index
-      
-      text_transition.setAutoDraw(true);
+    // *text_transition_top* updates
+    if (t >= 0.0 && text_transition_top.status === PsychoJS.Status.NOT_STARTED) {
+      text_transition_top.tStart = t;
+      text_transition_top.frameNStart = frameN;
+      text_transition_top.setAutoDraw(true);
     }
+    if (text_transition_top.status === PsychoJS.Status.STARTED) {}
     
-    
-    // if text_transition is active this frame...
-    if (text_transition.status === PsychoJS.Status.STARTED) {
+    // *text_transition_bold* updates
+    if (t >= 0.0 && text_transition_bold.status === PsychoJS.Status.NOT_STARTED) {
+      text_transition_bold.tStart = t;
+      text_transition_bold.frameNStart = frameN;
+      text_transition_bold.setAutoDraw(true);
     }
+    if (text_transition_bold.status === PsychoJS.Status.STARTED) {}
+    
+    // *text_transition_bottom* updates
+    if (t >= 0.0 && text_transition_bottom.status === PsychoJS.Status.NOT_STARTED) {
+      text_transition_bottom.tStart = t;
+      text_transition_bottom.frameNStart = frameN;
+      text_transition_bottom.setAutoDraw(true);
+    }
+    if (text_transition_bottom.status === PsychoJS.Status.STARTED) {}
     
     
     // *key_resp_18* updates
