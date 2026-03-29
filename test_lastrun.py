@@ -1616,7 +1616,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     text_transition_top = visual.TextStim(win=win, name='text_transition_top',
         text='Training completed!\n\nWe are now moving to the testing phase.',
         font='Arial',
-        pos=(0, 0.28), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
+        pos=(0, 0.22), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -1624,14 +1624,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         text='There will be no feedback after each trial.',
         font='Arial',
         bold=True,
-        pos=(0, 0.12), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
+        pos=(0, 0.06), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-0.1);
     text_transition_bottom = visual.TextStim(win=win, name='text_transition_bottom',
         text='From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nPress space to continue.',
         font='Arial',
-        pos=(0, -0.18), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
+        pos=(0, -0.13), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=-0.2);
@@ -1640,23 +1640,23 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # --- Initialize components for Routine "transition_msg2" ---
     text_trans2_top = visual.TextStim(win=win, name='text_trans2_top',
         text='On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond.',
-        font='Arial', pos=(0, 0.33), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
+        font='Arial', pos=(0, 0.29), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
         color='white', colorSpace='rgb', opacity=None, languageStyle='LTR', depth=0.0);
     text_trans2_bold1 = visual.TextStim(win=win, name='text_trans2_bold1',
         text='If you do not respond in time, the trial will be marked as Elapsed.',
-        font='Arial', bold=True, pos=(0, 0.17), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
+        font='Arial', bold=True, pos=(0, 0.13), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
         color='white', colorSpace='rgb', opacity=None, languageStyle='LTR', depth=-0.1);
     text_trans2_mid = visual.TextStim(win=win, name='text_trans2_mid',
         text='Press space to continue to the next trial. Elapsed trials will be repeated at the end.',
-        font='Arial', pos=(0, 0.04), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
+        font='Arial', pos=(0, 0.01), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
         color='white', colorSpace='rgb', opacity=None, languageStyle='LTR', depth=-0.2);
     text_trans2_bold2 = visual.TextStim(win=win, name='text_trans2_bold2',
         text='Please look at each option carefully and choose as if every trial could be the one that counts.',
-        font='Arial', bold=True, pos=(0, -0.12), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
+        font='Arial', bold=True, pos=(0, -0.10), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
         color='white', colorSpace='rgb', opacity=None, languageStyle='LTR', depth=-0.3);
     text_trans2_bottom = visual.TextStim(win=win, name='text_trans2_bottom',
         text='Press space to continue.',
-        font='Arial', pos=(0, -0.27), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
+        font='Arial', pos=(0, -0.22), draggable=False, height=0.03, wrapWidth=1.2, ori=0.0,
         color='white', colorSpace='rgb', opacity=None, languageStyle='LTR', depth=-0.4);
     key_resp_trans2 = keyboard.Keyboard(deviceName='defaultKeyboard')
     

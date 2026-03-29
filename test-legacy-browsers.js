@@ -2454,7 +2454,7 @@ async function experimentInit() {
     text: 'Training completed!\n\nWe are now moving to the testing phase.',
     font: 'Arial',
     units: undefined,
-    pos: [0, 0.28], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.22], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
     depth: 0.0
@@ -2465,7 +2465,7 @@ async function experimentInit() {
     text: 'There will be no feedback after each trial.',
     font: 'Arial',
     units: undefined,
-    pos: [0, 0.12], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.06], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     bold: true,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
@@ -2477,7 +2477,7 @@ async function experimentInit() {
     text: 'From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined,
-    pos: [0, -0.18], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, -0.13], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
     depth: -0.2
@@ -2491,14 +2491,14 @@ async function experimentInit() {
     win: psychoJS.window, name: 'text_trans2_top',
     text: 'On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond.',
     font: 'Arial', units: undefined,
-    pos: [0, 0.33], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.29], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: 0.0
   });
   text_trans2_bold1 = new visual.TextStim({
     win: psychoJS.window, name: 'text_trans2_bold1',
     text: 'If you do not respond in time, the trial will be marked as Elapsed.',
     font: 'Arial', units: undefined,
-    pos: [0, 0.17], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.13], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     bold: true,
     languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.1
   });
@@ -2506,14 +2506,14 @@ async function experimentInit() {
     win: psychoJS.window, name: 'text_trans2_mid',
     text: 'Press space to continue to the next trial. Elapsed trials will be repeated at the end.',
     font: 'Arial', units: undefined,
-    pos: [0, 0.04], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.01], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.2
   });
   text_trans2_bold2 = new visual.TextStim({
     win: psychoJS.window, name: 'text_trans2_bold2',
     text: 'Please look at each option carefully and choose as if every trial could be the one that counts.',
     font: 'Arial', units: undefined,
-    pos: [0, -0.12], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, -0.10], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     bold: true,
     languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.3
   });
@@ -2521,7 +2521,7 @@ async function experimentInit() {
     win: psychoJS.window, name: 'text_trans2_bottom',
     text: 'Press space to continue.',
     font: 'Arial', units: undefined,
-    pos: [0, -0.27], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, -0.22], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.4
   });
   key_resp_trans2 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
