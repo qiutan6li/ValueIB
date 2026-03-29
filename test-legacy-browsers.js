@@ -2041,7 +2041,7 @@ async function experimentInit() {
     text: 'Great job completing Part 1 of the two-part training!\n\nIn the real experiment, you will make 600 predictions.',
     font: 'Arial',
     units: undefined,
-    pos: [0, 0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
     depth: 0.0
@@ -2049,7 +2049,7 @@ async function experimentInit() {
   text_tra_bold = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_tra_bold',
-    text: 'We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won. If you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.',
+    text: 'We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won. \n\nIf you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.',
     font: 'Arial',
     units: undefined,
     pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
