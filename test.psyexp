@@ -786,7 +786,7 @@
         <Param val="text_trans2_top" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.29)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.24)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -813,7 +813,7 @@
         <Param val="text_trans2_bold1" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.13)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.1)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -839,7 +839,7 @@
         <Param val="text_trans2_mid" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.01)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, -0.02)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -866,7 +866,7 @@
         <Param val="text_trans2_bold2" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, -0.10)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, -0.16)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -892,7 +892,7 @@
         <Param val="text_trans2_bottom" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, -0.22)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, -0.28)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15194,7 +15194,7 @@
         <Param val="text_transition_top" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.22)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.19)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15221,7 +15221,7 @@
         <Param val="text_transition_bold" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.06)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.05)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15247,7 +15247,7 @@
         <Param val="text_transition_bottom" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, -0.13)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, -0.14)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15579,7 +15579,7 @@
         <Param val="text_tra_top" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.32)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.34)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15606,7 +15606,7 @@
         <Param val="text_tra_bold" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, 0.02)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, 0.07)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -15632,7 +15632,7 @@
         <Param val="text_tra_bottom" valType="code" updates="None" name="name"/>
         <Param val="" valType="code" updates="None" name="opacity"/>
         <Param val="0" valType="num" updates="constant" name="ori"/>
-        <Param val="(0, -0.32)" valType="list" updates="constant" name="pos"/>
+        <Param val="(0, -0.28)" valType="list" updates="constant" name="pos"/>
         <Param val="" valType="code" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="constant" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
