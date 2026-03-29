@@ -2049,7 +2049,7 @@ async function experimentInit() {
     text: 'Great job completing Part 1 of the two-part training!\n\nIn the real experiment, you will make 600 predictions.',
     font: 'Arial',
     units: undefined,
-    pos: [0, 0.15], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
     depth: 0.0
@@ -2072,7 +2072,7 @@ async function experimentInit() {
     text: 'In other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined,
-    pos: [0, -0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    pos: [0, -0.3], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'), opacity: undefined,
     depth: -0.2
