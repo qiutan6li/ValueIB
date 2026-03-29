@@ -1,8 +1,0 @@
-﻿shape_1_assignment,shape_2_assignment,shape_3_assignment,shape_4_assignment,dist1_loc,dist2_loc,dist1_color,dist2_color,left_distr,right_distr,info_survey.block/question4,info_survey.block/question3,info_survey.block/question5,info_survey.block/question,participant,session,date,expName,psychopyVersion,OS,frameRate,risk_attitude_task_instruction.started,risk_attitude_task_instruction.stopped,key_resp_4.keys,key_resp_4.rt,key_resp_4.duration,risk_task.started,risk_task.stopped,key_resp_17.keys,key_resp_17.rt,key_resp_17.duration,certain_left,risk_trials.thisRepN,risk_trials.thisTrialN,risk_trials.thisN,risk_trials.thisIndex,risk_trials.ran,certain_amount,gamble_amount,trial_num
-triangle,square,pentagon,circle,left,right,green,purple,1,2,"[""Item 1""]","[""Item 3""]","[""Item 1""]","[""I agree to participate.""]",256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,9.0547,9.5662,space,0.4673,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,9.5904,10.8401,right,1.1946,,0,0,0,0,9,1,10,19,10
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,10.8432,11.8954,left,0.9909,,0,0,1,1,33,1,15,34,34
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,11.8972,13.0138,left,1.0147,,0,0,2,2,19,1,14,29,20
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,13.0167,14.1125,left,0.954,,1,0,3,3,32,1,42,73,33
-,,,,,,,,,,,,,,256595,001,2026-03-22_17h03.11.986,test,2025.2.4,Win32,144.9275362,,,,,,14.1153,15.1726,left,0.2217,,0,0,4,4,31,1,11,62,32
