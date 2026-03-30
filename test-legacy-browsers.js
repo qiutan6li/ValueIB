@@ -264,7 +264,7 @@ async function updateInfo() {
 
   // add info from the URL:
   util.addInfoFromUrl(expInfo);
-  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CQE486J9', '');
+  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C1NCDRQA', '');
 
 
   
