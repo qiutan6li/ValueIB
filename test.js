@@ -221,7 +221,7 @@ psychoJS.start({
     {'name': 'task/trial-sequences/mini/train_mini.xlsx', 'path': 'task/trial-sequences/mini/train_mini.xlsx'},
     {'name': 'task/trial-sequences/mini/600_test_mini.xlsx', 'path': 'task/trial-sequences/mini/600_test_mini.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_600_test.xlsx', 'path': 'task/trial-sequences/actual/ew_600_test.xlsx'},
-    {'name': 'task/trial-sequences/actual/ew_train.xlsx', 'path': 'task/trial-sequences/actual/ew_train.xlsx'},
+
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
     {'name': 'task/trial-sequences/actual/600_test_original.xlsx', 'path': 'task/trial-sequences/actual/600_test_original.xlsx'},
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
