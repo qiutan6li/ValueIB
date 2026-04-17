@@ -1,4 +1,4 @@
-/************* 
+﻿/************* 
  * Test *
  *************/
 
@@ -135,9 +135,6 @@ flowScheduler.add(screeningRoutineEnd());
 flowScheduler.add(screen_outRoutineBegin());
 flowScheduler.add(screen_outRoutineEachFrame());
 flowScheduler.add(screen_outRoutineEnd());
-flowScheduler.add(risk_to_main_bridgeRoutineBegin());
-flowScheduler.add(risk_to_main_bridgeRoutineEachFrame());
-flowScheduler.add(risk_to_main_bridgeRoutineEnd());
 flowScheduler.add(IntroRoutineBegin());
 flowScheduler.add(IntroRoutineEachFrame());
 flowScheduler.add(IntroRoutineEnd());
@@ -182,9 +179,6 @@ flowScheduler.add(trialsLoopEnd);
 flowScheduler.add(transition_msg1RoutineBegin());
 flowScheduler.add(transition_msg1RoutineEachFrame());
 flowScheduler.add(transition_msg1RoutineEnd());
-flowScheduler.add(bonus_practice_introRoutineBegin());
-flowScheduler.add(bonus_practice_introRoutineEachFrame());
-flowScheduler.add(bonus_practice_introRoutineEnd());
 const pretesting_trialsLoopScheduler = new Scheduler(psychoJS);
 flowScheduler.add(pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler));
 flowScheduler.add(pretesting_trialsLoopScheduler);
@@ -196,9 +190,6 @@ flowScheduler.add(pretesting_trialsLoopEnd);
 flowScheduler.add(transition_msgRoutineBegin());
 flowScheduler.add(transition_msgRoutineEachFrame());
 flowScheduler.add(transition_msgRoutineEnd());
-flowScheduler.add(transition_msg2RoutineBegin());
-flowScheduler.add(transition_msg2RoutineEachFrame());
-flowScheduler.add(transition_msg2RoutineEnd());
 const testing_trialsLoopScheduler = new Scheduler(psychoJS);
 flowScheduler.add(testing_trialsLoopBegin(testing_trialsLoopScheduler));
 flowScheduler.add(testing_trialsLoopScheduler);
@@ -223,11 +214,12 @@ psychoJS.start({
     {'surveyLibrary': true},
     // resources:
     {'name': 'risk_conditions.xlsx', 'path': 'risk_conditions.xlsx'},
-    {'name': 'task/trial-sequences/actual/pretesting_25.xlsx', 'path': 'task/trial-sequences/actual/pretesting_25.xlsx'},
+    {'name': 'task/trial-sequences/actual/pretesting_10.xlsx', 'path': 'task/trial-sequences/actual/pretesting_10.xlsx'},
     {'surveyId': '6e006b71-c12d-4067-ba64-23a46542b42b'},
     {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
     {'name': 'task/stimuli/medal/medal.png', 'path': 'task/stimuli/medal/medal.png'},
-    {'name': 'task/trial-sequences/mini/ew_mini.xlsx', 'path': 'task/trial-sequences/mini/ew_mini.xlsx'},
+    {'name': 'task/trial-sequences/mini/train_mini.xlsx', 'path': 'task/trial-sequences/mini/train_mini.xlsx'},
+    {'name': 'task/trial-sequences/mini/600_test_mini.xlsx', 'path': 'task/trial-sequences/mini/600_test_mini.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_600_test.xlsx', 'path': 'task/trial-sequences/actual/ew_600_test.xlsx'},
     {'name': 'task/trial-sequences/actual/ew_train.xlsx', 'path': 'task/trial-sequences/actual/ew_train.xlsx'},
     {'name': 'task/trial-sequences/actual/train_original.xlsx', 'path': 'task/trial-sequences/actual/train_original.xlsx'},
@@ -272,7 +264,7 @@ async function updateInfo() {
 
   // add info from the URL:
   util.addInfoFromUrl(expInfo);
-  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C1NCDRQA', '');
+  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CQE486J9', '');
 
 
   
@@ -294,9 +286,6 @@ var Left_Option;
 var text_4;
 var Instructions;
 var Response_Indicator;
-var risk_to_main_bridgeClock;
-var text_risk_bridge;
-var key_resp_bridge;
 var screeningClock;
 var text_screening;
 var screen_outClock;
@@ -456,12 +445,6 @@ var horse_right_14;
 var medal_3;
 var response_indicator_8;
 var text_intro_44;
-var bonus_practice_introClock;
-var text_bonus_practice;
-var key_resp_bonus_practice;
-var text_tra_top;
-var text_tra_bold;
-var text_tra_bottom;
 var transition_msg1Clock;
 var text_tra;
 var key;
@@ -494,7 +477,6 @@ var NumTrialRemaining_test_13;
 var text_intro111_2;
 var pretesting_feedbackClock;
 var text_feedback_test_5;
-var text_pretest_bonus;
 var NumTrialRemaining_testfeedback_6;
 var medal_7;
 var response_indicator_23;
@@ -502,17 +484,8 @@ var horse_left_47;
 var horse_right_47;
 var key_resp_19;
 var textintro1_2;
-var transition_msg2Clock;
-var text_trans2_top;
-var text_trans2_bold1;
-var text_trans2_mid;
-var text_trans2_bold2;
-var text_trans2_bottom;
-var key_resp_trans2;
 var transition_msgClock;
-var text_transition_top;
-var text_transition_bold;
-var text_transition_bottom;
+var text_transition;
 var key_resp_18;
 var testing_trialClock;
 var testing_trial_maskClock;
@@ -634,21 +607,6 @@ async function experimentInit() {
     interpolate: true, 
   });
   
-  // Initialize components for Routine "risk_to_main_bridge"
-  risk_to_main_bridgeClock = new util.Clock();
-  text_risk_bridge = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_risk_bridge',
-    text: 'Now we will move on to the main experiment.\n\nPress SPACE to continue.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, 0], draggable: false, height: 0.05, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: 0.0
-  });
-  key_resp_bridge = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
-
   // Initialize components for Routine "screening"
   screeningClock = new util.Clock();
   text_screening = new visual.TextStim({
@@ -709,7 +667,7 @@ async function experimentInit() {
     text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: 1.6, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -718,13 +676,11 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 1;
-  trial_length = 2.0;
+  mode = 0;
+  trial_length = 1.5;
   if ((mode === 0)) {
-      train_path = "mini/ew_mini.xlsx";
-      test_path = "mini/ew_mini.xlsx";
-      pre_test_path = "mini/ew_mini.xlsx";
-      pre_test_num = 10;
+      train_path = "mini/train_mini.xlsx";
+      test_path = "mini/600_test_mini.xlsx";
       test_num = 10;
       num_total = 20;
   } else {
@@ -1473,7 +1429,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.38], draggable: false, height: 0.04,  wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: 0.9, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1485,7 +1441,7 @@ async function experimentInit() {
     text: 'As this example illustrates, the best way to make your prediction is to compare the strength of the cards for one horse against the strength of the cards for the other horse. Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.4)], draggable: false, height: 0.035,  wrapWidth: 1.4, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1634,7 +1590,7 @@ async function experimentInit() {
   text_intro_30 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_intro_30',
-    text: 'We will now complete 100 training trials as Part 1 of the two-part training. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
+    text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
@@ -2026,58 +1982,19 @@ async function experimentInit() {
     depth: -8.0 
   });
   
-  // Initialize components for Routine "bonus_practice_intro"
-  bonus_practice_introClock = new util.Clock();
-  text_bonus_practice = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_bonus_practice',
-    text: 'You will now complete 25 training trials for Part 2, so you can practice making choices with this payout structure in mind.\n\nAfter each prediction, you will see what your bonus payment would have been had that trial been the one selected in the real experiment.\n\nPress space to begin.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: 0.0
-  });
-  key_resp_bonus_practice = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
-
   // Initialize components for Routine "transition_msg1"
   transition_msg1Clock = new util.Clock();
-  text_tra_top = new visual.TextStim({
+  text_tra = new visual.TextStim({
     win: psychoJS.window,
-    name: 'text_tra_top',
-    text: 'Great job completing Part 1 of the two-part training!\n\nIn the real experiment, you will make 600 predictions.',
+    name: 'text_tra',
+    text: 'You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nIn the real task, one of the trials will be randomly picked, and your choice on that trial determines the bonus you will be paid. But right now in these final training trials, your choices do not affect your bonus.\n\nPress space to continue.',
     font: 'Arial',
-    units: undefined,
-    pos: [0, 0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    units: undefined, 
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: 0.0
+    color: new util.Color('white'),  opacity: undefined,
+    depth: 0.0 
   });
-  text_tra_bold = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_tra_bold',
-    text: 'We will randomly select one of these predictions and give you a bonus payment based on the choice you made.\n\nIf you selected the green horse, you will receive $5 regardless of which horse actually won. \n\nIf you selected the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    bold: true,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: -0.1
-  });
-  text_tra_bottom = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_tra_bottom',
-    text: 'In other words, choosing the green horse is a safe bet to win $5, while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you choose the purple horse.\n\nPress space to continue.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, -0.3], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: -0.2
-  });
-
   
   key = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
@@ -2361,18 +2278,6 @@ async function experimentInit() {
     depth: -1.0 
   });
   
-  text_pretest_bonus = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_pretest_bonus',
-    text: '',
-    font: 'Open Sans',
-    units: undefined,
-    pos: [0, -0.25], draggable: false, height: 0.04, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color([1, 1, 1]), opacity: undefined,
-    depth: -9.0
-  });
-  
   NumTrialRemaining_testfeedback_6 = new visual.TextStim({
     win: psychoJS.window,
     name: 'NumTrialRemaining_testfeedback_6',
@@ -2456,84 +2361,20 @@ async function experimentInit() {
   
   // Initialize components for Routine "transition_msg"
   transition_msgClock = new util.Clock();
-  text_transition_top = new visual.TextStim({
+  text_transition = new visual.TextStim({
     win: psychoJS.window,
-    name: 'text_transition_top',
-    text: 'Training completed!\n\nWe are now moving to the testing phase.',
+    name: 'text_transition',
+    text: 'Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.75 seconds to view the cards. After 1.75 seconds, the cards will be flipped face-down and you will have 2 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
     font: 'Arial',
-    units: undefined,
-    pos: [0, 0.1], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
+    units: undefined, 
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: 0.0
-  });
-  text_transition_bold = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_transition_bold',
-    text: 'There will be no feedback after each trial.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    bold: true,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: -0.1
-  });
-  text_transition_bottom = new visual.TextStim({
-    win: psychoJS.window,
-    name: 'text_transition_bottom',
-    text: 'From now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nPress space to continue.',
-    font: 'Arial',
-    units: undefined,
-    pos: [0, -0.1], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color('white'), opacity: undefined,
-    depth: -0.2
+    color: new util.Color('white'),  opacity: undefined,
+    depth: 0.0 
   });
   
   key_resp_18 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
-  // Initialize components for Routine "transition_msg2"
-  transition_msg2Clock = new util.Clock();
-  text_trans2_top = new visual.TextStim({
-    win: psychoJS.window, name: 'text_trans2_top',
-    text: 'On each trial, you will have 2 seconds to view the cards. After 2 seconds, the cards will be flipped face-down and you will have 0.5 more seconds to respond.',
-    font: 'Arial', units: undefined,
-    pos: [0, 0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: 0.0
-  });
-  text_trans2_bold1 = new visual.TextStim({
-    win: psychoJS.window, name: 'text_trans2_bold1',
-    text: 'If you do not respond in time, the trial will be marked as Elapsed.',
-    font: 'Arial', units: undefined,
-    pos: [0, 0.1], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    bold: true,
-    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.1
-  });
-  text_trans2_mid = new visual.TextStim({
-    win: psychoJS.window, name: 'text_trans2_mid',
-    text: 'Press space to continue to the next trial. Elapsed trials will be repeated at the end.',
-    font: 'Arial', units: undefined,
-    pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.2
-  });
-  text_trans2_bold2 = new visual.TextStim({
-    win: psychoJS.window, name: 'text_trans2_bold2',
-    text: 'Please look at each option carefully and choose as if every trial could be the one that counts.',
-    font: 'Arial', units: undefined,
-    pos: [0, -0.1], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    bold: true,
-    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.3
-  });
-  text_trans2_bottom = new visual.TextStim({
-    win: psychoJS.window, name: 'text_trans2_bottom',
-    text: 'Press space to continue.',
-    font: 'Arial', units: undefined,
-    pos: [0, -0.2], draggable: false, height: 0.03, wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR', color: new util.Color('white'), opacity: undefined, depth: -0.4
-  });
-  key_resp_trans2 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
-
   // Initialize components for Routine "testing_trial"
   testing_trialClock = new util.Clock();
   testing_trial_maskClock = new util.Clock();
@@ -3262,7 +3103,7 @@ function pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler, snapshot) {
       psychoJS: psychoJS,
       nReps: 1, method: TrialHandler.Method.RANDOM,
       extraInfo: expInfo, originPath: undefined,
-      trialList: 'task/trial-sequences/actual/pretesting_25.xlsx',
+      trialList: 'task/trial-sequences/actual/pretesting_10.xlsx',
       seed: undefined, name: 'pretesting_trials'
     });
     psychoJS.experiment.addLoop(pretesting_trials); // add the loop to the experiment
@@ -3320,83 +3161,6 @@ function pretesting_trialsLoopEndIteration(scheduler, snapshot) {
   };
 }
 
-
-
-var transition_msg2MaxDurationReached;
-var _key_resp_trans2_allKeys;
-var transition_msg2MaxDuration;
-var transition_msg2Components;
-function transition_msg2RoutineBegin(snapshot) {
-  return async function () {
-    TrialHandler.fromSnapshot(snapshot);
-    t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
-    transition_msg2Clock.reset(); routineTimer.reset();
-    transition_msg2MaxDurationReached = false;
-    key_resp_trans2.keys = undefined; key_resp_trans2.rt = undefined; _key_resp_trans2_allKeys = [];
-    psychoJS.experiment.addData('transition_msg2.started', globalClock.getTime());
-    transition_msg2MaxDuration = null;
-    transition_msg2Components = [];
-    transition_msg2Components.push(text_trans2_top);
-    transition_msg2Components.push(text_trans2_bold1);
-    transition_msg2Components.push(text_trans2_mid);
-    transition_msg2Components.push(text_trans2_bold2);
-    transition_msg2Components.push(text_trans2_bottom);
-    transition_msg2Components.push(key_resp_trans2);
-    for (const thisComponent of transition_msg2Components)
-      if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
-    return Scheduler.Event.NEXT;
-  }
-}
-
-function transition_msg2RoutineEachFrame() {
-  return async function () {
-    t = transition_msg2Clock.getTime(); frameN = frameN + 1;
-    for (const stim of [text_trans2_top, text_trans2_bold1, text_trans2_mid, text_trans2_bold2, text_trans2_bottom]) {
-      if (t >= 0.0 && stim.status === PsychoJS.Status.NOT_STARTED) {
-        stim.tStart = t; stim.frameNStart = frameN; stim.setAutoDraw(true);
-      }
-    }
-    if (t >= 0.0 && key_resp_trans2.status === PsychoJS.Status.NOT_STARTED) {
-      key_resp_trans2.tStart = t; key_resp_trans2.frameNStart = frameN;
-      psychoJS.window.callOnFlip(function() { key_resp_trans2.clock.reset(); });
-      psychoJS.window.callOnFlip(function() { key_resp_trans2.start(); });
-      psychoJS.window.callOnFlip(function() { key_resp_trans2.clearEvents(); });
-    }
-    if (key_resp_trans2.status === PsychoJS.Status.STARTED) {
-      let theseKeys = key_resp_trans2.getKeys({keyList: ['space'], waitRelease: false});
-      _key_resp_trans2_allKeys = _key_resp_trans2_allKeys.concat(theseKeys);
-      if (_key_resp_trans2_allKeys.length > 0) {
-        key_resp_trans2.keys = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].name;
-        key_resp_trans2.rt  = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].rt;
-        key_resp_trans2.duration = _key_resp_trans2_allKeys[_key_resp_trans2_allKeys.length - 1].duration;
-        continueRoutine = false;
-      }
-    }
-    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0)
-      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
-    if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
-    continueRoutine = false;
-    for (const thisComponent of transition_msg2Components)
-      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) { continueRoutine = true; break; }
-    return continueRoutine ? Scheduler.Event.FLIP_REPEAT : Scheduler.Event.NEXT;
-  };
-}
-
-function transition_msg2RoutineEnd(snapshot) {
-  return async function () {
-    for (const thisComponent of transition_msg2Components)
-      if (typeof thisComponent.setAutoDraw === 'function') thisComponent.setAutoDraw(false);
-    psychoJS.experiment.addData('transition_msg2.stopped', globalClock.getTime());
-    psychoJS.experiment.addData('key_resp_trans2.keys', key_resp_trans2.keys);
-    if (typeof key_resp_trans2.keys !== 'undefined') {
-      psychoJS.experiment.addData('key_resp_trans2.rt', key_resp_trans2.rt);
-      routineTimer.reset();
-    }
-    key_resp_trans2.stop(); routineTimer.reset();
-    if (currentLoop === psychoJS.experiment) psychoJS.experiment.nextEntry(snapshot);
-    return Scheduler.Event.NEXT;
-  }
-}
 
 var testing_trials;
 function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
@@ -3814,7 +3578,7 @@ function screeningRoutineBegin(snapshot) {
         }
     }
     
-    psychoJS.experiment.addData('crra_alpha', best_alpha + '_' + `"${risk_certain_left.join('')}"`);
+    psychoJS.experiment.addData('crra_alpha', best_alpha);
     passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
@@ -4028,8 +3792,8 @@ function screen_outRoutineEnd(snapshot) {
     psychoJS.experiment.addData('screen_out.stopped', globalClock.getTime());
     // Run 'End Routine' code from code_12
     if (!passed_screening) {
-        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV', '');
-        psychoJS.quit({message: 'You do not meet the eligibility criteria. You will be redirected shortly.', isCompleted: true, showOK: false});
+        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV');
+        psychoJS.quit();
     }
     if (routineForceEnded) {
         routineTimer.reset();} else if (screen_outMaxDurationReached) {
@@ -4038,108 +3802,6 @@ function screen_outRoutineEnd(snapshot) {
         screen_outClock.add(3.000000);
     }
     // Routines running outside a loop should always advance the datafile row
-    if (currentLoop === psychoJS.experiment) {
-      psychoJS.experiment.nextEntry(snapshot);
-    }
-    return Scheduler.Event.NEXT;
-  }
-}
-
-
-var risk_to_main_bridgeMaxDurationReached;
-var _key_resp_bridge_allKeys;
-var risk_to_main_bridgeMaxDuration;
-var risk_to_main_bridgeComponents;
-function risk_to_main_bridgeRoutineBegin(snapshot) {
-  return async function () {
-    TrialHandler.fromSnapshot(snapshot);
-    t = 0;
-    frameN = -1;
-    continueRoutine = true;
-    routineForceEnded = false;
-    risk_to_main_bridgeClock.reset();
-    routineTimer.reset();
-    risk_to_main_bridgeMaxDurationReached = false;
-    key_resp_bridge.keys = undefined;
-    key_resp_bridge.rt = undefined;
-    _key_resp_bridge_allKeys = [];
-    psychoJS.experiment.addData('risk_to_main_bridge.started', globalClock.getTime());
-    risk_to_main_bridgeMaxDuration = null;
-    risk_to_main_bridgeComponents = [];
-    risk_to_main_bridgeComponents.push(text_risk_bridge);
-    risk_to_main_bridgeComponents.push(key_resp_bridge);
-    for (const thisComponent of risk_to_main_bridgeComponents)
-      if ('status' in thisComponent)
-        thisComponent.status = PsychoJS.Status.NOT_STARTED;
-    return Scheduler.Event.NEXT;
-  }
-}
-
-function risk_to_main_bridgeRoutineEachFrame() {
-  return async function () {
-    t = risk_to_main_bridgeClock.getTime();
-    frameN = frameN + 1;
-    if (t >= 0.0 && text_risk_bridge.status === PsychoJS.Status.NOT_STARTED) {
-      text_risk_bridge.tStart = t;
-      text_risk_bridge.frameNStart = frameN;
-      text_risk_bridge.setAutoDraw(true);
-    }
-    if (t >= 0.0 && key_resp_bridge.status === PsychoJS.Status.NOT_STARTED) {
-      key_resp_bridge.tStart = t;
-      key_resp_bridge.frameNStart = frameN;
-      psychoJS.window.callOnFlip(function() { key_resp_bridge.clock.reset(); });
-      psychoJS.window.callOnFlip(function() { key_resp_bridge.start(); });
-      psychoJS.window.callOnFlip(function() { key_resp_bridge.clearEvents(); });
-    }
-    if (key_resp_bridge.status === PsychoJS.Status.STARTED) {
-      let theseKeys = key_resp_bridge.getKeys({
-        keyList: typeof 'space' === 'string' ? ['space'] : 'space',
-        waitRelease: false
-      });
-      _key_resp_bridge_allKeys = _key_resp_bridge_allKeys.concat(theseKeys);
-      if (_key_resp_bridge_allKeys.length > 0) {
-        key_resp_bridge.keys = _key_resp_bridge_allKeys[_key_resp_bridge_allKeys.length - 1].name;
-        key_resp_bridge.rt = _key_resp_bridge_allKeys[_key_resp_bridge_allKeys.length - 1].rt;
-        key_resp_bridge.duration = _key_resp_bridge_allKeys[_key_resp_bridge_allKeys.length - 1].duration;
-        continueRoutine = false;
-      }
-    }
-    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
-      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
-    }
-    if (!continueRoutine) {
-      routineForceEnded = true;
-      return Scheduler.Event.NEXT;
-    }
-    continueRoutine = false;
-    for (const thisComponent of risk_to_main_bridgeComponents)
-      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
-        continueRoutine = true;
-        break;
-      }
-    if (continueRoutine) {
-      return Scheduler.Event.FLIP_REPEAT;
-    } else {
-      return Scheduler.Event.NEXT;
-    }
-  };
-}
-
-function risk_to_main_bridgeRoutineEnd(snapshot) {
-  return async function () {
-    for (const thisComponent of risk_to_main_bridgeComponents) {
-      if (typeof thisComponent.setAutoDraw === 'function') {
-        thisComponent.setAutoDraw(false);
-      }
-    }
-    psychoJS.experiment.addData('risk_to_main_bridge.stopped', globalClock.getTime());
-    psychoJS.experiment.addData('key_resp_bridge.keys', key_resp_bridge.keys);
-    if (typeof key_resp_bridge.keys !== 'undefined') {
-      psychoJS.experiment.addData('key_resp_bridge.rt', key_resp_bridge.rt);
-      routineTimer.reset();
-    }
-    key_resp_bridge.stop();
-    routineTimer.reset();
     if (currentLoop === psychoJS.experiment) {
       psychoJS.experiment.nextEntry(snapshot);
     }
@@ -7817,108 +7479,6 @@ function training_feedback_2RoutineEnd(snapshot) {
 }
 
 
-var bonus_practice_introMaxDurationReached;
-var _key_resp_bonus_practice_allKeys;
-var bonus_practice_introMaxDuration;
-var bonus_practice_introComponents;
-function bonus_practice_introRoutineBegin(snapshot) {
-  return async function () {
-    TrialHandler.fromSnapshot(snapshot);
-    t = 0;
-    frameN = -1;
-    continueRoutine = true;
-    routineForceEnded = false;
-    bonus_practice_introClock.reset();
-    routineTimer.reset();
-    bonus_practice_introMaxDurationReached = false;
-    key_resp_bonus_practice.keys = undefined;
-    key_resp_bonus_practice.rt = undefined;
-    _key_resp_bonus_practice_allKeys = [];
-    psychoJS.experiment.addData('bonus_practice_intro.started', globalClock.getTime());
-    bonus_practice_introMaxDuration = null;
-    bonus_practice_introComponents = [];
-    bonus_practice_introComponents.push(text_bonus_practice);
-    bonus_practice_introComponents.push(key_resp_bonus_practice);
-    for (const thisComponent of bonus_practice_introComponents)
-      if ('status' in thisComponent)
-        thisComponent.status = PsychoJS.Status.NOT_STARTED;
-    return Scheduler.Event.NEXT;
-  }
-}
-
-function bonus_practice_introRoutineEachFrame() {
-  return async function () {
-    t = bonus_practice_introClock.getTime();
-    frameN = frameN + 1;
-    if (t >= 0.0 && text_bonus_practice.status === PsychoJS.Status.NOT_STARTED) {
-      text_bonus_practice.tStart = t;
-      text_bonus_practice.frameNStart = frameN;
-      text_bonus_practice.setAutoDraw(true);
-    }
-    if (t >= 0.0 && key_resp_bonus_practice.status === PsychoJS.Status.NOT_STARTED) {
-      key_resp_bonus_practice.tStart = t;
-      key_resp_bonus_practice.frameNStart = frameN;
-      psychoJS.window.callOnFlip(function() { key_resp_bonus_practice.clock.reset(); });
-      psychoJS.window.callOnFlip(function() { key_resp_bonus_practice.start(); });
-      psychoJS.window.callOnFlip(function() { key_resp_bonus_practice.clearEvents(); });
-    }
-    if (key_resp_bonus_practice.status === PsychoJS.Status.STARTED) {
-      let theseKeys = key_resp_bonus_practice.getKeys({
-        keyList: typeof 'space' === 'string' ? ['space'] : 'space',
-        waitRelease: false
-      });
-      _key_resp_bonus_practice_allKeys = _key_resp_bonus_practice_allKeys.concat(theseKeys);
-      if (_key_resp_bonus_practice_allKeys.length > 0) {
-        key_resp_bonus_practice.keys = _key_resp_bonus_practice_allKeys[_key_resp_bonus_practice_allKeys.length - 1].name;
-        key_resp_bonus_practice.rt = _key_resp_bonus_practice_allKeys[_key_resp_bonus_practice_allKeys.length - 1].rt;
-        key_resp_bonus_practice.duration = _key_resp_bonus_practice_allKeys[_key_resp_bonus_practice_allKeys.length - 1].duration;
-        continueRoutine = false;
-      }
-    }
-    if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
-      return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
-    }
-    if (!continueRoutine) {
-      routineForceEnded = true;
-      return Scheduler.Event.NEXT;
-    }
-    continueRoutine = false;
-    for (const thisComponent of bonus_practice_introComponents)
-      if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
-        continueRoutine = true;
-        break;
-      }
-    if (continueRoutine) {
-      return Scheduler.Event.FLIP_REPEAT;
-    } else {
-      return Scheduler.Event.NEXT;
-    }
-  };
-}
-
-function bonus_practice_introRoutineEnd(snapshot) {
-  return async function () {
-    for (const thisComponent of bonus_practice_introComponents) {
-      if (typeof thisComponent.setAutoDraw === 'function') {
-        thisComponent.setAutoDraw(false);
-      }
-    }
-    psychoJS.experiment.addData('bonus_practice_intro.stopped', globalClock.getTime());
-    psychoJS.experiment.addData('key_resp_bonus_practice.keys', key_resp_bonus_practice.keys);
-    if (typeof key_resp_bonus_practice.keys !== 'undefined') {
-      psychoJS.experiment.addData('key_resp_bonus_practice.rt', key_resp_bonus_practice.rt);
-      routineTimer.reset();
-    }
-    key_resp_bonus_practice.stop();
-    routineTimer.reset();
-    if (currentLoop === psychoJS.experiment) {
-      psychoJS.experiment.nextEntry(snapshot);
-    }
-    return Scheduler.Event.NEXT;
-  }
-}
-
-
 var transition_msg1MaxDurationReached;
 var _key_allKeys;
 var transition_msg1MaxDuration;
@@ -7949,9 +7509,7 @@ function transition_msg1RoutineBegin(snapshot) {
     transition_msg1MaxDuration = null
     // keep track of which components have finished
     transition_msg1Components = [];
-    transition_msg1Components.push(text_tra_top);
-    transition_msg1Components.push(text_tra_bold);
-    transition_msg1Components.push(text_tra_bottom);
+    transition_msg1Components.push(text_tra);
     transition_msg1Components.push(key);
     
     for (const thisComponent of transition_msg1Components)
@@ -7970,29 +7528,19 @@ function transition_msg1RoutineEachFrame() {
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
     
-    // *text_tra_top* updates
-    if (t >= 0.0 && text_tra_top.status === PsychoJS.Status.NOT_STARTED) {
-      text_tra_top.tStart = t;
-      text_tra_top.frameNStart = frameN;
-      text_tra_top.setAutoDraw(true);
+    // *text_tra* updates
+    if (t >= 0.0 && text_tra.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_tra.tStart = t;  // (not accounting for frame time here)
+      text_tra.frameNStart = frameN;  // exact frame index
+      
+      text_tra.setAutoDraw(true);
     }
-    if (text_tra_top.status === PsychoJS.Status.STARTED) {}
     
-    // *text_tra_bold* updates
-    if (t >= 0.0 && text_tra_bold.status === PsychoJS.Status.NOT_STARTED) {
-      text_tra_bold.tStart = t;
-      text_tra_bold.frameNStart = frameN;
-      text_tra_bold.setAutoDraw(true);
-    }
-    if (text_tra_bold.status === PsychoJS.Status.STARTED) {}
     
-    // *text_tra_bottom* updates
-    if (t >= 0.0 && text_tra_bottom.status === PsychoJS.Status.NOT_STARTED) {
-      text_tra_bottom.tStart = t;
-      text_tra_bottom.frameNStart = frameN;
-      text_tra_bottom.setAutoDraw(true);
+    // if text_tra is active this frame...
+    if (text_tra.status === PsychoJS.Status.STARTED) {
     }
-    if (text_tra_bottom.status === PsychoJS.Status.STARTED) {}
     
     
     // *key* updates
@@ -8117,7 +7665,7 @@ function pretesting_trialRoutineBegin(snapshot) {
     shape5_img_test_12.setPos([place5[0], place5[1]]);
     shape5_img_test_12.setSize([size[0], size[1]]);
     shape5_img_test_12.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
-    NumTrialRemaining_test_12.setText((("You are on " + (num_completed + 1).toString()) + " of 25 practice trials"));
+    NumTrialRemaining_test_12.setText((("You are on " + (num_completed + 1).toString()) + " of 10 training trials"));
     // Run 'Begin Routine' code from code_16
     psychoJS.experiment.addData("trial_index", trial_ind);
     psychoJS.experiment.addData("type", "600_trials");
@@ -8449,8 +7997,8 @@ function pretesting_trial_responseRoutineBegin(snapshot) {
     horse_left_46.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_46.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     response_indicator_21.setOpacity(opac);
-    response_indicator_21.setPos([x_pos_response_test, (- 0.2)]);
-    NumTrialRemaining_test_13.setText((("You are on " + (num_completed + 1).toString()) + " of 25 practice trials"));
+    response_indicator_21.setPos([x_pos_response_test, (- 0.4)]);
+    NumTrialRemaining_test_13.setText((("You are on " + (num_completed + 1).toString()) + " of 10 training trials"));
     // Run 'Begin Routine' code from codetrainfeedback_2
     if (key_resp_pretesting.keys) {
         if (key_resp_pretesting.corr) {
@@ -8835,37 +8383,12 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         opac = 0;
     }
     
-    // Compute hypothetical bonus for this pretesting trial
-    var pretest_bonus_msg = '';
-    if (key_resp_pretesting.keys) {
-        var chosen_color_pretest = (key_resp_pretesting.keys === location_dict[distr]) ?
-            color_dict[parseInt(distr)] : color_dict[parseInt(distr) === 1 ? 2 : 1];
-        // determine which horse was chosen based on key pressed
-        var key_pressed_side = key_resp_pretesting.keys; // 'left' or 'right'
-        var chosen_distr_num = (key_pressed_side === location_dict[1]) ? 1 : 2;
-        var chosen_color = color_dict[chosen_distr_num];
-        var pretest_bonus;
-        if (chosen_color === 'green') {
-            pretest_bonus = 5;
-        } else if (chosen_color === 'purple' && key_resp_pretesting.corr === 1) {
-            pretest_bonus = 10;
-        } else {
-            pretest_bonus = 0;
-        }
-        pretest_bonus_msg = 'If this trial were selected, you would have received $' + pretest_bonus.toString() + '.';
-        psychoJS.experiment.addData('pretest_hypothetical_bonus', pretest_bonus);
-        psychoJS.experiment.addData('pretest_chosen_color', chosen_color);
-    } else {
-        pretest_bonus_msg = '';
-    }
-    
     text_feedback_test_5.setText(msg);
-    text_pretest_bonus.setText(pretest_bonus_msg);
-    NumTrialRemaining_testfeedback_6.setText((("You are on " + num_completed.toString()) + " of 25 practice trials"));
+    NumTrialRemaining_testfeedback_6.setText((("You are on " + num_completed.toString()) + " of 10 training trials"));
     medal_7.setOpacity(opac);
     medal_7.setPos([x_pos_medal_test, (- 0.36)]);
     response_indicator_23.setOpacity(opac);
-    response_indicator_23.setPos([x_pos_response_test, (- 0.2)]);
+    response_indicator_23.setPos([x_pos_response_test, (- 0.4)]);
     horse_left_47.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_47.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     key_resp_19.keys = undefined;
@@ -8876,7 +8399,6 @@ function pretesting_feedbackRoutineBegin(snapshot) {
     // keep track of which components have finished
     pretesting_feedbackComponents = [];
     pretesting_feedbackComponents.push(text_feedback_test_5);
-    pretesting_feedbackComponents.push(text_pretest_bonus);
     pretesting_feedbackComponents.push(NumTrialRemaining_testfeedback_6);
     pretesting_feedbackComponents.push(medal_7);
     pretesting_feedbackComponents.push(response_indicator_23);
@@ -8913,16 +8435,6 @@ function pretesting_feedbackRoutineEachFrame() {
     
     // if text_feedback_test_5 is active this frame...
     if (text_feedback_test_5.status === PsychoJS.Status.STARTED) {
-    }
-    
-    
-    // *text_pretest_bonus* updates
-    if (t >= 0.0 && text_pretest_bonus.status === PsychoJS.Status.NOT_STARTED) {
-      text_pretest_bonus.tStart = t;
-      text_pretest_bonus.frameNStart = frameN;
-      text_pretest_bonus.setAutoDraw(true);
-    }
-    if (text_pretest_bonus.status === PsychoJS.Status.STARTED) {
     }
     
     
@@ -9140,9 +8652,7 @@ function transition_msgRoutineBegin(snapshot) {
     transition_msgMaxDuration = null
     // keep track of which components have finished
     transition_msgComponents = [];
-    transition_msgComponents.push(text_transition_top);
-    transition_msgComponents.push(text_transition_bold);
-    transition_msgComponents.push(text_transition_bottom);
+    transition_msgComponents.push(text_transition);
     transition_msgComponents.push(key_resp_18);
     
     for (const thisComponent of transition_msgComponents)
@@ -9161,29 +8671,19 @@ function transition_msgRoutineEachFrame() {
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
     
-    // *text_transition_top* updates
-    if (t >= 0.0 && text_transition_top.status === PsychoJS.Status.NOT_STARTED) {
-      text_transition_top.tStart = t;
-      text_transition_top.frameNStart = frameN;
-      text_transition_top.setAutoDraw(true);
+    // *text_transition* updates
+    if (t >= 0.0 && text_transition.status === PsychoJS.Status.NOT_STARTED) {
+      // keep track of start time/frame for later
+      text_transition.tStart = t;  // (not accounting for frame time here)
+      text_transition.frameNStart = frameN;  // exact frame index
+      
+      text_transition.setAutoDraw(true);
     }
-    if (text_transition_top.status === PsychoJS.Status.STARTED) {}
     
-    // *text_transition_bold* updates
-    if (t >= 0.0 && text_transition_bold.status === PsychoJS.Status.NOT_STARTED) {
-      text_transition_bold.tStart = t;
-      text_transition_bold.frameNStart = frameN;
-      text_transition_bold.setAutoDraw(true);
-    }
-    if (text_transition_bold.status === PsychoJS.Status.STARTED) {}
     
-    // *text_transition_bottom* updates
-    if (t >= 0.0 && text_transition_bottom.status === PsychoJS.Status.NOT_STARTED) {
-      text_transition_bottom.tStart = t;
-      text_transition_bottom.frameNStart = frameN;
-      text_transition_bottom.setAutoDraw(true);
+    // if text_transition is active this frame...
+    if (text_transition.status === PsychoJS.Status.STARTED) {
     }
-    if (text_transition_bottom.status === PsychoJS.Status.STARTED) {}
     
     
     // *key_resp_18* updates
@@ -9293,7 +8793,7 @@ function testing_trialRoutineBegin(snapshot) {
     // keep track of whether this Routine was forcibly ended
     routineForceEnded = false;
     testing_trialClock.reset(routineTimer.getTime());
-    routineTimer.add(2.000000);
+    routineTimer.add(1.750000);
     testing_trialMaxDurationReached = false;
     // update component parameters for each repeat
     shape1_img_test.setPos([place1[0], place1[1]]);
@@ -9326,7 +8826,7 @@ function testing_trialRoutineBegin(snapshot) {
     horse_left_7.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_7.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     psychoJS.experiment.addData('testing_trial.started', globalClock.getTime());
-    testing_trialMaxDuration = 2.0;
+    testing_trialMaxDuration = 1.75;
     // keep track of which components have finished
     testing_trialComponents = [];
     testing_trialComponents.push(shape1_img_test);
@@ -9373,12 +8873,14 @@ function testing_trialRoutineEachFrame() {
     if (shape1_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape1_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      shape1_img_test.tStop = t;
-      shape1_img_test.frameNStop = frameN;
-      shape1_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
+      // keep track of stop time/frame for later
+      shape1_img_test.tStop = t;  // not accounting for scr refresh
+      shape1_img_test.frameNStop = frameN;  // exact frame index
+      // update status
       shape1_img_test.status = PsychoJS.Status.FINISHED;
+      shape1_img_test.setAutoDraw(false);
     }
     
     
@@ -9396,12 +8898,14 @@ function testing_trialRoutineEachFrame() {
     if (shape2_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape2_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      shape2_img_test.tStop = t;
-      shape2_img_test.frameNStop = frameN;
-      shape2_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
+      // keep track of stop time/frame for later
+      shape2_img_test.tStop = t;  // not accounting for scr refresh
+      shape2_img_test.frameNStop = frameN;  // exact frame index
+      // update status
       shape2_img_test.status = PsychoJS.Status.FINISHED;
+      shape2_img_test.setAutoDraw(false);
     }
     
     
@@ -9419,12 +8923,14 @@ function testing_trialRoutineEachFrame() {
     if (shape3_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape3_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      shape3_img_test.tStop = t;
-      shape3_img_test.frameNStop = frameN;
-      shape3_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
+      // keep track of stop time/frame for later
+      shape3_img_test.tStop = t;  // not accounting for scr refresh
+      shape3_img_test.frameNStop = frameN;  // exact frame index
+      // update status
       shape3_img_test.status = PsychoJS.Status.FINISHED;
+      shape3_img_test.setAutoDraw(false);
     }
     
     
@@ -9442,12 +8948,14 @@ function testing_trialRoutineEachFrame() {
     if (shape4_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape4_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      shape4_img_test.tStop = t;
-      shape4_img_test.frameNStop = frameN;
-      shape4_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
+      // keep track of stop time/frame for later
+      shape4_img_test.tStop = t;  // not accounting for scr refresh
+      shape4_img_test.frameNStop = frameN;  // exact frame index
+      // update status
       shape4_img_test.status = PsychoJS.Status.FINISHED;
+      shape4_img_test.setAutoDraw(false);
     }
     
     
@@ -9465,12 +8973,14 @@ function testing_trialRoutineEachFrame() {
     if (shape5_img_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (shape5_img_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      shape5_img_test.tStop = t;
-      shape5_img_test.frameNStop = frameN;
-      shape5_img_test.setImage('task/stimuli/shapes/star.png'); // swap in-place, no hide
+      // keep track of stop time/frame for later
+      shape5_img_test.tStop = t;  // not accounting for scr refresh
+      shape5_img_test.frameNStop = frameN;  // exact frame index
+      // update status
       shape5_img_test.status = PsychoJS.Status.FINISHED;
+      shape5_img_test.setAutoDraw(false);
     }
     
 
@@ -9489,11 +8999,14 @@ function testing_trialRoutineEachFrame() {
     if (NumTrialRemaining_test.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (NumTrialRemaining_test.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      NumTrialRemaining_test.tStop = t;
-      NumTrialRemaining_test.frameNStop = frameN;
-      NumTrialRemaining_test.status = PsychoJS.Status.FINISHED; // keep drawing
+      // keep track of stop time/frame for later
+      NumTrialRemaining_test.tStop = t;  // not accounting for scr refresh
+      NumTrialRemaining_test.frameNStop = frameN;  // exact frame index
+      // update status
+      NumTrialRemaining_test.status = PsychoJS.Status.FINISHED;
+      NumTrialRemaining_test.setAutoDraw(false);
     }
     
     
@@ -9511,11 +9024,14 @@ function testing_trialRoutineEachFrame() {
     if (horse_left_7.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_left_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      horse_left_7.tStop = t;
-      horse_left_7.frameNStop = frameN;
-      horse_left_7.status = PsychoJS.Status.FINISHED; // keep drawing
+      // keep track of stop time/frame for later
+      horse_left_7.tStop = t;  // not accounting for scr refresh
+      horse_left_7.frameNStop = frameN;  // exact frame index
+      // update status
+      horse_left_7.status = PsychoJS.Status.FINISHED;
+      horse_left_7.setAutoDraw(false);
     }
     
     
@@ -9533,11 +9049,14 @@ function testing_trialRoutineEachFrame() {
     if (horse_right_7.status === PsychoJS.Status.STARTED) {
     }
     
-    frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+    frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
     if (horse_right_7.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-      horse_right_7.tStop = t;
-      horse_right_7.frameNStop = frameN;
-      horse_right_7.status = PsychoJS.Status.FINISHED; // keep drawing
+      // keep track of stop time/frame for later
+      horse_right_7.tStop = t;  // not accounting for scr refresh
+      horse_right_7.frameNStop = frameN;  // exact frame index
+      // update status
+      horse_right_7.status = PsychoJS.Status.FINISHED;
+      horse_right_7.setAutoDraw(false);
     }
     
     
@@ -9556,11 +9075,14 @@ function testing_trialRoutineEachFrame() {
       if (text_intro1111.status === PsychoJS.Status.STARTED) {
       }
       
-      frameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
+      frameRemains = 0.0 + 1.75 - psychoJS.window.monitorFramePeriod * 0.75;// most of one frame period left
       if (text_intro1111.status === PsychoJS.Status.STARTED && t >= frameRemains) {
-        text_intro1111.tStop = t;
-        text_intro1111.frameNStop = frameN;
-        text_intro1111.status = PsychoJS.Status.FINISHED; // keep drawing
+        // keep track of stop time/frame for later
+        text_intro1111.tStop = t;  // not accounting for scr refresh
+        text_intro1111.frameNStop = frameN;  // exact frame index
+        // update status
+        text_intro1111.status = PsychoJS.Status.FINISHED;
+        text_intro1111.setAutoDraw(false);
       }
       
       // check for quit (typically the Esc key)
@@ -9594,13 +9116,17 @@ function testing_trialRoutineEachFrame() {
 function testing_trialRoutineEnd(snapshot) {
     return async function () {
       //--- Ending Routine 'testing_trial' ---
-      // Objects keep drawing continuously from EachFrame image swap — no hide/re-show needed
-            psychoJS.experiment.addData('testing_trial.stopped', globalClock.getTime());
+      for (const thisComponent of testing_trialComponents) {
+        if (typeof thisComponent.setAutoDraw === 'function') {
+          thisComponent.setAutoDraw(false);
+        }
+      }
+      psychoJS.experiment.addData('testing_trial.stopped', globalClock.getTime());
       if (routineForceEnded) {
           routineTimer.reset();} else if (testing_trialMaxDurationReached) {
           testing_trialClock.add(testing_trialMaxDuration);
       } else {
-          testing_trialClock.add(2.000000);
+          testing_trialClock.add(1.750000);
       }
       // Routines running outside a loop should always advance the datafile row
       if (currentLoop === psychoJS.experiment) {
@@ -9617,16 +9143,23 @@ function testing_trial_maskRoutineBegin(snapshot) {
     TrialHandler.fromSnapshot(snapshot);
     t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
     testing_trial_maskClock.reset(routineTimer.getTime());
-    routineTimer.add(0.500000);
+    routineTimer.add(2.000000);
     testing_trial_maskMaxDurationReached = false;
-    // Original objects already drawing stars from testing_trialRoutineEnd - just set up keyboard
+    shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png'); shape1_img_test_2.setOpacity(1);
+    shape2_img_test_2.setPos([place2[0], place2[1]]); shape2_img_test_2.setSize([size[0], size[1]]); shape2_img_test_2.setImage('task/stimuli/shapes/star.png'); shape2_img_test_2.setOpacity(1);
+    shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png'); shape3_img_test_2.setOpacity(1);
+    shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png'); shape4_img_test_2.setOpacity(1);
+    shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png'); shape5_img_test_2.setOpacity(1);
+    horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
+    horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
     key_resp_testing.keys = undefined; key_resp_testing.rt = undefined; _key_resp_testing_allKeys = [];
-    testing_trial_maskMaxDuration = 0.5;
+    testing_trial_maskMaxDuration = 2.0;
     testing_trial_maskComponents = [];
-    testing_trial_maskComponents.push(shape1_img_test); testing_trial_maskComponents.push(shape2_img_test);
-    testing_trial_maskComponents.push(shape3_img_test); testing_trial_maskComponents.push(shape4_img_test);
-    testing_trial_maskComponents.push(shape5_img_test); testing_trial_maskComponents.push(NumTrialRemaining_test);
-    testing_trial_maskComponents.push(horse_left_7); testing_trial_maskComponents.push(horse_right_7);
+    testing_trial_maskComponents.push(shape1_img_test_2); testing_trial_maskComponents.push(shape2_img_test_2);
+    testing_trial_maskComponents.push(shape3_img_test_2); testing_trial_maskComponents.push(shape4_img_test_2);
+    testing_trial_maskComponents.push(shape5_img_test_2); testing_trial_maskComponents.push(NumTrialRemaining_test_2);
+    testing_trial_maskComponents.push(horse_left_8); testing_trial_maskComponents.push(horse_right_8);
     testing_trial_maskComponents.push(key_resp_testing); testing_trial_maskComponents.push(text_intro1111);
     for (const thisComponent of testing_trial_maskComponents)
       if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
@@ -9638,9 +9171,9 @@ function testing_trial_maskRoutineEachFrame() {
   return async function () {
     t = testing_trial_maskClock.getTime(); frameN = frameN + 1;
     if (t > testing_trial_maskMaxDuration) { testing_trial_maskMaxDurationReached = true; continueRoutine = false; }
-    var maskFrameRemains = 0.0 + 0.5 - psychoJS.window.monitorFramePeriod * 0.75;
-    for (const img of [shape1_img_test, shape2_img_test, shape3_img_test, shape4_img_test, shape5_img_test,
-                       NumTrialRemaining_test, horse_left_7, horse_right_7, text_intro1111]) {
+    var maskFrameRemains = 0.0 + 2.0 - psychoJS.window.monitorFramePeriod * 0.75;
+    for (const img of [shape1_img_test_2, shape2_img_test_2, shape3_img_test_2, shape4_img_test_2, shape5_img_test_2,
+                       NumTrialRemaining_test_2, horse_left_8, horse_right_8, text_intro1111]) {
       if (t >= 0.0 && img.status === PsychoJS.Status.NOT_STARTED) {
         img.tStart = t; img.frameNStart = frameN; img.setAutoDraw(true);
       }
@@ -9714,7 +9247,7 @@ function testing_trial_maskRoutineEnd(snapshot) {
     }
     if (routineForceEnded) routineTimer.reset();
     else if (testing_trial_maskMaxDurationReached) testing_trial_maskClock.add(testing_trial_maskMaxDuration);
-    else testing_trial_maskClock.add(0.500000);
+    else testing_trial_maskClock.add(2.000000);
     if (currentLoop === psychoJS.experiment) psychoJS.experiment.nextEntry(snapshot);
     return Scheduler.Event.NEXT;
   }
@@ -9745,7 +9278,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
       horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
       horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
       response_indicator_3.setOpacity(opac);
-      response_indicator_3.setPos([x_pos_response_test, (- 0.2)]);
+      response_indicator_3.setPos([x_pos_response_test, (- 0.4)]);
       NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
       // Run 'Begin Routine' code from codetrainfeedback
       // opac and x_pos_response_test already set by testing_trial_maskRoutineEnd
@@ -10133,7 +9666,7 @@ function testing_feedbackRoutineBegin(snapshot) {
       var _displayCompleted = key_resp_testing.keys ? num_completed : num_completed + 1;
       NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
       response_indicator_4.setOpacity(opac);
-      response_indicator_4.setPos([x_pos_response_test, (- 0.2)]);
+      response_indicator_4.setPos([x_pos_response_test, (- 0.4)]);
       horse_left_9.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
       horse_right_9.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
       key_resp_6.keys = undefined;
