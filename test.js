@@ -7997,7 +7997,7 @@ function pretesting_trial_responseRoutineBegin(snapshot) {
     horse_left_46.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_46.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     response_indicator_21.setOpacity(opac);
-    response_indicator_21.setPos([x_pos_response_test, (- 0.2)]);
+    response_indicator_21.setPos([x_pos_response_test, (- 0.21)]);
     NumTrialRemaining_test_13.setText((("You are on " + (num_completed + 1).toString()) + " of 10 training trials"));
     // Run 'Begin Routine' code from codetrainfeedback_2
     if (key_resp_pretesting.keys) {
@@ -8388,7 +8388,7 @@ function pretesting_feedbackRoutineBegin(snapshot) {
     medal_7.setOpacity(opac);
     medal_7.setPos([x_pos_medal_test, (- 0.36)]);
     response_indicator_23.setOpacity(opac);
-    response_indicator_23.setPos([x_pos_response_test, (- 0.2)]);
+    response_indicator_23.setPos([x_pos_response_test, (- 0.21)]);
     horse_left_47.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_47.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
     key_resp_19.keys = undefined;
@@ -9278,7 +9278,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
       horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
       horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
       response_indicator_3.setOpacity(opac);
-      response_indicator_3.setPos([x_pos_response_test, (- 0.2)]);
+      response_indicator_3.setPos([x_pos_response_test, (- 0.21)]);
       NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
       // Run 'Begin Routine' code from codetrainfeedback
       // opac and x_pos_response_test already set by testing_trial_maskRoutineEnd
@@ -9666,7 +9666,7 @@ function testing_feedbackRoutineBegin(snapshot) {
       var _displayCompleted = key_resp_testing.keys ? num_completed : num_completed + 1;
       NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + test_num.toString()) + " testing trials"));
       response_indicator_4.setOpacity(opac);
-      response_indicator_4.setPos([x_pos_response_test, (- 0.2)]);
+      response_indicator_4.setPos([x_pos_response_test, (- 0.21)]);
       horse_left_9.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
       horse_right_9.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
       key_resp_6.keys = undefined;
