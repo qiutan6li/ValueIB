@@ -8811,7 +8811,7 @@ function testing_trialRoutineBegin(snapshot) {
     shape5_img_test.setPos([place5[0], place5[1]]);
     shape5_img_test.setSize([size[0], size[1]]);
     shape5_img_test.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
-    NumTrialRemaining_test.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+    NumTrialRemaining_test.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
     // Run 'Begin Routine' code from code_4
     psychoJS.experiment.addData("trial_index", trial_ind);
     psychoJS.experiment.addData("type", "600_trials");
@@ -9152,7 +9152,7 @@ function testing_trial_maskRoutineBegin(snapshot) {
     shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png'); shape5_img_test_2.setOpacity(1);
     horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
     horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
-    NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+    NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
     key_resp_testing.keys = undefined; key_resp_testing.rt = undefined; _key_resp_testing_allKeys = [];
     testing_trial_maskMaxDuration = 2.0;
     testing_trial_maskComponents = [];
@@ -9279,7 +9279,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
       horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
       response_indicator_3.setOpacity(opac);
       response_indicator_3.setPos([x_pos_response_test, (- 0.2)]);
-      NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+      NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
       // Run 'Begin Routine' code from codetrainfeedback
       // opac and x_pos_response_test already set by testing_trial_maskRoutineEnd
       
@@ -9664,7 +9664,7 @@ function testing_feedbackRoutineBegin(snapshot) {
       }
       
       var _displayCompleted = key_resp_testing.keys ? num_completed : num_completed + 1;
-      NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + (num_total - 100).toString()) + " testing trials"));
+      NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + test_num.toString()) + " testing trials"));
       response_indicator_4.setOpacity(opac);
       response_indicator_4.setPos([x_pos_response_test, (- 0.2)]);
       horse_left_9.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
