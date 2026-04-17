@@ -256,6 +256,19 @@ async function updateInfo() {
 }
 
 
+var text_2;
+var key_resp_4;
+var risk_taskClock;
+var key_resp_17;
+var Header;
+var Left_Option;
+var text_4;
+var Instructions;
+var Response_Indicator;
+var screeningClock;
+var text_screening;
+var screen_outClock;
+var text_12;
 var IntroClock;
 var text_intro;
 var key_resp_intro;
@@ -2667,6 +2680,307 @@ function info_surveyRoutineEnd(snapshot) {
 
 
 var routineForceEnded;
+
+
+
+
+
+
+
+
+
+
+
+
+var trials;
+function trialsLoopBegin(trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: ("task/trial-sequences/" + train_path),
+      seed: undefined, name: 'trials'
+    });
+    psychoJS.experiment.addLoop(trials); // add the loop to the experiment
+    currentLoop = trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisTrial of trials) {
+      snapshot = trials.getSnapshot();
+      trialsLoopScheduler.add(importConditions(snapshot));
+      trialsLoopScheduler.add(training_trialRoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_trialRoutineEachFrame());
+      trialsLoopScheduler.add(training_trialRoutineEnd(snapshot));
+      trialsLoopScheduler.add(training_trial_responseRoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_trial_responseRoutineEachFrame());
+      trialsLoopScheduler.add(training_trial_responseRoutineEnd(snapshot));
+      trialsLoopScheduler.add(training_feedback_2RoutineBegin(snapshot));
+      trialsLoopScheduler.add(training_feedback_2RoutineEachFrame());
+      trialsLoopScheduler.add(training_feedback_2RoutineEnd(snapshot));
+      trialsLoopScheduler.add(trialsLoopEndIteration(trialsLoopScheduler, snapshot));
+    }
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+  return Scheduler.Event.NEXT;
+}
+
+
+function trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var pretesting_trials;
+function pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    pretesting_trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: 'task/trial-sequences/actual/pretesting_10.xlsx',
+      seed: undefined, name: 'pretesting_trials'
+    });
+    psychoJS.experiment.addLoop(pretesting_trials); // add the loop to the experiment
+    currentLoop = pretesting_trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisPretesting_trial of pretesting_trials) {
+      snapshot = pretesting_trials.getSnapshot();
+      pretesting_trialsLoopScheduler.add(importConditions(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_trialRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_trial_responseRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineBegin(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineEachFrame());
+      pretesting_trialsLoopScheduler.add(pretesting_feedbackRoutineEnd(snapshot));
+      pretesting_trialsLoopScheduler.add(pretesting_trialsLoopEndIteration(pretesting_trialsLoopScheduler, snapshot));
+    }
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function pretesting_trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(pretesting_trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+  return Scheduler.Event.NEXT;
+}
+
+
+function pretesting_trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var testing_trials;
+function testing_trialsLoopBegin(testing_trialsLoopScheduler, snapshot) {
+  return async function() {
+    TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
+    
+    // set up handler to look after randomisation of conditions etc
+    testing_trials = new TrialHandler({
+      psychoJS: psychoJS,
+      nReps: 1, method: TrialHandler.Method.RANDOM,
+      extraInfo: expInfo, originPath: undefined,
+      trialList: TrialHandler.importConditions(psychoJS.serverManager, ("task/trial-sequences/" + test_path), repeatIndices),
+      seed: undefined, name: 'testing_trials'
+    });
+    psychoJS.experiment.addLoop(testing_trials); // add the loop to the experiment
+    currentLoop = testing_trials;  // we're now the current loop
+    
+    // Schedule all the trials in the trialList:
+    for (const thisTesting_trial of testing_trials) {
+      snapshot = testing_trials.getSnapshot();
+      testing_trialsLoopScheduler.add(importConditions(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_trial_maskRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineBegin(snapshot));
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineEachFrame());
+      testing_trialsLoopScheduler.add(testing_feedbackRoutineEnd(snapshot));
+      testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snapshot));
+    }
+    
+    // Add a repeat-check at the end of the loop's own scheduler.
+    // If there are missed trials, it re-adds the trial routines to this same scheduler
+    // and re-queues itself -- no flowScheduler manipulation needed.
+    function scheduleRepeatIfNeeded() {
+      return async function() {
+        myCount = myCount + 1;
+        psychoJS.experiment.addData('repeatRows_at_check', repeatRows.slice());
+        if (repeatRows.length > 0 && myCount <= 3) {
+          repeatIndices = repeatRows.slice();
+          repeatRows = [];
+          
+          // Build a new TrialHandler for just the missed rows
+          psychoJS.experiment.removeLoop(testing_trials);
+          testing_trials = new TrialHandler({
+            psychoJS: psychoJS,
+            nReps: 1, method: TrialHandler.Method.RANDOM,
+            extraInfo: expInfo, originPath: undefined,
+            trialList: TrialHandler.importConditions(psychoJS.serverManager, ("task/trial-sequences/" + test_path), repeatIndices),
+            seed: undefined, name: 'testing_trials'
+          });
+          psychoJS.experiment.addLoop(testing_trials);
+          currentLoop = testing_trials;
+          
+          // Schedule the repeat trials into the same scheduler
+          for (const thisTesting_trial of testing_trials) {
+            const snap = testing_trials.getSnapshot();
+            testing_trialsLoopScheduler.add(importConditions(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trialRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trialRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_trial_maskRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineBegin(snap));
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEachFrame());
+            testing_trialsLoopScheduler.add(testing_feedbackRoutineEnd(snap));
+            testing_trialsLoopScheduler.add(testing_trialsLoopEndIteration(testing_trialsLoopScheduler, snap));
+          }
+          
+          // Re-queue this check so it runs again after the repeat trials
+          testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+        }
+        return Scheduler.Event.NEXT;
+      };
+    }
+    testing_trialsLoopScheduler.add(scheduleRepeatIfNeeded());
+    
+    return Scheduler.Event.NEXT;
+  }
+}
+
+
+async function testing_trialsLoopEnd() {
+  // terminate loop
+  psychoJS.experiment.removeLoop(testing_trials);
+  // update the current loop from the ExperimentHandler
+  if (psychoJS.experiment._unfinishedLoops.length>0)
+    currentLoop = psychoJS.experiment._unfinishedLoops.at(-1);
+  else
+    currentLoop = psychoJS.experiment;  // so we use addData from the experiment
+
+  return Scheduler.Event.NEXT;
+}
+
+
+function testing_trialsLoopEndIteration(scheduler, snapshot) {
+  // ------Prepare for next entry------
+  return async function () {
+    if (typeof snapshot !== 'undefined') {
+      // ------Check if user ended loop early------
+      if (snapshot.finished) {
+        // Check for and save orphaned data
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry(snapshot);
+        }
+        scheduler.stop();
+      } else {
+        psychoJS.experiment.nextEntry(snapshot);
+      }
+    return Scheduler.Event.NEXT;
+    }
+  };
+}
+
+
+var risk_taskMaxDurationReached;
+var _key_resp_17_allKeys;
+var certain_left;
+var left_text;
+var right_text;
+var response_made;
+var response_time;
+var x_pos_risk_response;
+var risk_opac;
+var risk_taskMaxDuration;
+var risk_taskComponents;
+
+
+
+
+var chose_certain;
+
+
+var screeningMaxDuration;
+var screeningComponents;
+
+
+var frameRemains;
+
+
+
+
+var screen_outComponents;
+
+
+
+
+
+
 var IntroMaxDurationReached;
 var _key_resp_intro_allKeys;
 var IntroMaxDuration;
