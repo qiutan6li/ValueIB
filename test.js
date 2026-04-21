@@ -1,4 +1,4 @@
-﻿/************* 
+/************* 
  * Test *
  *************/
 
@@ -215,7 +215,7 @@ psychoJS.start({
     // resources:
     {'name': 'risk_conditions.xlsx', 'path': 'risk_conditions.xlsx'},
     {'name': 'task/trial-sequences/actual/pretesting_10.xlsx', 'path': 'task/trial-sequences/actual/pretesting_10.xlsx'},
-    {'surveyId': '6e006b71-c12d-4067-ba64-23a46542b42b'},
+    {'surveyId': '70dc08f8-7964-4309-b625-b35b5dd874c5'},
     {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
     {'name': 'task/stimuli/medal/medal.png', 'path': 'task/stimuli/medal/medal.png'},
     {'name': 'task/trial-sequences/mini/train_mini.xlsx', 'path': 'task/trial-sequences/mini/train_mini.xlsx'},
@@ -707,7 +707,7 @@ async function experimentInit() {
     text: 'You have 4 tarot cards that will help you predict the outcome of the race. Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -829,7 +829,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -897,7 +897,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -950,7 +950,7 @@ async function experimentInit() {
     text: 'On each trial you will see 5 cards shown, and you will predict which horse will win the race by pressing the left or right arrow key. ',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.4], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -1055,7 +1055,7 @@ async function experimentInit() {
     text: 'Press the left or right arrow key to make a prediction.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.4)], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0 
@@ -1176,7 +1176,7 @@ async function experimentInit() {
     text: 'After you made your choice, you will see a triangle appear under the horse that you predicted would win the race.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.4], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1190,7 +1190,7 @@ async function experimentInit() {
     text: 'Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.4)], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0 
@@ -1295,7 +1295,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.4], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: 1.2, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1307,7 +1307,7 @@ async function experimentInit() {
     text: 'Press space to continue.\n',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.4)], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1430,7 +1430,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.4], draggable: false, height: 0.03,  wrapWidth: 0.9, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: 0.9, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1442,7 +1442,7 @@ async function experimentInit() {
     text: 'As this example illustrates, the best way to make your prediction is to compare the strength of the cards for one horse against the strength of the cards for the other horse. Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.4)], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1473,7 +1473,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1541,7 +1541,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1594,7 +1594,7 @@ async function experimentInit() {
     text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -1633,7 +1633,7 @@ async function experimentInit() {
     text: 'Press left or right to make a prediction. ',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.4], draggable: false, height: 0.03,  wrapWidth: 0.9, ori: 0.0,
+    pos: [0, 0.4], draggable: false, height: 0.04,  wrapWidth: 0.9, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -2764,7 +2764,7 @@ function info_surveyRoutineBegin(snapshot) {
     info_survey = new visual.Survey({
         win: psychoJS.window,
         name: 'info_survey',
-        surveyId: '6e006b71-c12d-4067-ba64-23a46542b42b',
+        surveyId: '70dc08f8-7964-4309-b625-b35b5dd874c5',
     });
     info_surveyClock = new util.Clock();
     info_survey.setAutoDraw(true);
@@ -3671,7 +3671,7 @@ function screeningRoutineBegin(snapshot) {
         }
     }
     
-    psychoJS.experiment.addData('crra_alpha',  best_alpha + '_' + `"${risk_certain_left.join('')}"`);
+    psychoJS.experiment.addData('crra_alpha',  best_alpha + '_' + `"${risk_certain_left.join('')}"`)
     passed_screening = (best_alpha >= 0 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
