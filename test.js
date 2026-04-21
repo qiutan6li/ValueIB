@@ -1,4 +1,4 @@
-﻿/************* 
+/************* 
  * Test *
  *************/
 
@@ -2764,7 +2764,7 @@ function info_surveyRoutineBegin(snapshot) {
     info_survey = new visual.Survey({
         win: psychoJS.window,
         name: 'info_survey',
-        surveyId: '6e006b71-c12d-4067-ba64-23a46542b42b',
+        surveyId: '70dc08f8-7964-4309-b625-b35b5dd874c5',
     });
     info_surveyClock = new util.Clock();
     info_survey.setAutoDraw(true);
