@@ -7869,7 +7869,7 @@ function pretesting_trialRoutineEachFrame() {
     
     
     // *text_intro1111_2* updates
-    if (t >= 0.0 && text_intro1111_2.status === PsychoJS.Status.NOT_STARTED) {
+    if (t >= 99.0 && text_intro1111_2.status === PsychoJS.Status.NOT_STARTED) {
       // keep track of start time/frame for later
       text_intro1111_2.tStart = t;  // (not accounting for frame time here)
       text_intro1111_2.frameNStart = frameN;  // exact frame index
@@ -8383,7 +8383,32 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         opac = 0;
     }
     
+    // Compute hypothetical bonus for this pretesting trial
+    var pretest_bonus_msg = '';
+    if (key_resp_pretesting.keys) {
+        var chosen_color_pretest = (key_resp_pretesting.keys === location_dict[distr]) ?
+            color_dict[parseInt(distr)] : color_dict[parseInt(distr) === 1 ? 2 : 1];
+        // determine which horse was chosen based on key pressed
+        var key_pressed_side = key_resp_pretesting.keys; // 'left' or 'right'
+        var chosen_distr_num = (key_pressed_side === location_dict[1]) ? 1 : 2;
+        var chosen_color = color_dict[chosen_distr_num];
+        var pretest_bonus;
+        if (chosen_color === 'green') {
+            pretest_bonus = 5;
+        } else if (chosen_color === 'purple' && key_resp_pretesting.corr === 1) {
+            pretest_bonus = 10;
+        } else {
+            pretest_bonus = 0;
+        }
+        pretest_bonus_msg = 'If this trial were selected, you would have received $' + pretest_bonus.toString() + '.';
+        psychoJS.experiment.addData('pretest_hypothetical_bonus', pretest_bonus);
+        psychoJS.experiment.addData('pretest_chosen_color', chosen_color);
+    } else {
+        pretest_bonus_msg = '';
+    }
+
     text_feedback_test_5.setText(msg);
+    text_pretest_bonus.setText(pretest_bonus_msg);
     NumTrialRemaining_testfeedback_6.setText((("You are on " + num_completed.toString()) + " of 10 training trials"));
     medal_7.setOpacity(opac);
     medal_7.setPos([x_pos_medal_test, (- 0.36)]);
@@ -9062,7 +9087,7 @@ function testing_trialRoutineEachFrame() {
     
           
       // *text_intro1111* updates
-      if (t >= 0.0 && text_intro1111.status === PsychoJS.Status.NOT_STARTED) {
+      if (t >= 1.75 && text_intro1111.status === PsychoJS.Status.NOT_STARTED) {
         // keep track of start time/frame for later
         text_intro1111.tStart = t;  // (not accounting for frame time here)
         text_intro1111.frameNStart = frameN;  // exact frame index
