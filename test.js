@@ -215,7 +215,7 @@ psychoJS.start({
     // resources:
     {'name': 'risk_conditions.xlsx', 'path': 'risk_conditions.xlsx'},
     {'name': 'task/trial-sequences/actual/pretesting_10.xlsx', 'path': 'task/trial-sequences/actual/pretesting_10.xlsx'},
-    {'surveyId': '6e006b71-c12d-4067-ba64-23a46542b42b'},
+    {'surveyId': '70dc08f8-7964-4309-b625-b35b5dd874c5'},
     {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
     {'name': 'task/stimuli/medal/medal.png', 'path': 'task/stimuli/medal/medal.png'},
     {'name': 'task/trial-sequences/mini/train_mini.xlsx', 'path': 'task/trial-sequences/mini/train_mini.xlsx'},
