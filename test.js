@@ -677,7 +677,7 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 0;
+  mode = 1;
   trial_length = 1.5;
   if ((mode === 0)) {
       train_path = "mini/train_mini.xlsx";
@@ -3672,7 +3672,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha', best_alpha);
-    passed_screening = (best_alpha >= 0.3 && best_alpha <= 1.5);
+    passed_screening = (best_alpha >= 0 && best_alpha <= 1.5);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
     screeningMaxDuration = 0.5
