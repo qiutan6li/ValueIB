@@ -1055,7 +1055,7 @@ async function experimentInit() {
     text: 'Press the left or right arrow key to make a prediction.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.35)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0 
@@ -1190,7 +1190,7 @@ async function experimentInit() {
     text: 'Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.35)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0 
@@ -1295,7 +1295,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.6, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1307,7 +1307,7 @@ async function experimentInit() {
     text: 'Press space to continue.\n',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.35)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1430,7 +1430,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.7, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1442,7 +1442,7 @@ async function experimentInit() {
     text: 'As this example illustrates, the best way to make your prediction is to compare the strength of the cards for one horse against the strength of the cards for the other horse. Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, (- 0.35)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
