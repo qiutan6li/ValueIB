@@ -2366,7 +2366,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined,
-    pos: [0, (- 0.15)], draggable: false, height: 0.04, wrapWidth: 0.9, ori: 0.0,
+    pos: [0, (- 0.25)], draggable: false, height: 0.04, wrapWidth: 1.6, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0
@@ -3566,28 +3566,108 @@ function screeningRoutineBegin(snapshot) {
     screeningMaxDurationReached = false;
     // update component parameters for each repeat
     // Run 'Begin Routine' code from code_11
-    let best_alpha = 0;
-    let best_ll = -999999;
-    
-    for (let a_int = 1; a_int <= 300; a_int++) {
-        let alpha = a_int / 100.0;
+    // UMm port (Sangil Lee) - joint MLE over log_scale and log_alpha
+    // type='E': U = Prob * Amt^alpha, P(certain) = sigmoid(scale * (U_certain - U_gamble))
+
+    // 1. Compute indifference alphas (log-transformed)
+    let indiffb = [];
+    for (let i = 0; i < risk_certain.length; i++) {
+        if (risk_gamble[i] > risk_certain[i] && risk_certain[i] > 0) {
+            let alpha_indiff = Math.log(2) / Math.log(risk_gamble[i] / risk_certain[i]);
+            if (alpha_indiff > 0) indiffb.push(Math.log(alpha_indiff));
+        }
+    }
+    indiffb.sort((a, b) => a - b);
+
+    // percentile helper
+    function pct(arr, p) {
+        let idx = (p / 100) * (arr.length - 1);
+        let lo = Math.floor(idx), hi = Math.ceil(idx);
+        return arr[lo] + (arr[hi] - arr[lo]) * (idx - lo);
+    }
+
+    // 2. Negative log-likelihood
+    function negLL(log_scale, log_alpha) {
+        let scale = Math.exp(log_scale);
+        let alpha = Math.exp(log_alpha);
         let ll = 0;
         for (let i = 0; i < risk_choices.length; i++) {
-            let v_certain = Math.pow(risk_certain[i], alpha);
-            let v_gamble = 0.5 * Math.pow(risk_gamble[i], alpha);
-            let diff = v_certain - v_gamble;
-            diff = Math.max(-500, Math.min(500, diff));
-            let p_certain = 1.0 / (1.0 + Math.exp(-0.05 * diff));
-            p_certain = Math.max(0.001, Math.min(0.999, p_certain));
-            if (risk_choices[i] === 1) {
-                ll += Math.log(p_certain);
+            let u_c = Math.pow(risk_certain[i], alpha);
+            let u_g = 0.5 * Math.pow(risk_gamble[i], alpha);
+            let dv = Math.max(-500, Math.min(500, scale * (u_c - u_g)));
+            let p_c = Math.max(1e-9, Math.min(1 - 1e-9, 1.0 / (1.0 + Math.exp(-dv))));
+            ll += (risk_choices[i] === 1) ? Math.log(p_c) : Math.log(1 - p_c);
+        }
+        return -ll;
+    }
+
+    // 3. Nelder-Mead optimizer (2D)
+    function nelderMead(f, x0, maxIter=500, tol=1e-6) {
+        let n = x0.length;
+        let step = 0.5;
+        let simplex = [x0.slice()];
+        for (let i = 0; i < n; i++) {
+            let p = x0.slice();
+            p[i] += step;
+            simplex.push(p);
+        }
+        let fval = simplex.map(p => f(p[0], p[1]));
+
+        for (let iter = 0; iter < maxIter; iter++) {
+            // sort
+            let idx = fval.map((v,i) => [v,i]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+            simplex = idx.map(i => simplex[i]);
+            fval = idx.map(i => fval[i]);
+
+            if (Math.abs(fval[n] - fval[0]) < tol) break;
+
+            // centroid of all but worst
+            let cent = new Array(n).fill(0);
+            for (let i = 0; i < n; i++)
+                for (let j = 0; j < n; j++)
+                    cent[j] += simplex[i][j] / n;
+
+            // reflect
+            let xr = cent.map((c,j) => 2*c - simplex[n][j]);
+            let fr = f(xr[0], xr[1]);
+            if (fr < fval[0]) {
+                // expand
+                let xe = cent.map((c,j) => 3*c - 2*simplex[n][j]);
+                let fe = f(xe[0], xe[1]);
+                if (fe < fr) { simplex[n] = xe; fval[n] = fe; }
+                else         { simplex[n] = xr; fval[n] = fr; }
+            } else if (fr < fval[n-1]) {
+                simplex[n] = xr; fval[n] = fr;
             } else {
-                ll += Math.log(1.0 - p_certain);
+                // contract
+                let xc = cent.map((c,j) => 0.5*(c + simplex[n][j]));
+                let fc = f(xc[0], xc[1]);
+                if (fc < fval[n]) { simplex[n] = xc; fval[n] = fc; }
+                else {
+                    // shrink
+                    for (let i = 1; i <= n; i++) {
+                        simplex[i] = simplex[i].map((v,j) => 0.5*(simplex[0][j]+v));
+                        fval[i] = f(simplex[i][0], simplex[i][1]);
+                    }
+                }
             }
         }
-        if (ll > best_ll) {
-            best_ll = ll;
-            best_alpha = alpha;
+        return { x: simplex[0], fun: fval[0] };
+    }
+
+    // 4. 10 starting points: 2 scale starts x 5 alpha percentiles
+    let scale_starts = [-1, 1];
+    let alpha_pcts = [10, 30, 50, 70, 90].map(p => pct(indiffb, p));
+    let best_alpha = 1.0;
+    let best_nll = Infinity;
+
+    for (let s0 of scale_starts) {
+        for (let a0 of alpha_pcts) {
+            let res = nelderMead(negLL, [s0, a0]);
+            if (res.fun < best_nll) {
+                best_nll = res.fun;
+                best_alpha = Math.exp(res.x[1]);
+            }
         }
     }
     
