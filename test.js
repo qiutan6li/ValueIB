@@ -950,7 +950,7 @@ async function experimentInit() {
     text: 'On each trial you will see 5 cards shown, and you will predict which horse will win the race by pressing the left or right arrow key. ',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.3], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
