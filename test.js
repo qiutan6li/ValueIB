@@ -217,7 +217,7 @@ psychoJS.start({
     {'surveyLibrary': true},
     // resources:
     {'name': 'risk_conditions.xlsx', 'path': 'risk_conditions.xlsx'},
-    {'name': 'task/risktaskinstruction.png', 'path': 'task/risktaskinstruction.png'},
+    {'name': 'risk_conditions_mini.xlsx', 'path': 'risk_conditions_mini.xlsx'},
     {'name': 'task/trial-sequences/actual/pretesting_10.xlsx', 'path': 'task/trial-sequences/actual/pretesting_10.xlsx'},
     {'surveyId': '70dc08f8-7964-4309-b625-b35b5dd874c5'},
     {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
@@ -281,7 +281,10 @@ async function updateInfo() {
 
 
 var risk_attitude_task_instructionClock;
-var img_risk_instruction;
+var text_risk_1;
+var text_risk_2;
+var key_resp_risk_2;
+var _key_resp_risk_2_allKeys = [];
 var key_resp_4;
 var risk_taskClock;
 var key_resp_17;
@@ -302,6 +305,7 @@ var trial_length;
 var train_path;
 var test_path;
 var pre_test_path;
+var risk_path;
 var pre_test_num;
 var test_num;
 var num_total;
@@ -685,16 +689,18 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 1;
+  mode = 0;
   trial_length = 1.5;
   if ((mode === 0)) {
       train_path = "mini/train_mini.xlsx";
       test_path = "mini/600_test_mini.xlsx";
+      risk_path = "risk_conditions_mini.xlsx";
       test_num = 10;
       num_total = 20;
   } else {
       train_path = "actual/train_original.xlsx";
       test_path = "actual/600_test_original.xlsx";
+      risk_path = "risk_conditions.xlsx";
       test_num = 600;
       num_total = 700;
   }
@@ -2853,33 +2859,26 @@ var risk_attitude_task_instructionMaxDurationReached;
 var _key_resp_4_allKeys;
 var risk_attitude_task_instructionMaxDuration;
 var risk_attitude_task_instructionComponents;
+var _risk_screen = 1; // track which screen we're on (1 or 2)
 function risk_attitude_task_instructionRoutineBegin(snapshot) {
   return async function () {
-    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
-    
-    //--- Prepare to start Routine 'risk_attitude_task_instruction' ---
-    t = 0;
-    frameN = -1;
-    continueRoutine = true; // until we're told otherwise
-    // keep track of whether this Routine was forcibly ended
-    routineForceEnded = false;
+    TrialHandler.fromSnapshot(snapshot);
+    t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
     risk_attitude_task_instructionClock.reset();
     routineTimer.reset();
     risk_attitude_task_instructionMaxDurationReached = false;
-    // update component parameters for each repeat
-    key_resp_4.keys = undefined;
-    key_resp_4.rt = undefined;
-    _key_resp_4_allKeys = [];
+    _risk_screen = 1;
+    key_resp_4.keys = undefined; key_resp_4.rt = undefined; _key_resp_4_allKeys = [];
+    key_resp_risk_2.keys = undefined; key_resp_risk_2.rt = undefined; _key_resp_risk_2_allKeys = [];
     psychoJS.experiment.addData('risk_attitude_task_instruction.started', globalClock.getTime());
-    risk_attitude_task_instructionMaxDuration = null
-    // keep track of which components have finished
+    risk_attitude_task_instructionMaxDuration = null;
     risk_attitude_task_instructionComponents = [];
-    risk_attitude_task_instructionComponents.push(img_risk_instruction);
+    risk_attitude_task_instructionComponents.push(text_risk_1);
+    risk_attitude_task_instructionComponents.push(text_risk_2);
     risk_attitude_task_instructionComponents.push(key_resp_4);
-    
+    risk_attitude_task_instructionComponents.push(key_resp_risk_2);
     for (const thisComponent of risk_attitude_task_instructionComponents)
-      if ('status' in thisComponent)
-        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+      if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
     return Scheduler.Event.NEXT;
   }
 }
@@ -2887,79 +2886,68 @@ function risk_attitude_task_instructionRoutineBegin(snapshot) {
 
 function risk_attitude_task_instructionRoutineEachFrame() {
   return async function () {
-    //--- Loop for each frame of Routine 'risk_attitude_task_instruction' ---
-    // get current time
     t = risk_attitude_task_instructionClock.getTime();
-    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
-    // update/draw components on each frame
-    
-    // *img_risk_instruction* updates
-    if (t >= 0.0 && img_risk_instruction.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      img_risk_instruction.tStart = t;  // (not accounting for frame time here)
-      img_risk_instruction.frameNStart = frameN;  // exact frame index
-      
-      img_risk_instruction.setAutoDraw(true);
-    }
-    
-    
-    // if text_2 is active this frame...
-    if (img_risk_instruction.status === PsychoJS.Status.STARTED) {
-    }
-    
-    
-    // *key_resp_4* updates
-    if (t >= 0.0 && key_resp_4.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      key_resp_4.tStart = t;  // (not accounting for frame time here)
-      key_resp_4.frameNStart = frameN;  // exact frame index
-      
-      // keyboard checking is just starting
-      psychoJS.window.callOnFlip(function() { key_resp_4.clock.reset(); });  // t=0 on next screen flip
-      psychoJS.window.callOnFlip(function() { key_resp_4.start(); }); // start on screen flip
-      psychoJS.window.callOnFlip(function() { key_resp_4.clearEvents(); });
-    }
-    
-    // if key_resp_4 is active this frame...
-    if (key_resp_4.status === PsychoJS.Status.STARTED) {
-      let theseKeys = key_resp_4.getKeys({
-        keyList: typeof 'space' === 'string' ? ['space'] : 'space', 
-        waitRelease: false
-      });
-      _key_resp_4_allKeys = _key_resp_4_allKeys.concat(theseKeys);
-      if (_key_resp_4_allKeys.length > 0) {
-        key_resp_4.keys = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].name;  // just the last key pressed
-        key_resp_4.rt = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].rt;
-        key_resp_4.duration = _key_resp_4_allKeys[_key_resp_4_allKeys.length - 1].duration;
-        // a response ends the routine
-        continueRoutine = false;
+    frameN = frameN + 1;
+
+    // Screen 1: text_risk_1 + key_resp_4
+    if (_risk_screen === 1) {
+      if (t >= 0.0 && text_risk_1.status === PsychoJS.Status.NOT_STARTED) {
+        text_risk_1.tStart = t; text_risk_1.frameNStart = frameN;
+        text_risk_1.setAutoDraw(true);
+      }
+      if (t >= 0.0 && key_resp_4.status === PsychoJS.Status.NOT_STARTED) {
+        key_resp_4.tStart = t; key_resp_4.frameNStart = frameN;
+        psychoJS.window.callOnFlip(function() { key_resp_4.clock.reset(); });
+        psychoJS.window.callOnFlip(function() { key_resp_4.start(); });
+        psychoJS.window.callOnFlip(function() { key_resp_4.clearEvents(); });
+      }
+      if (key_resp_4.status === PsychoJS.Status.STARTED) {
+        let theseKeys = key_resp_4.getKeys({keyList: ['space'], waitRelease: false});
+        _key_resp_4_allKeys = _key_resp_4_allKeys.concat(theseKeys);
+        if (_key_resp_4_allKeys.length > 0) {
+          // Move to screen 2
+          text_risk_1.setAutoDraw(false);
+          key_resp_4.stop();
+          _risk_screen = 2;
+          _key_resp_4_allKeys = [];
+          risk_attitude_task_instructionClock.reset();
+          t = 0; frameN = -1;
+        }
       }
     }
-    
-    // check for quit (typically the Esc key)
+
+    // Screen 2: text_risk_2 + key_resp_risk_2
+    if (_risk_screen === 2) {
+      if (t >= 0.0 && text_risk_2.status === PsychoJS.Status.NOT_STARTED) {
+        text_risk_2.tStart = t; text_risk_2.frameNStart = frameN;
+        text_risk_2.setAutoDraw(true);
+      }
+      if (t >= 0.0 && key_resp_risk_2.status === PsychoJS.Status.NOT_STARTED) {
+        key_resp_risk_2.tStart = t; key_resp_risk_2.frameNStart = frameN;
+        psychoJS.window.callOnFlip(function() { key_resp_risk_2.clock.reset(); });
+        psychoJS.window.callOnFlip(function() { key_resp_risk_2.start(); });
+        psychoJS.window.callOnFlip(function() { key_resp_risk_2.clearEvents(); });
+      }
+      if (key_resp_risk_2.status === PsychoJS.Status.STARTED) {
+        let theseKeys = key_resp_risk_2.getKeys({keyList: ['space'], waitRelease: false});
+        _key_resp_risk_2_allKeys = _key_resp_risk_2_allKeys.concat(theseKeys);
+        if (_key_resp_risk_2_allKeys.length > 0) {
+          continueRoutine = false;
+        }
+      }
+    }
+
     if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
       return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
     }
-    
-    // check if the Routine should terminate
-    if (!continueRoutine) {  // a component has requested a forced-end of Routine
-      routineForceEnded = true;
-      return Scheduler.Event.NEXT;
-    }
-    
-    continueRoutine = false;  // reverts to True if at least one component still running
+    if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
+    continueRoutine = false;
     for (const thisComponent of risk_attitude_task_instructionComponents)
       if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
-        continueRoutine = true;
-        break;
+        continueRoutine = true; break;
       }
-    
-    // refresh the screen if continuing
-    if (continueRoutine) {
-      return Scheduler.Event.FLIP_REPEAT;
-    } else {
-      return Scheduler.Event.NEXT;
-    }
+    if (continueRoutine) return Scheduler.Event.FLIP_REPEAT;
+    else return Scheduler.Event.NEXT;
   };
 }
 
@@ -2985,6 +2973,7 @@ function risk_attitude_task_instructionRoutineEnd(snapshot) {
         }
     
     key_resp_4.stop();
+    key_resp_risk_2.stop();
     // the Routine "risk_attitude_task_instruction" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
     
@@ -3007,7 +2996,7 @@ function risk_trialsLoopBegin(risk_trialsLoopScheduler, snapshot) {
       psychoJS: psychoJS,
       nReps: 1, method: TrialHandler.Method.RANDOM,
       extraInfo: expInfo, originPath: undefined,
-      trialList: 'risk_conditions.xlsx',
+      trialList: risk_path,
       seed: undefined, name: 'risk_trials'
     });
     psychoJS.experiment.addLoop(risk_trials); // add the loop to the experiment
