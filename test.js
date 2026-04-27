@@ -1184,7 +1184,7 @@ async function experimentInit() {
     text: 'After you made your choice, you will see a triangle appear under the horse that you predicted would win the race.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -8.0 
@@ -1438,7 +1438,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.35], draggable: false, height: 0.04,  wrapWidth: 1.7, ori: 0.0,
+    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.7, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
