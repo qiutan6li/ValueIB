@@ -4460,7 +4460,7 @@ function Intro_dist1RoutineBegin(snapshot) {
     key_resp_intro_6.keys = undefined;
     key_resp_intro_6.rt = undefined;
     _key_resp_intro_6_allKeys = [];
-    text_intro_14.setText((((((((((("The " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press the space key to continue."));
+    text_intro_14.setText((((((((((("The " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press space to continue."));
     horse_right_16.setOpacity(opac_right);
     horse_right_16.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + ".png"));
     shape3_img_intro_new.setPos([x_loc_shape_3, (- 0.3)]);
@@ -4690,7 +4690,7 @@ function Intro_dist2RoutineBegin(snapshot) {
     key_resp_intro_7.keys = undefined;
     key_resp_intro_7.rt = undefined;
     _key_resp_intro_7_allKeys = [];
-    text_intro_15.setText((((((((((("The " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press the space key to continue."));
+    text_intro_15.setText((((((((((("The " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press space to continue."));
     horse_left_16.setOpacity(opac_left);
     horse_left_16.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + ".png"));
     shape1_img_intro_new.setPos([x_loc_shape_1, (- 0.3)]);
@@ -6153,7 +6153,7 @@ function reminder_1RoutineBegin(snapshot) {
     key_resp_intro_8.keys = undefined;
     key_resp_intro_8.rt = undefined;
     _key_resp_intro_8_allKeys = [];
-    text_intro_18.setText((((((((((("As a reminder, the " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press the space key to continue."));
+    text_intro_18.setText((((((((((("As a reminder, the " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press space to continue."));
     horse_right_18.setOpacity(opac_right);
     horse_right_18.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + ".png"));
     shape_3_img_intro_3_new.setPos([x_loc_shape_3, (- 0.3)]);
@@ -6383,7 +6383,7 @@ function reminder_2RoutineBegin(snapshot) {
     key_resp_intro_9.keys = undefined;
     key_resp_intro_9.rt = undefined;
     _key_resp_intro_9_allKeys = [];
-    text_intro_19.setText((((((((((("As a reminder, the " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press the space key to continue."));
+    text_intro_19.setText((((((((((("As a reminder, the " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press space to continue."));
     horse_left_19.setOpacity(opac_left);
     horse_left_19.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + ".png"));
     shape1_img_intro_3_new.setPos([x_loc_shape_1, (- 0.3)]);
