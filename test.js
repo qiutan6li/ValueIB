@@ -536,7 +536,7 @@ async function experimentInit() {
   text_2 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_2',
-    text: 'You will complete a task that involves making 60 decisions about money.\n\nEach question will ask you to decide which of two options you would prefer to receive. One option will be an amount of money that you would definitely receive, and the other will be an amount of money that you would have a 50% chance to receive.\n\nFor example, you might be asked:\n\nI would rather have:\n\n$21 for sure                                                  $29 with a 50% chance     \n \nPress the left or right arrow key to select the option you prefer. The amounts will be different for each question, and the 50/50 gamble and certain amount may switch sides, so look at each option carefully.\n \nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nAlthough you will not actually be receiving any of these amounts, please look at each option carefully and choose as if one of the choices would be randomly selected and paid out.\nPress SPACE BAR to continue',
+    text: 'You will complete a task that involves making 60 decisions about money.\n\nEach question will ask you to decide which of two options you would prefer to receive. One option will be an amount of money that you would definitely receive, and the other will be an amount of money that you would have a 50% chance to receive.\n\nFor example, you might be asked:\n\nI would rather have:\n\n$21 for sure                                                  $29 with a 50% chance     \n \nPress the left or right arrow key to select the option you prefer. The amounts will be different for each question, and the 50/50 gamble and certain amount may switch sides, so look at each option carefully.\n \nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nAlthough you will not actually be receiving any of these amounts, please look at each option carefully and choose as if one of the choices would be randomly selected and paid out.\nPress space to continue',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
@@ -672,7 +672,7 @@ async function experimentInit() {
   text_intro = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_intro',
-    text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPress space key to continue.',
+    text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPress space to continue.',
     font: 'Open Sans',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
@@ -1311,7 +1311,7 @@ async function experimentInit() {
   text_intro_24 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_intro_24',
-    text: 'Press space to continue.\n',
+    text: 'Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
     pos: [0, (- 0.4)], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
