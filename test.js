@@ -588,7 +588,7 @@ async function experimentInit() {
     text: 'I would rather have:',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0.25], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.25], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
     depth: -2.0 
@@ -706,7 +706,7 @@ async function experimentInit() {
     text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPress space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -747,7 +747,7 @@ async function experimentInit() {
     text: 'You have 4 tarot cards that will help you predict the outcome of the race. Press space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -869,7 +869,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -937,7 +937,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1335,7 +1335,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.6, ori: 0.0,
+    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1470,7 +1470,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.7, ori: 0.0,
+    pos: [0, 0.37], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -7.0 
@@ -1513,7 +1513,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1581,7 +1581,7 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0.15], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1634,7 +1634,7 @@ async function experimentInit() {
     text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: 1.5, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -4460,7 +4460,7 @@ function Intro_dist1RoutineBegin(snapshot) {
     key_resp_intro_6.keys = undefined;
     key_resp_intro_6.rt = undefined;
     _key_resp_intro_6_allKeys = [];
-    text_intro_14.setText((((((((((("The " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press space to continue."));
+    text_intro_14.setText((((((((((("The " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press the space key to continue."));
     horse_right_16.setOpacity(opac_right);
     horse_right_16.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + ".png"));
     shape3_img_intro_new.setPos([x_loc_shape_3, (- 0.3)]);
@@ -4690,7 +4690,7 @@ function Intro_dist2RoutineBegin(snapshot) {
     key_resp_intro_7.keys = undefined;
     key_resp_intro_7.rt = undefined;
     _key_resp_intro_7_allKeys = [];
-    text_intro_15.setText((((((((((("The " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press space to continue."));
+    text_intro_15.setText((((((((((("The " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press the space key to continue."));
     horse_left_16.setOpacity(opac_left);
     horse_left_16.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + ".png"));
     shape1_img_intro_new.setPos([x_loc_shape_1, (- 0.3)]);
@@ -6153,7 +6153,7 @@ function reminder_1RoutineBegin(snapshot) {
     key_resp_intro_8.keys = undefined;
     key_resp_intro_8.rt = undefined;
     _key_resp_intro_8_allKeys = [];
-    text_intro_18.setText((((((((((("As a reminder, the " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press space to continue."));
+    text_intro_18.setText((((((((((("As a reminder, the " + shape_4) + " card is a strong indicator that the ") + color_dict[1]) + " horse is going to win. The ") + shape_3) + " card is also an indicator that the ") + color_dict[1]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_4) + " card. Press the space key to continue."));
     horse_right_18.setOpacity(opac_right);
     horse_right_18.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + ".png"));
     shape_3_img_intro_3_new.setPos([x_loc_shape_3, (- 0.3)]);
@@ -6383,7 +6383,7 @@ function reminder_2RoutineBegin(snapshot) {
     key_resp_intro_9.keys = undefined;
     key_resp_intro_9.rt = undefined;
     _key_resp_intro_9_allKeys = [];
-    text_intro_19.setText((((((((((("As a reminder, the " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press space to continue."));
+    text_intro_19.setText((((((((((("As a reminder, the " + shape_1) + " card is a strong indicator that the ") + color_dict[2]) + " horse is going to win. The ") + shape_2) + " card is also an indicator that the ") + color_dict[2]) + " horse is going to win, but is not as strong of an indicator as the ") + shape_1) + " card. Press the space key to continue."));
     horse_left_19.setOpacity(opac_left);
     horse_left_19.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + ".png"));
     shape1_img_intro_3_new.setPos([x_loc_shape_1, (- 0.3)]);
