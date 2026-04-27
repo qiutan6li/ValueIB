@@ -180,6 +180,9 @@ flowScheduler.add(transition_msg1RoutineBegin());
 flowScheduler.add(transition_msg1RoutineEachFrame());
 flowScheduler.add(transition_msg1RoutineEnd());
 const pretesting_trialsLoopScheduler = new Scheduler(psychoJS);
+flowScheduler.add(transition_msg1bRoutineBegin());
+flowScheduler.add(transition_msg1bRoutineEachFrame());
+flowScheduler.add(transition_msg1bRoutineEnd());
 flowScheduler.add(pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler));
 flowScheduler.add(pretesting_trialsLoopScheduler);
 flowScheduler.add(pretesting_trialsLoopEnd);
@@ -486,6 +489,10 @@ var key_resp_19;
 var textintro1_2;
 var text_pretest_bonus;
 var transition_msgClock;
+var transition_msg1bClock;
+var text_transition1b;
+var key_resp_transition1b;
+var _key_resp_transition1b_allKeys = [];
 var text_transition;
 var key_resp_18;
 var testing_trialClock;
@@ -665,7 +672,7 @@ async function experimentInit() {
   text_intro = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_intro',
-    text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPlease look at each option and choose carefully as one of the choices would be randomly selected and paid out.\n\nPress space key to continue.',
+    text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPress space key to continue.',
     font: 'Open Sans',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
@@ -1988,7 +1995,7 @@ async function experimentInit() {
   text_tra = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_tra',
-    text: 'You will now continue training. This time, your choices will be associated with payoffs. \n\nIf you select the green horse, you will receive $5 regardless of whether you are correct. \nIf you select the purple horse, you will receive $10 if correct, or $0 if incorrect. \n\nThis is the final training round. There will be 10 trials. Feedback will still be shown after each choice.\n\nIn the real task, one of the trials will be randomly picked, and your choice on that trial determines the bonus you will be paid. But right now in these final training trials, your choices do not affect your bonus.\n\nPress space to continue.',
+    text: 'In the real experiment, you will bet on the outcome of 600 horse races. We will randomly select one of these races and give you a bonus payment based on the outcome of that bet.\n\nIf you bet on the green horse in this randomly selected race, you are guaranteed to receive $5 regardless of which horse actually won.\n\nIf you bet on the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won instead.\n\nIn other words, choosing the green horse is a safe bet to win $5 while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you bet on the purple horse.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
@@ -2366,18 +2373,33 @@ async function experimentInit() {
     text: '',
     font: 'Open Sans',
     units: undefined,
-    pos: [0, (- 0.25)], draggable: false, height: 0.04, wrapWidth: 1.6, ori: 0.0,
+    pos: [0, (- 0.08)], draggable: false, height: 0.04, wrapWidth: 1.6, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -10.0
   });
+
+  // Initialize components for Routine "transition_msg1b"
+  transition_msg1bClock = new util.Clock();
+  text_transition1b = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_transition1b',
+    text: 'You will now complete 10 practice trials so you can practice making bets with this payout structure in mind. After each bet you make, we will tell you what your bonus would have been had that trial been the one randomly selected in the real experiment.\n\nPress space to begin.',
+    font: 'Open Sans',
+    units: undefined,
+    pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.5, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color([1, 1, 1]),  opacity: undefined,
+    depth: 0.0
+  });
+  key_resp_transition1b = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
 
   // Initialize components for Routine "transition_msg"
   transition_msgClock = new util.Clock();
   text_transition = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_transition',
-    text: 'Training completed! \n\nWe are now moving to the testing phase. There will be no feedback after each trial.\n\nFrom now on, your choices matter. One of these trials will be randomly selected, and your choice on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 2 more seconds to respond. If you do not respond in time, the trial will be marked as Elapsed. Press space to continue to the next trial. Elapsed trials will be repeated at the end.\n\nPlease look at each option carefully and choose as if every trial could be the one that counts.\n\nPress space to continue.',
+    text: 'Training completed! \n\nWe are now moving to the real experiment. There will be no feedback after each trial.\n\nFrom now on, your bets matter. One of these trials will be randomly selected, and your bet on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 2 seconds to make your wager. If you do not respond in time, the trial will be marked as Elapsed. Elapsed trials will be repeated at the end.\n\nYou will now begin the real experiment.\n\nPress space to begin.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
@@ -3107,6 +3129,63 @@ function trialsLoopEndIteration(scheduler, snapshot) {
 
 
 var pretesting_trials;
+var transition_msg1bMaxDurationReached;
+var transition_msg1bMaxDuration;
+var transition_msg1bComponents = [];
+function transition_msg1bRoutineBegin(snapshot) {
+    return async function () {
+      TrialHandler.fromSnapshot(snapshot);
+      t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
+      transition_msg1bClock.reset(routineTimer.getTime());
+      transition_msg1bMaxDurationReached = false;
+      key_resp_transition1b.keys = undefined; key_resp_transition1b.rt = undefined;
+      _key_resp_transition1b_allKeys = [];
+      transition_msg1bMaxDuration = null;
+      transition_msg1bComponents = [];
+      transition_msg1bComponents.push(text_transition1b);
+      transition_msg1bComponents.push(key_resp_transition1b);
+      for (const thisComponent of transition_msg1bComponents)
+        if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
+      return Scheduler.Event.NEXT;
+    };
+}
+function transition_msg1bRoutineEachFrame() {
+    return async function () {
+      t = transition_msg1bClock.getTime(); frameN = frameN + 1;
+      if (t >= 0.0 && text_transition1b.status === PsychoJS.Status.NOT_STARTED) {
+        text_transition1b.tStart = t; text_transition1b.frameNStart = frameN;
+        text_transition1b.setAutoDraw(true);
+      }
+      if (t >= 0.0 && key_resp_transition1b.status === PsychoJS.Status.NOT_STARTED) {
+        key_resp_transition1b.tStart = t; key_resp_transition1b.frameNStart = frameN;
+        key_resp_transition1b.clock.reset(); key_resp_transition1b.start();
+      }
+      if (key_resp_transition1b.status === PsychoJS.Status.STARTED) {
+        let theseKeys = key_resp_transition1b.getKeys({keyList: ['space'], waitRelease: false});
+        _key_resp_transition1b_allKeys = _key_resp_transition1b_allKeys.concat(theseKeys);
+        if (_key_resp_transition1b_allKeys.length > 0) continueRoutine = false;
+      }
+      if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
+        return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
+      }
+      if (!continueRoutine) return Scheduler.Event.NEXT;
+      continueRoutine = false;
+      for (const thisComponent of transition_msg1bComponents)
+        if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
+          continueRoutine = true; break;
+        }
+      if (continueRoutine) return Scheduler.Event.FLIP_REPEAT;
+      else return Scheduler.Event.NEXT;
+    };
+}
+function transition_msg1bRoutineEnd(snapshot) {
+    return async function () {
+      for (const thisComponent of transition_msg1bComponents)
+        if (typeof thisComponent.setAutoDraw === 'function') thisComponent.setAutoDraw(false);
+      key_resp_transition1b.stop();
+      return Scheduler.Event.NEXT;
+    };
+}
 function pretesting_trialsLoopBegin(pretesting_trialsLoopScheduler, snapshot) {
   return async function() {
     TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
@@ -8490,7 +8569,7 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         } else {
             pretest_bonus = 0;
         }
-        pretest_bonus_msg = 'If this trial were selected, you would have received $' + pretest_bonus.toString() + '.';
+        pretest_bonus_msg = 'If this trial were selected,\nyou would have received $' + pretest_bonus.toString() + '.';
         psychoJS.experiment.addData('pretest_hypothetical_bonus', pretest_bonus);
         psychoJS.experiment.addData('pretest_chosen_color', chosen_color);
     } else {
@@ -8513,7 +8592,7 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         } else {
             pretest_bonus = 0;
         }
-        pretest_bonus_msg = 'If this trial were selected, you would have received $' + pretest_bonus.toString() + '.';
+        pretest_bonus_msg = 'If this trial were selected,\nyou would have received $' + pretest_bonus.toString() + '.';
         psychoJS.experiment.addData('pretest_hypothetical_bonus', pretest_bonus);
         psychoJS.experiment.addData('pretest_chosen_color', chosen_color);
     } else {
