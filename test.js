@@ -217,6 +217,7 @@ psychoJS.start({
     {'surveyLibrary': true},
     // resources:
     {'name': 'risk_conditions.xlsx', 'path': 'risk_conditions.xlsx'},
+    {'name': 'task/risktaskinstruction.png', 'path': 'task/risktaskinstruction.png'},
     {'name': 'task/trial-sequences/actual/pretesting_10.xlsx', 'path': 'task/trial-sequences/actual/pretesting_10.xlsx'},
     {'surveyId': '70dc08f8-7964-4309-b625-b35b5dd874c5'},
     {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
@@ -280,7 +281,7 @@ async function updateInfo() {
 
 
 var risk_attitude_task_instructionClock;
-var text_2;
+var img_risk_instruction;
 var key_resp_4;
 var risk_taskClock;
 var key_resp_17;
@@ -533,16 +534,16 @@ var routineTimer;
 async function experimentInit() {
   // Initialize components for Routine "risk_attitude_task_instruction"
   risk_attitude_task_instructionClock = new util.Clock();
-  text_2 = new visual.TextStim({
+  img_risk_instruction = new visual.ImageStim({
     win: psychoJS.window,
-    name: 'text_2',
-    text: 'You will complete a task that involves making 60 decisions about money.\n\nEach question will ask you to decide which of two options you would prefer to receive. One option will be an amount of money that you would definitely receive, and the other will be an amount of money that you would have a 50% chance to receive.\n\nFor example, you might be asked:\n\nI would rather have:\n\n$21 for sure                                                           $29 with a 50% chance     \n \nPress the left or right arrow key to select the option you prefer. The amounts will be different for each question, and the 50/50 gamble and certain amount may switch sides, so look at each option carefully.\n \nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n \nAlthough you will not actually be receiving any of these amounts, please look at each option carefully and choose as if one of the choices would be randomly selected and paid out.\n \nPress space to continue\n',
-    font: 'Arial',
-    units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
-    languageStyle: 'LTR',
-    color: new util.Color('white'),  opacity: undefined,
-    depth: 0.0 
+    name: 'img_risk_instruction',
+    image: 'task/risktaskinstruction.png', mask: undefined,
+    anchor: 'center',
+    ori: 0.0, pos: [0, 0], draggable: false,
+    size: [1.6, 0.9],
+    color: new util.Color([1, 1, 1]), opacity: undefined,
+    flipHoriz: false, flipVert: false,
+    texRes: 128.0, interpolate: true, depth: 0.0
   });
   
   key_resp_4 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
@@ -2873,7 +2874,7 @@ function risk_attitude_task_instructionRoutineBegin(snapshot) {
     risk_attitude_task_instructionMaxDuration = null
     // keep track of which components have finished
     risk_attitude_task_instructionComponents = [];
-    risk_attitude_task_instructionComponents.push(text_2);
+    risk_attitude_task_instructionComponents.push(img_risk_instruction);
     risk_attitude_task_instructionComponents.push(key_resp_4);
     
     for (const thisComponent of risk_attitude_task_instructionComponents)
@@ -2892,18 +2893,18 @@ function risk_attitude_task_instructionRoutineEachFrame() {
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
     
-    // *text_2* updates
-    if (t >= 0.0 && text_2.status === PsychoJS.Status.NOT_STARTED) {
+    // *img_risk_instruction* updates
+    if (t >= 0.0 && img_risk_instruction.status === PsychoJS.Status.NOT_STARTED) {
       // keep track of start time/frame for later
-      text_2.tStart = t;  // (not accounting for frame time here)
-      text_2.frameNStart = frameN;  // exact frame index
+      img_risk_instruction.tStart = t;  // (not accounting for frame time here)
+      img_risk_instruction.frameNStart = frameN;  // exact frame index
       
-      text_2.setAutoDraw(true);
+      img_risk_instruction.setAutoDraw(true);
     }
     
     
     // if text_2 is active this frame...
-    if (text_2.status === PsychoJS.Status.STARTED) {
+    if (img_risk_instruction.status === PsychoJS.Status.STARTED) {
     }
     
     
