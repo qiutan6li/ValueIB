@@ -538,19 +538,30 @@ var routineTimer;
 async function experimentInit() {
   // Initialize components for Routine "risk_attitude_task_instruction"
   risk_attitude_task_instructionClock = new util.Clock();
-  img_risk_instruction = new visual.ImageStim({
+  text_risk_1 = new visual.TextStim({
     win: psychoJS.window,
-    name: 'img_risk_instruction',
-    image: 'task/risktaskinstruction.png', mask: undefined,
-    anchor: 'center',
-    ori: 0.0, pos: [0, 0], draggable: false,
-    size: [1.3, 0.8],
-    color: new util.Color([1, 1, 1]), opacity: undefined,
-    flipHoriz: false, flipVert: false,
-    texRes: 128.0, interpolate: true, depth: 0.0
+    name: 'text_risk_1',
+    text: 'You will complete a task that involves making 60 decisions about money.\n\nEach question will ask you to decide which of two options you would prefer to receive. One option will be an amount of money that you would definitely receive, and the other will be an amount of money that you would have a 50% chance to receive.\n\nPress space to continue.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: 0.0
   });
-  
+  text_risk_2 = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_risk_2',
+    text: 'For example, you might be asked:\n\nI would rather have:\n\n$21 for sure                                               $29 with a 50% chance\n\nPress the left or right arrow key to select the option you prefer. The amounts will be different for each question, and the 50/50 gamble and certain amount may switch sides, so look at each option carefully.\n\nThere are no right or wrong answers in this experiment. You only need to respond according to which options you would prefer.\n\nAlthough you will not actually be receiving any of these amounts, please look at each option carefully and choose as if one of the choices would be randomly selected and paid out.\n\nPress space to continue.',
+    font: 'Arial',
+    units: undefined,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color('white'),  opacity: undefined,
+    depth: -1.0
+  });
   key_resp_4 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+  key_resp_risk_2 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Initialize components for Routine "risk_task"
   risk_taskClock = new util.Clock();
