@@ -9528,7 +9528,7 @@ function testing_trial_responseRoutineBegin(snapshot) {
       // keep track of whether this Routine was forcibly ended
       routineForceEnded = false;
       testing_trial_responseClock.reset(routineTimer.getTime());
-      routineTimer.add(0.100000);
+      routineTimer.add(0.000000);
       testing_trial_responseMaxDurationReached = false;
       // update component parameters for each repeat
       shape1_img_test_2.setPos([place1[0], place1[1]]); shape1_img_test_2.setSize([size[0], size[1]]); shape1_img_test_2.setImage('task/stimuli/shapes/star.png'); shape1_img_test_2.setOpacity(1);
@@ -9869,7 +9869,7 @@ function testing_trial_responseRoutineEnd(snapshot) {
           routineTimer.reset();} else if (testing_trial_responseMaxDurationReached) {
           testing_trial_responseClock.add(testing_trial_responseMaxDuration);
       } else {
-          testing_trial_responseClock.add(0.100000);
+          testing_trial_responseClock.add(0.000000);
       }
       // Routines running outside a loop should always advance the datafile row
       if (currentLoop === psychoJS.experiment) {
