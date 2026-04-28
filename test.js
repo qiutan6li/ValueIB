@@ -502,6 +502,9 @@ var text_transition1b;
 var key_resp_transition1b;
 var _key_resp_transition1b_allKeys = [];
 var text_transition;
+var text_transition_2;
+var key_resp_transition_2;
+var _key_resp_transition_2_allKeys = [];
 var key_resp_18;
 var testing_trialClock;
 var testing_trial_maskClock;
@@ -2302,7 +2305,21 @@ async function experimentInit() {
   msg = " ";
   opac = 0;
   
+  text_transition_2 = new visual.TextStim({
+    win: psychoJS.window,
+    name: 'text_transition_2',
+    text: 'On each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 2 seconds to make your wager. If you do not respond in time, the trial will be marked as Elapsed. Elapsed trials will be repeated at the end.\n\nYou will now begin the real experiment.\n\nPress space to begin.',
+    font: 'Open Sans',
+    units: undefined,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.5, ori: 0.0,
+    languageStyle: 'LTR',
+    color: new util.Color([1, 1, 1]),  opacity: undefined,
+    depth: -1.0
+  });
+  key_resp_transition_2 = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
+
   // Initialize components for Routine "pretesting_feedback"
+
   pretesting_feedbackClock = new util.Clock();
   // Run 'Begin Experiment' code from code_test_feedback_5
   msg = "";
@@ -2432,7 +2449,7 @@ async function experimentInit() {
   text_transition = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_transition',
-    text: 'Training completed! \n\nWe are now moving to the real experiment. There will be no feedback after each trial.\n\nFrom now on, your bets matter. One of these trials will be randomly selected, and your bet on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 2 seconds to make your wager. If you do not respond in time, the trial will be marked as Elapsed. Elapsed trials will be repeated at the end.\n\nYou will now begin the real experiment.\n\nPress space to begin.',
+    text: 'Training completed! \n\nWe are now moving to the real experiment. There will be no feedback after each trial.\n\nFrom now on, your bets matter. One of these trials will be randomly selected, and your bet on that trial determines the bonus you will be paid.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
@@ -8894,38 +8911,26 @@ var transition_msgMaxDurationReached;
 var _key_resp_18_allKeys;
 var transition_msgMaxDuration;
 var transition_msgComponents;
+var _transition_msg_screen = 1;
 function transition_msgRoutineBegin(snapshot) {
   return async function () {
-    TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
-    
-    //--- Prepare to start Routine 'transition_msg' ---
-    t = 0;
-    frameN = -1;
-    continueRoutine = true; // until we're told otherwise
-    // keep track of whether this Routine was forcibly ended
-    routineForceEnded = false;
-    transition_msgClock.reset();
-    routineTimer.reset();
+    TrialHandler.fromSnapshot(snapshot);
+    t = 0; frameN = -1; continueRoutine = true; routineForceEnded = false;
+    transition_msgClock.reset(); routineTimer.reset();
     transition_msgMaxDurationReached = false;
-    // update component parameters for each repeat
-    key_resp_18.keys = undefined;
-    key_resp_18.rt = undefined;
-    _key_resp_18_allKeys = [];
-    // Run 'Begin Routine' code from code_13
-    num_completed = 0;
-    counter = 0;
-    num_accurate = 0;
-    
+    _transition_msg_screen = 1;
+    key_resp_18.keys = undefined; key_resp_18.rt = undefined; _key_resp_18_allKeys = [];
+    key_resp_transition_2.keys = undefined; key_resp_transition_2.rt = undefined; _key_resp_transition_2_allKeys = [];
+    num_completed = 0; counter = 0; num_accurate = 0;
     psychoJS.experiment.addData('transition_msg.started', globalClock.getTime());
-    transition_msgMaxDuration = null
-    // keep track of which components have finished
+    transition_msgMaxDuration = null;
     transition_msgComponents = [];
     transition_msgComponents.push(text_transition);
+    transition_msgComponents.push(text_transition_2);
     transition_msgComponents.push(key_resp_18);
-    
+    transition_msgComponents.push(key_resp_transition_2);
     for (const thisComponent of transition_msgComponents)
-      if ('status' in thisComponent)
-        thisComponent.status = PsychoJS.Status.NOT_STARTED;
+      if ('status' in thisComponent) thisComponent.status = PsychoJS.Status.NOT_STARTED;
     return Scheduler.Event.NEXT;
   }
 }
@@ -8933,79 +8938,66 @@ function transition_msgRoutineBegin(snapshot) {
 
 function transition_msgRoutineEachFrame() {
   return async function () {
-    //--- Loop for each frame of Routine 'transition_msg' ---
-    // get current time
     t = transition_msgClock.getTime();
-    frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
-    // update/draw components on each frame
-    
-    // *text_transition* updates
-    if (t >= 0.0 && text_transition.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      text_transition.tStart = t;  // (not accounting for frame time here)
-      text_transition.frameNStart = frameN;  // exact frame index
-      
-      text_transition.setAutoDraw(true);
-    }
-    
-    
-    // if text_transition is active this frame...
-    if (text_transition.status === PsychoJS.Status.STARTED) {
-    }
-    
-    
-    // *key_resp_18* updates
-    if (t >= 0.0 && key_resp_18.status === PsychoJS.Status.NOT_STARTED) {
-      // keep track of start time/frame for later
-      key_resp_18.tStart = t;  // (not accounting for frame time here)
-      key_resp_18.frameNStart = frameN;  // exact frame index
-      
-      // keyboard checking is just starting
-      psychoJS.window.callOnFlip(function() { key_resp_18.clock.reset(); });  // t=0 on next screen flip
-      psychoJS.window.callOnFlip(function() { key_resp_18.start(); }); // start on screen flip
-      psychoJS.window.callOnFlip(function() { key_resp_18.clearEvents(); });
-    }
-    
-    // if key_resp_18 is active this frame...
-    if (key_resp_18.status === PsychoJS.Status.STARTED) {
-      let theseKeys = key_resp_18.getKeys({
-        keyList: typeof 'space' === 'string' ? ['space'] : 'space', 
-        waitRelease: false
-      });
-      _key_resp_18_allKeys = _key_resp_18_allKeys.concat(theseKeys);
-      if (_key_resp_18_allKeys.length > 0) {
-        key_resp_18.keys = _key_resp_18_allKeys[_key_resp_18_allKeys.length - 1].name;  // just the last key pressed
-        key_resp_18.rt = _key_resp_18_allKeys[_key_resp_18_allKeys.length - 1].rt;
-        key_resp_18.duration = _key_resp_18_allKeys[_key_resp_18_allKeys.length - 1].duration;
-        // a response ends the routine
-        continueRoutine = false;
+    frameN = frameN + 1;
+
+    // Screen 1
+    if (_transition_msg_screen === 1) {
+      if (t >= 0.0 && text_transition.status === PsychoJS.Status.NOT_STARTED) {
+        text_transition.tStart = t; text_transition.frameNStart = frameN;
+        text_transition.setAutoDraw(true);
+      }
+      if (t >= 0.0 && key_resp_18.status === PsychoJS.Status.NOT_STARTED) {
+        key_resp_18.tStart = t; key_resp_18.frameNStart = frameN;
+        psychoJS.window.callOnFlip(function() { key_resp_18.clock.reset(); });
+        psychoJS.window.callOnFlip(function() { key_resp_18.start(); });
+        psychoJS.window.callOnFlip(function() { key_resp_18.clearEvents(); });
+      }
+      if (key_resp_18.status === PsychoJS.Status.STARTED) {
+        let theseKeys = key_resp_18.getKeys({keyList: ['space'], waitRelease: false});
+        _key_resp_18_allKeys = _key_resp_18_allKeys.concat(theseKeys);
+        if (_key_resp_18_allKeys.length > 0) {
+          text_transition.setAutoDraw(false);
+          key_resp_18.stop();
+          _transition_msg_screen = 2;
+          _key_resp_18_allKeys = [];
+          t = 0; frameN = -1;
+        }
       }
     }
-    
-    // check for quit (typically the Esc key)
+
+    // Screen 2
+    if (_transition_msg_screen === 2) {
+      if (t >= 0.0 && text_transition_2.status === PsychoJS.Status.NOT_STARTED) {
+        text_transition_2.tStart = t; text_transition_2.frameNStart = frameN;
+        text_transition_2.setAutoDraw(true);
+      }
+      if (t >= 0.0 && key_resp_transition_2.status === PsychoJS.Status.NOT_STARTED) {
+        key_resp_transition_2.tStart = t; key_resp_transition_2.frameNStart = frameN;
+        psychoJS.window.callOnFlip(function() { key_resp_transition_2.clock.reset(); });
+        psychoJS.window.callOnFlip(function() { key_resp_transition_2.start(); });
+        psychoJS.window.callOnFlip(function() { key_resp_transition_2.clearEvents(); });
+      }
+      if (key_resp_transition_2.status === PsychoJS.Status.STARTED) {
+        let theseKeys = key_resp_transition_2.getKeys({keyList: ['space'], waitRelease: false});
+        _key_resp_transition_2_allKeys = _key_resp_transition_2_allKeys.concat(theseKeys);
+        if (_key_resp_transition_2_allKeys.length > 0) {
+          continueRoutine = false;
+        }
+      }
+    }
+
     if (psychoJS.experiment.experimentEnded || psychoJS.eventManager.getKeys({keyList:['escape']}).length > 0) {
       return quitPsychoJS('The [Escape] key was pressed. Goodbye!', false);
     }
-    
-    // check if the Routine should terminate
-    if (!continueRoutine) {  // a component has requested a forced-end of Routine
-      routineForceEnded = true;
-      return Scheduler.Event.NEXT;
-    }
-    
-    continueRoutine = false;  // reverts to True if at least one component still running
+    if (!continueRoutine) { routineForceEnded = true; return Scheduler.Event.NEXT; }
+    continueRoutine = false;
     for (const thisComponent of transition_msgComponents)
       if ('status' in thisComponent && thisComponent.status !== PsychoJS.Status.FINISHED) {
-        continueRoutine = true;
-        break;
+        continueRoutine = true; break;
       }
-    
-    // refresh the screen if continuing
-    if (continueRoutine) {
-      return Scheduler.Event.FLIP_REPEAT;
-    } else {
-      return Scheduler.Event.NEXT;
-    }
+    if (continueRoutine) return Scheduler.Event.FLIP_REPEAT;
+    else return Scheduler.Event.NEXT;
   };
 }
 
@@ -9031,6 +9023,7 @@ function transition_msgRoutineEnd(snapshot) {
         }
     
     key_resp_18.stop();
+    key_resp_transition_2.stop();
     // the Routine "transition_msg" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset();
     
