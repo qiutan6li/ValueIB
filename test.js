@@ -706,7 +706,7 @@ async function experimentInit() {
     text: 'Please do NOT exit full screen for the duration of the experiment.\n\nImagine that you are a tarot card reader. Every day there is a race between two horses, one green and one purple. Every morning you predict the outcome of the race before placing a bet.\n \nPress space to continue.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.2, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: -3.0 
@@ -1634,7 +1634,7 @@ async function experimentInit() {
     text: 'We will now complete 100 training trials. In these trials, you have unlimited time to view the cards and you get feedback after each trial. \n\nAs shown before, press the left/right keys to indicate your choice and press space to proceed to the next trial. \n\nPress space to start the training trials.',
     font: 'Open Sans',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.04,  wrapWidth: undefined, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0 
@@ -2031,7 +2031,7 @@ async function experimentInit() {
     text: 'In the real experiment, you will bet on the outcome of 600 horse races. We will randomly select one of these races and give you a bonus payment based on the outcome of that bet.\n\nIf you bet on the green horse in this randomly selected race, you are guaranteed to receive $5 regardless of which horse actually won.\n\nIf you bet on the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won instead.\n\nIn other words, choosing the green horse is a safe bet to win $5 while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you bet on the purple horse.\n\nPress space to continue.',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
     depth: 0.0 
@@ -2420,7 +2420,7 @@ async function experimentInit() {
     text: 'You will now complete 10 practice trials so you can practice making bets with this payout structure in mind. After each bet you make, we will tell you what your bonus would have been had that trial been the one randomly selected in the real experiment.\n\nPress space to begin.',
     font: 'Open Sans',
     units: undefined,
-    pos: [0, 0], draggable: false, height: 0.03, wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color([1, 1, 1]),  opacity: undefined,
     depth: 0.0
@@ -2435,7 +2435,7 @@ async function experimentInit() {
     text: 'Training completed! \n\nWe are now moving to the real experiment. There will be no feedback after each trial.\n\nFrom now on, your bets matter. One of these trials will be randomly selected, and your bet on that trial determines the bonus you will be paid.\n\nOn each trial, you will have 1.5 seconds to view the cards. After 1.5 seconds, the cards will be flipped face-down and you will have 2 seconds to make your wager. If you do not respond in time, the trial will be marked as Elapsed. Elapsed trials will be repeated at the end.\n\nYou will now begin the real experiment.\n\nPress space to begin.',
     font: 'Arial',
     units: undefined, 
-    pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: 1.5, ori: 0.0,
+    pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
     depth: 0.0 
