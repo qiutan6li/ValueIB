@@ -268,7 +268,7 @@ async function updateInfo() {
 
   // add info from the URL:
   util.addInfoFromUrl(expInfo);
-  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CQE486J9', '');
+  psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C5CWFH2W', '');
 
 
   
@@ -4023,7 +4023,7 @@ function screen_outRoutineEnd(snapshot) {
     psychoJS.experiment.addData('screen_out.stopped', globalClock.getTime());
     // Run 'End Routine' code from code_12
     if (!passed_screening) {
-        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=C16X3OCV');
+        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CXGOS1F5');
         psychoJS.quit();
     }
     if (routineForceEnded) {
