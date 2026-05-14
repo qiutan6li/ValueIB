@@ -92,6 +92,10 @@ const payoff_dict = {
     [safe_color]: ("task/stimuli/horses/" + safe_color + "_payoff_safe.png"),
     [risky_color]: ("task/stimuli/horses/" + risky_color + "_payoff_risky.png"),
 };
+// Helper: returns the correct payoff image path for a given color
+function payoffImagePath(color) {
+    return payoff_dict[color];
+}
 
 
 // Run 'Before Experiment' code from opac_assignment
@@ -7920,8 +7924,8 @@ function pretesting_trialRoutineBegin(snapshot) {
         x_pos_medal_test = 0.6;
     }
     
-    horse_left.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    horse_left.setImage(payoffImagePath(color_dict[left_distr]));
+    horse_right.setImage(payoffImagePath(color_dict[right_distr]));
     key_resp_pretesting.keys = undefined;
     key_resp_pretesting.rt = undefined;
     _key_resp_pretesting_allKeys = [];
@@ -8237,8 +8241,8 @@ function pretesting_trial_responseRoutineBegin(snapshot) {
     shape5_img_test_13.setPos([place5[0], place5[1]]);
     shape5_img_test_13.setSize([size[0], size[1]]);
     shape5_img_test_13.setImage((("task/stimuli/shapes/" + shape_dict[shape5]) + ".png"));
-    horse_left_46.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right_46.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    horse_left_46.setImage(payoffImagePath(color_dict[left_distr]));
+    horse_right_46.setImage(payoffImagePath(color_dict[right_distr]));
     response_indicator_21.setOpacity(opac);
     response_indicator_21.setPos([x_pos_response_test, (- 0.21)]);
     NumTrialRemaining_test_13.setText((("You are on " + (num_completed + 1).toString()) + " of 10 training trials"));
@@ -8674,8 +8678,8 @@ function pretesting_feedbackRoutineBegin(snapshot) {
     medal_7.setPos([x_pos_medal_test, (- 0.36)]);
     response_indicator_23.setOpacity(opac);
     response_indicator_23.setPos([x_pos_response_test, (- 0.21)]);
-    horse_left_47.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right_47.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    horse_left_47.setImage(payoffImagePath(color_dict[left_distr]));
+    horse_right_47.setImage(payoffImagePath(color_dict[right_distr]));
     text_pretest_bonus.setText(pretest_bonus_msg);
     key_resp_19.keys = undefined;
     key_resp_19.rt = undefined;
@@ -9096,8 +9100,8 @@ function testing_trialRoutineBegin(snapshot) {
         x_pos_medal_test = 0.6;
     }
     
-    horse_left_7.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right_7.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    horse_left_7.setImage(payoffImagePath(color_dict[left_distr]));
+    horse_right_7.setImage(payoffImagePath(color_dict[right_distr]));
     psychoJS.experiment.addData('testing_trial.started', globalClock.getTime());
     testing_trialMaxDuration = 1.5;
     // keep track of which components have finished
@@ -9423,8 +9427,8 @@ function testing_trial_maskRoutineBegin(snapshot) {
     shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png'); shape3_img_test_2.setOpacity(1);
     shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png'); shape4_img_test_2.setOpacity(1);
     shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png'); shape5_img_test_2.setOpacity(1);
-    horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-    horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+    horse_left_8.setImage(payoffImagePath(color_dict[left_distr]));
+    horse_right_8.setImage(payoffImagePath(color_dict[right_distr]));
     NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
     key_resp_testing.keys = undefined; key_resp_testing.rt = undefined; _key_resp_testing_allKeys = [];
     testing_trial_maskMaxDuration = 2.0;
@@ -9548,8 +9552,8 @@ function testing_trial_responseRoutineBegin(snapshot) {
       shape3_img_test_2.setPos([place3[0], place3[1]]); shape3_img_test_2.setSize([size[0], size[1]]); shape3_img_test_2.setImage('task/stimuli/shapes/star.png'); shape3_img_test_2.setOpacity(1);
       shape4_img_test_2.setPos([place4[0], place4[1]]); shape4_img_test_2.setSize([size[0], size[1]]); shape4_img_test_2.setImage('task/stimuli/shapes/star.png'); shape4_img_test_2.setOpacity(1);
       shape5_img_test_2.setPos([place5[0], place5[1]]); shape5_img_test_2.setSize([size[0], size[1]]); shape5_img_test_2.setImage('task/stimuli/shapes/star.png'); shape5_img_test_2.setOpacity(1);
-      horse_left_8.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-      horse_right_8.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+      horse_left_8.setImage(payoffImagePath(color_dict[left_distr]));
+      horse_right_8.setImage(payoffImagePath(color_dict[right_distr]));
       response_indicator_3.setOpacity(opac);
       response_indicator_3.setPos([x_pos_response_test, (- 0.21)]);
       NumTrialRemaining_test_2.setText((((("You are on " + (num_completed + 1).toString()) + " of ") + test_num.toString()) + " testing trials"));
@@ -9940,8 +9944,8 @@ function testing_feedbackRoutineBegin(snapshot) {
       NumTrialRemaining_testfeedback.setText((((("You are on " + _displayCompleted.toString()) + " of ") + test_num.toString()) + " testing trials"));
       response_indicator_4.setOpacity(opac);
       response_indicator_4.setPos([x_pos_response_test, (- 0.21)]);
-      horse_left_9.setImage((("task/stimuli/horses/" + color_dict[left_distr]) + "_payoff.png"));
-      horse_right_9.setImage((("task/stimuli/horses/" + color_dict[right_distr]) + "_payoff.png"));
+      horse_left_9.setImage(payoffImagePath(color_dict[left_distr]));
+      horse_right_9.setImage(payoffImagePath(color_dict[right_distr]));
       key_resp_6.keys = undefined;
       key_resp_6.rt = undefined;
       _key_resp_6_allKeys = [];
