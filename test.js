@@ -734,7 +734,7 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 1;
+  mode = 0;
   trial_length = 1.5;
   if ((mode === 0)) {
       train_path = "mini/train_mini.xlsx";
@@ -8637,9 +8637,9 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         var chosen_distr_num = (key_pressed_side === location_dict[1]) ? 1 : 2;
         var chosen_color = color_dict[chosen_distr_num];
         var pretest_bonus;
-        if (chosen_color === 'green') {
+        if (chosen_color === safe_color) {
             pretest_bonus = 5;
-        } else if (chosen_color === 'purple' && key_resp_pretesting.corr === 1) {
+        } else if (chosen_color === risky_color && key_resp_pretesting.corr === 1) {
             pretest_bonus = 10;
         } else {
             pretest_bonus = 0;
@@ -8660,9 +8660,9 @@ function pretesting_feedbackRoutineBegin(snapshot) {
         var chosen_distr_num = (key_pressed_side === location_dict[1]) ? 1 : 2;
         var chosen_color = color_dict[chosen_distr_num];
         var pretest_bonus;
-        if (chosen_color === 'green') {
+        if (chosen_color === safe_color) {
             pretest_bonus = 5;
-        } else if (chosen_color === 'purple' && key_resp_pretesting.corr === 1) {
+        } else if (chosen_color === risky_color && key_resp_pretesting.corr === 1) {
             pretest_bonus = 10;
         } else {
             pretest_bonus = 0;
@@ -10177,9 +10177,9 @@ function EndRoutineBegin(snapshot) {
           var correct = testing_corr[selected];
           var chose_color = testing_colors[selected];
           bonus_color = chose_color || 'none';
-          if (chose_color === 'green') {
+          if (chose_color === safe_color) {
               bonus = 5;
-          } else if (chose_color === 'purple' && correct === 1) {
+          } else if (chose_color === risky_color && correct === 1) {
               bonus = 10;
           } else {
               bonus = 0;
