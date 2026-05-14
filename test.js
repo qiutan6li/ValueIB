@@ -85,6 +85,14 @@ while ((selected_colors.length < 2)) {
 const [distr_1_color, distr_2_color] = selected_colors;
 const color_dict = {[1]: distr_1_color, [2]: distr_2_color};
 
+// Randomize which color is the SAFE option ($5 sure) vs the RISKY option ($10/$0)
+const safe_color = ((Math.random() < 0.5) ? "green" : "purple");
+const risky_color = ((safe_color === "green") ? "purple" : "green");
+const payoff_dict = {
+    [safe_color]: ("task/stimuli/horses/" + safe_color + "_payoff_safe.png"),
+    [risky_color]: ("task/stimuli/horses/" + risky_color + "_payoff_risky.png"),
+};
+
 
 // Run 'Before Experiment' code from opac_assignment
 var opac_left = 0;
@@ -234,8 +242,10 @@ psychoJS.start({
     {'name': 'task/stimuli/money/yes_money_mid.png', 'path': 'task/stimuli/money/yes_money_mid.png'},
     {'name': 'task/stimuli/horses/green.png', 'path': 'task/stimuli/horses/green.png'},
     {'name': 'task/stimuli/horses/purple.png', 'path': 'task/stimuli/horses/purple.png'},
-    {'name': 'task/stimuli/horses/green_payoff.png', 'path': 'task/stimuli/horses/green_payoff.png'},
-    {'name': 'task/stimuli/horses/purple_payoff.png', 'path': 'task/stimuli/horses/purple_payoff.png'},
+    {'name': 'task/stimuli/horses/green_payoff_safe.png', 'path': 'task/stimuli/horses/green_payoff_safe.png'},
+    {'name': 'task/stimuli/horses/green_payoff_risky.png', 'path': 'task/stimuli/horses/green_payoff_risky.png'},
+    {'name': 'task/stimuli/horses/purple_payoff_safe.png', 'path': 'task/stimuli/horses/purple_payoff_safe.png'},
+    {'name': 'task/stimuli/horses/purple_payoff_risky.png', 'path': 'task/stimuli/horses/purple_payoff_risky.png'},
     {'name': 'task/stimuli/expert/expert.png', 'path': 'task/stimuli/expert/expert.png'},
     {'name': 'task/stimuli/medal/medal.png', 'path': 'task/stimuli/medal/medal.png'},
     {'name': 'task/stimuli/shapes/circle.png', 'path': 'task/stimuli/shapes/circle.png'},
@@ -688,6 +698,8 @@ async function experimentInit() {
   psychoJS.experiment.addData("dist2_loc", location_dict[2]);
   psychoJS.experiment.addData("dist1_color", color_dict[1]);
   psychoJS.experiment.addData("dist2_color", color_dict[2]);
+  psychoJS.experiment.addData("safe_color", safe_color);
+  psychoJS.experiment.addData("risky_color", risky_color);
   
   // Run 'Begin Experiment' code from match_distr_color
   const reverse_arr = Object
@@ -2031,7 +2043,7 @@ async function experimentInit() {
   text_tra = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_tra',
-    text: 'In the real experiment, you will bet on the outcome of 600 horse races. We will randomly select one of these races and give you a bonus payment based on the outcome of that bet.\n\nIf you bet on the green horse in this randomly selected race, you are guaranteed to receive $5 regardless of which horse actually won.\n\nIf you bet on the purple horse, you will receive $10 if the purple horse won. However, you will receive $0 if the green horse won instead.\n\nIn other words, choosing the green horse is a safe bet to win $5 while choosing the purple horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you bet on the purple horse.\n\nPress space to continue.',
+    text: ('In the real experiment, you will bet on the outcome of 600 horse races. We will randomly select one of these races and give you a bonus payment based on the outcome of that bet.\n\nIf you bet on the ' + safe_color + ' horse in this randomly selected race, you are guaranteed to receive $5 regardless of which horse actually won.\n\nIf you bet on the ' + risky_color + ' horse, you will receive $10 if the ' + risky_color + ' horse won. However, you will receive $0 if the ' + safe_color + ' horse won instead.\n\nIn other words, choosing the ' + safe_color + ' horse is a safe bet to win $5 while choosing the ' + risky_color + ' horse is a risky bet to win $10 or nothing. By using the shape cards, you can determine how likely you are to receive $10 if you bet on the ' + risky_color + ' horse.\n\nPress space to continue.'),
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.04, wrapWidth: 1.3, ori: 0.0,
