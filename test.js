@@ -734,7 +734,7 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 0;
+  mode = 1;
   trial_length = 1.5;
   if ((mode === 0)) {
       train_path = "mini/train_mini.xlsx";
