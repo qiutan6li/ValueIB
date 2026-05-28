@@ -734,7 +734,7 @@ async function experimentInit() {
   key_resp_intro = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Run 'Begin Experiment' code from toggle_mode
-  mode = 1;
+  mode = 0;
   trial_length = 1.5;
   if ((mode === 0)) {
       train_path = "mini/train_mini.xlsx";
@@ -2903,8 +2903,7 @@ function info_surveyRoutineEnd(snapshot) {
     }
     // recursively add survey responses
     addRecursively(info_surveyResponse, 'info_survey');
-    await info_survey.save();
-    // Routines running outside a loop should always advance the datafile row
+    // NOTE: info_survey.save() removed — ...comment explaining why...
     if (currentLoop === psychoJS.experiment) {
       psychoJS.experiment.nextEntry(snapshot);
     }
@@ -3826,7 +3825,7 @@ function screeningRoutineBegin(snapshot) {
     }
     
     psychoJS.experiment.addData('crra_alpha',  best_alpha + '_' + `"${risk_certain_left.join('')}"`)
-    passed_screening = (best_alpha >= 0.2 && best_alpha <= 1.5);
+    passed_screening = (best_alpha >= 0.2 && best_alpha <= 0.21);
     psychoJS.experiment.addData('passed_screening', passed_screening);
     psychoJS.experiment.addData('screening.started', globalClock.getTime());
     screeningMaxDuration = 0.5
@@ -4042,7 +4041,7 @@ function screen_outRoutineEnd(snapshot) {
         psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CXGOS1F5');
         await psychoJS.quit();          // wait for save to finish
         return Scheduler.Event.QUIT;    // stop here — nothing else runs
-    }
+  }
     if (routineForceEnded) {
         routineTimer.reset();} else if (screen_outMaxDurationReached) {
         screen_outClock.add(screen_outMaxDuration);
