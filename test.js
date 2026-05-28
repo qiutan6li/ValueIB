@@ -4040,7 +4040,8 @@ function screen_outRoutineEnd(snapshot) {
     // Run 'End Routine' code from code_12
     if (!passed_screening) {
         psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CXGOS1F5');
-        psychoJS.quit();
+        await psychoJS.quit();          // wait for save to finish
+        return Scheduler.Event.QUIT;    // stop here — nothing else runs
     }
     if (routineForceEnded) {
         routineTimer.reset();} else if (screen_outMaxDurationReached) {
