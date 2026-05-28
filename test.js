@@ -2903,7 +2903,12 @@ function info_surveyRoutineEnd(snapshot) {
     }
     // recursively add survey responses
     addRecursively(info_surveyResponse, 'info_survey');
-    // NOTE: info_survey.save() removed — ...comment explaining why...
+    // NOTE: info_survey.save() removed — survey responses are already written to the
+    // main experiment data via addData() above. The separate survey-file save created
+    // a second Pavlovia server write that collided with the screen-out quit() save,
+    // tripping the "saved more recently than allowed by the throttling period" error
+    // for screened-out participants (who reach quit() shortly after this routine).
+    // Routines running outside a loop should always advance the datafile row
     if (currentLoop === psychoJS.experiment) {
       psychoJS.experiment.nextEntry(snapshot);
     }
@@ -4038,10 +4043,14 @@ function screen_outRoutineEnd(snapshot) {
     psychoJS.experiment.addData('screen_out.stopped', globalClock.getTime());
     // Run 'End Routine' code from code_12
     if (!passed_screening) {
-        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CXGOS1F5');
-        await psychoJS.quit();          // wait for save to finish
-        return Scheduler.Event.QUIT;    // stop here — nothing else runs
-  }
+        psychoJS.setRedirectUrls('https://app.prolific.com/submissions/complete?cc=CXGOS1F5', '');
+        if (psychoJS.experiment.isEntryEmpty()) {
+          psychoJS.experiment.nextEntry();
+        }
+        psychoJS.window.close();
+        psychoJS.quit({message: 'Thank you for your participation.', isCompleted: true});
+        return Scheduler.Event.QUIT;
+    }
     if (routineForceEnded) {
         routineTimer.reset();} else if (screen_outMaxDurationReached) {
         screen_outClock.add(screen_outMaxDuration);
