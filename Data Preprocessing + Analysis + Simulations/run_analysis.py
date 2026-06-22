@@ -7,7 +7,7 @@ INPUT : wp_risk_table.csv  (from process_subjects.py)
 OUTPUT: regression_results.csv, correlation_matrix.csv, and PNG figures.
 
 Analyses (filtered to included subjects, I_XR >= 0.05):
-  - 12 regressions: bias and cond_bias, each on alpha, I_XR, both, both+interaction
+  - 12 regressions: bias, cond_bias, and adjusted_bias, each on alpha, I_XR, both, both+interaction
   - zero-order correlation matrix of all measures
   - scatter figures for the meaningful relationships
 
