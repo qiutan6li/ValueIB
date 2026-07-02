@@ -42,3 +42,8 @@ Thumbs.db
 /lib/
 /html/lib/
 
+# dev containers
+.devcontainer/
+py-requirements.txt
+py-requirements-no-cuda.txt
+DOCKERFILE
